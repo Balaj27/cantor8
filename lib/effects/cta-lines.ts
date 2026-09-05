@@ -1,12 +1,15 @@
 import { gsap, ScrollTrigger } from '@/lib/gsap';
 
 export function initCtaLines(root: HTMLElement) {
-  const pathLen = (el: SVGPathElement) => { try { return el.getTotalLength(); } catch { return 0; } };
+  const pathLen = (el: SVGPathElement) => {
+    try { return el.getTotalLength(); } catch { return 0; }
+  };
   let tweens: gsap.core.Tween[] = [];
   let started = false;
 
   const startPulseLoops = () => {
-    gsap.utils.toArray(root.querySelectorAll<SVGPathElement>('.cta-pulse-path')).forEach((p, i) => {
+    const pulses = Array.from(root.querySelectorAll<SVGPathElement>('.cta-pulse-path'));
+    pulses.forEach((p, i) => {
       const len = pathLen(p);
       if (!len) return;
       const seg = Math.max(48, len * 0.045);
@@ -18,16 +21,16 @@ export function initCtaLines(root: HTMLElement) {
   };
 
   const showCaptions = () => {
-    const svg = root.querySelector('.cta-lines-svg');
-    const caps = gsap.utils.toArray(svg ? svg.querySelectorAll('.cta-cap') : root.querySelectorAll('.cta-cap'));
+    const svg = root.querySelector<SVGElement>('.cta-lines-svg');
+    const caps = Array.from((svg ?? root).querySelectorAll<SVGTextElement>('.cta-cap'));
     tweens.push(gsap.to(caps, { opacity: 1, duration: 0.55, stagger: 0.1, ease: 'power2.out' }));
   };
 
   const runOnce = () => {
     if (started) return;
     started = true;
-    const svg = root.querySelector('.cta-lines-svg');
-    const basePaths = gsap.utils.toArray(svg ? svg.querySelectorAll<SVGPathElement>('.cta-base') : []);
+    const svg = root.querySelector<SVGElement>('.cta-lines-svg');
+    const basePaths: SVGPathElement[] = svg ? Array.from(svg.querySelectorAll<SVGPathElement>('.cta-base')) : [];
     const instant =
       window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
       window.matchMedia('(max-width: 767px)').matches;

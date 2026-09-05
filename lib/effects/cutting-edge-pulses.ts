@@ -11,21 +11,21 @@ export function initCuttingEdgePulses(root: HTMLElement) {
     return clamp((prog - MOTION_DELAY) / (1 - MOTION_DELAY), 0, 1);
   };
 
-  const getProgressForElement = (el: HTMLElement) => {
+  const getProgressForElement = (el: Element) => {
     const rect = el.getBoundingClientRect();
-    const h = Math.max(1, el.clientHeight);
+    const h = Math.max(1, rect.height || 1);
     const start = window.innerHeight;
     const end = -(h * SCROLL_STRETCH + SCROLL_SLOW_PAD);
     return clamp((start - rect.top) / (start - end), 0, 1);
   };
 
-  const getProgressForHeading = (heading: HTMLElement) => {
+  const getProgressForHeading = (heading: Element) => {
     const rect = heading.getBoundingClientRect();
     const vh = window.innerHeight;
     return clamp((vh * 1.05 - rect.top) / (vh * 1.05 - vh * 0.12), 0, 1);
   };
 
-  const dashP = (progress: number, dashDir: number) => dashDir === -1 ? 1 - progress : progress;
+  const dashP = (progress: number, dashDir: number) => (dashDir === -1 ? 1 - progress : progress);
   const pulseOpacityFromP = (p: number, dashDir: number) => {
     const k = edgeK();
     if (dashDir === 1) {
@@ -51,7 +51,7 @@ export function initCuttingEdgePulses(root: HTMLElement) {
 
   if ((!topMain || !topSub) && (!botMain || !botSub)) return;
 
-  let rafId: number;
+  let rafId = 0;
   const animate = () => {
     const isMobile = window.matchMedia('(max-width: 767px)').matches;
     const mainOffsetStart = 1000;
@@ -60,7 +60,7 @@ export function initCuttingEdgePulses(root: HTMLElement) {
     const subTravel = isMobile ? 1020 : 980;
 
     if (topMain && topSub) {
-      const rootTop = wrapTop || topSvg || root;
+      const rootTop: Element = wrapTop || topSvg || root;
       const progTop = isMobile && heading ? getProgressForHeading(heading) : getProgressForElement(rootTop);
       const mTop = motionProg(progTop);
       const pTop = dashP(mTop, 1);
@@ -72,7 +72,7 @@ export function initCuttingEdgePulses(root: HTMLElement) {
     }
 
     if (botMain && botSub) {
-      const rootBot = wrapBottom || bottomSvg || root;
+      const rootBot: Element = wrapBottom || bottomSvg || root;
       const progBot = isMobile && heading ? getProgressForHeading(heading) : getProgressForElement(rootBot);
       const mBot = motionProg(progBot);
       const pBot = dashP(mBot, -1);
