@@ -1,0 +1,197 @@
+/* --- 1. Scrollbar & Selection --- */
+::-webkit-scrollbar-button { transition: 0ms !important; width: 0px; height: 0px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { -webkit-border-radius: 0px; border-radius: 0px; background: transparent; opacity: 0; }
+::-webkit-resizer { width: 0px; height: 0px; }
+::-webkit-scrollbar { width: 0px; }
+body ::selection { background-color: #fff; color: #0066cc; }
+body ::-moz-selection { background-color: #fff; color: #0066cc; }
+
+/* --- 2. Header & Flicker --- */
+.header .menu, .header .right_menu { transition: background-color 420ms cubic-bezier(0.22, 1, 0.36, 1); }
+.header .svg_logo { transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1); }
+.header.is-light-section .menu, .header.is-light-section .right_menu { background: #044ab3; }
+.cube_tag { animation: cubeTagFlickerSmooth 1.2s ease-in-out infinite; will-change: opacity, filter; }
+@keyframes cubeTagFlickerSmooth {
+  0%, 100% { opacity: 1; filter: brightness(1); }
+  25% { opacity: 0.52; filter: brightness(1.08); }
+  50% { opacity: 0.25; filter: brightness(1.16); }
+  75% { opacity: 0.9; filter: brightness(1.06); }
+}
+
+/* --- 3. Mobile Menu & Active Links --- */
+body { background: #044ab3; }
+.mobile_menu { transition: transform .65s cubic-bezier(.22,1,.36,1); }
+.mobile_menu:not(.open) { transform: translate3d(100%,0,0) scale3d(.78,.78,1); }
+.hamburger_link .close_txt { display: none; }
+.hamburger_link.open .close_txt { display: block; }
+.hamburger_link.open .open_txt { display: none; }
+.cube_hamb { transition: transform .3s ease; }
+.hamburger_link.open .cube_hamb.middle_cube { transform: scale(0); }
+.mobile_link { position: relative; display: inline-flex; align-items: center; padding-left: 0; transition: padding-left .25s ease; }
+.mobile_link .cube_active { position: absolute; left: 0; top: 50%; width: 8px; height: 8px; transform: translateY(-50%) scale(.7); opacity: 0; pointer-events: none; transition: opacity .25s ease, transform .25s ease; }
+.mobile_link.w--current { padding-left: 20px; }
+.mobile_link.w--current .cube_active { opacity: 1; transform: translateY(-50%) scale(1); }
+
+/* --- 4. Splide Carousels --- */
+.splide__track { overflow: visible; }
+@media screen and (max-width: 991px) {
+  .slider_controls { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; margin-top: 1rem; }
+  .slider1 .splide__pagination { position: static; inset: auto; transform: none; margin: 0; padding: 0; display: flex; align-items: center; justify-content: flex-start; gap: 0.5rem; flex: 1 1 auto; }
+  .slider1 .splide__pagination li { display: flex; flex: 0 0 auto; margin: 0; padding: 0; }
+  .slider1 .splide__pagination__page { width: 0.4rem; height: 0.4rem; min-width: 0.4rem; min-height: 0.4rem; margin: 0; padding: 0; border: 0; border-radius: 50%; flex: 0 0 0.4rem; background: rgba(4, 74, 179, 0.35); transform: none; opacity: 1; }
+  .slider1 .splide__pagination__page.is-active { background: #044ab3; transform: none; }
+  .slider1 .splide__arrows { display: flex; align-items: center; gap: 0.75rem; margin-left: auto; }
+}
+
+/* --- 5. Hover Line Reveals & Arrows --- */
+@media (min-width: 992px) and (hover: hover) and (pointer: fine) {
+  [data-line-reveal] > div, .button .flex_button_general > div:first-child, .button_primary .flex_button > div:first-child, .subscribe_button > div, .subscribe_button .text, .subscribe_button .button-text, .subscribe_button .w-button { position: relative; display: block; overflow: hidden; height: 1.25em; line-height: 1.25em; }
+  [data-line-reveal] .line-inner, .button .flex_button_general > div:first-child .line-inner, .button_primary .flex_button > div:first-child .line-inner, .subscribe_button .line-inner { position: relative; display: block; transform: translateY(0%); transition: transform 950ms cubic-bezier(0.16, 1, 0.3, 1); will-change: transform; }
+  [data-line-reveal] .line-inner::after, .button .flex_button_general > div:first-child .line-inner::after, .button_primary .flex_button > div:first-child .line-inner::after, .subscribe_button .line-inner::after { content: attr(data-text); position: absolute; left: 0; top: 100%; white-space: nowrap; }
+  [data-line-reveal]:hover .line-inner, [data-line-reveal]:focus-visible .line-inner, .button:hover .flex_button_general > div:first-child .line-inner, .button:focus-visible .flex_button_general > div:first-child .line-inner, .button_primary:hover .flex_button > div:first-child .line-inner, .button_primary:focus-visible .flex_button > div:first-child .line-inner, .subscribe_button:hover .line-inner, .subscribe_button:focus-visible .line-inner { transform: translateY(-100%); }
+  .header [data-line-reveal] { transition: opacity 320ms cubic-bezier(0.22, 1, 0.36, 1); }
+  .header:has([data-line-reveal]:hover) [data-line-reveal] { opacity: 0.65; }
+  .header:has([data-line-reveal]:hover) [data-line-reveal]:hover, .header:has([data-line-reveal]:hover) [data-line-reveal]:focus-visible { opacity: 1; }
+  .icon_arrow { position: relative; width: 1.875em; height: 1.875em; overflow: hidden; }
+  .icon_arrow .image.arrow_move, .icon_arrow .arrow_primary { position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; opacity: 1; transform: translate(-50%, -50%); transition: transform 620ms cubic-bezier(0.22, 1, 0.36, 1), opacity 620ms cubic-bezier(0.22, 1, 0.36, 1); z-index: 2; }
+  .icon_arrow .image.arrow_move { object-fit: contain; display: block; }
+  .icon_arrow .arrow_primary { background: url("https://cdn.prod.website-files.com/69e74ca8162801f4b950053a/69e74fc05884ed1de7bac5d3_arrow.png") center / contain no-repeat; }
+  .icon_arrow::after { content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; background: url("https://cdn.prod.website-files.com/69e74ca8162801f4b950053a/69e74fc05884ed1de7bac5d3_arrow.png") center / contain no-repeat; transform: translate(calc(-50% - 24px), calc(-50% + 24px)); opacity: 0; transition: transform 620ms cubic-bezier(0.22, 1, 0.36, 1), opacity 620ms cubic-bezier(0.22, 1, 0.36, 1); z-index: 1; }
+  .button_primary:hover .icon_arrow .image.arrow_move, .button_primary:focus-visible .icon_arrow .image.arrow_move, .button_primary:hover .icon_arrow .arrow_primary, .button_primary:focus-visible .icon_arrow .arrow_primary { transform: translate(calc(-50% + 24px), calc(-50% - 24px)); opacity: 0; }
+  .button_primary:hover .icon_arrow::after, .button_primary:focus-visible .icon_arrow::after { transform: translate(-50%, -50%); opacity: 1; }
+}
+
+/* --- 6. Button Hovers --- */
+@media (min-width:992px) and (hover:hover) and (pointer:fine){
+  .button_wrap .button .arrow_button { position:relative; width:38px; height:38px; overflow:hidden; }
+  .button_wrap .button .arrow_button .arrow_icon { position:absolute; left:50%; top:50%; width:16px; height:16px; transform:translate(-50%,-50%) scale(1); opacity:1; transition:transform 620ms cubic-bezier(0.22,1,0.36,1),opacity 620ms cubic-bezier(0.22,1,0.36,1); z-index:2; background:url("https://cdn.prod.website-files.com/69e74ca8162801f4b950053a/69e74fc05884ed1de7bac5d3_arrow.png") center/contain no-repeat; }
+  .button_wrap .button .arrow_button::after { content:""; position:absolute; left:50%; top:50%; width:16px; height:16px; transform:translate(calc(-50% - 24px),calc(-50% + 24px)) scale(.85); opacity:0; transition:transform 620ms cubic-bezier(0.22,1,0.36,1),opacity 620ms cubic-bezier(0.22,1,0.36,1); z-index:1; background:url("https://cdn.prod.website-files.com/69e74ca8162801f4b950053a/69e74fc05884ed1de7bac5d3_arrow.png") center/contain no-repeat; }
+  .button_wrap .button:hover .arrow_button .arrow_icon, .button_wrap .button:focus-visible .arrow_button .arrow_icon { transform:translate(calc(-50% + 24px),calc(-50% - 24px)) scale(.85); opacity:0; }
+  .button_wrap .button:hover .arrow_button::after, .button_wrap .button:focus-visible .arrow_button::after { transform:translate(-50%,-50%) scale(1); opacity:1; }
+  .button_wrap .button.blue .arrow_button .arrow_icon, .button_wrap .button.blue .arrow_button::after { background:url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg") center/contain no-repeat; }
+}
+
+/* --- 7. Hero Strings Canvas --- */
+.strings-viewport { --strings-scale: clamp(0.72, 0.62 + 0.45vw, 0.9); }
+#strings-wrap { width: calc(100% / var(--strings-scale)); height: calc(100vh / var(--strings-scale)); min-height: calc(560px / var(--strings-scale)); transform: scale(var(--strings-scale)); transform-origin: center center; will-change: transform; }
+@media (min-width: 991px) { .strings-viewport { --strings-scale: 0.64; } }
+@media (max-width: 990px) { .strings-viewport { --strings-scale: 0.58; } }
+@media (max-width: 479px) { .strings-viewport { --strings-scale: 0.94; } }
+
+/* --- 8. Shrimp SVG Flow --- */
+.wrapper_general { position:relative; }
+.wrapper_general .box_heading, .wrapper_general .execution_box { position:relative; z-index:2; }
+.shrimp-flow { position:absolute; inset:0; z-index:1; pointer-events:none; }
+.shrimp-svg { position:absolute; left:50%; top:0; width:100%; height:auto; transform:translate(-50%,220px); display:block; }
+.shrimp-svg--sub { transform:translate(-50%,205px); }
+.shrimp-flow path { vector-effect:non-scaling-stroke; stroke-linecap:round; stroke-linejoin:round; }
+.shrimp-pulse { fill:none; stroke:#fff; stroke-width:1; pointer-events:none; vector-effect:non-scaling-stroke; stroke-linecap:round; stroke-linejoin:round; }
+#shrimpPulseMain { stroke-opacity:.9; stroke-dasharray:120 880; stroke-dashoffset:1000; pathLength:1000; }
+#shrimpPulseSub { stroke-opacity:.55; stroke-dasharray:90 910; stroke-dashoffset:1040; pathLength:1000; }
+
+/* --- 9. Partners Grid --- */
+@media (min-width: 768px) {
+  .grid_partners.w-dyn-items { display: grid !important; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-auto-rows: minmax(88px, auto); gap: 1em; }
+  .grid_partners .partner_item { grid-column: span 1; grid-row: span 1; min-width: 0; }
+}
+
+/* --- 10. Pixel Transitions --- */
+.pixel-transition { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; pointer-events: none; overflow: hidden; background: var(--px-from, #044ab3); transform: translateZ(0); backface-visibility: hidden; }
+.pixel-grid { position: relative; display: grid; justify-content: start; margin: 0; gap: 0 !important; line-height: 0; font-size: 0; transform: none !important; background: var(--px-from, #044ab3); }
+.pixel { display: block; margin: 0 -1px -1px 0; width: calc(100% + 1px); height: calc(100% + 1px); position: relative; box-sizing: border-box; border: none !important; outline: none !important; box-shadow: none !important; background-clip: border-box; }
+.pixel-transition.is-solid, .pixel-transition.is-solid .pixel-grid { background: var(--px-solid, #ffffff) !important; }
+.pixel-transition.is-solid .pixel { background: var(--px-solid, #ffffff) !important; box-shadow: none !important; }
+
+/* --- 11. Products Carousel --- */
+@media (min-width: 992px){
+  .products_wrapper { position: relative; overflow: visible; min-height: 420vh; }
+  .cms_products { position: sticky; top: 0; height: 100vh; min-height: 100vh; display: flex; align-items: center; overflow: hidden; }
+  .cms_products .w-dyn-list { width: 100%; height: 100%; overflow: visible; padding-left: clamp(120px, 10vw, 320px); box-sizing: border-box; }
+  .cms_products .products_list { position: relative; height: 100%; display: flex; align-items: center; gap: 62px; width: max-content; will-change: transform; }
+  .cms_products .product_item { flex: 0 0 clamp(240px, 20vw, 340px); transform-origin: left center; will-change: transform; }
+  .product_visual { aspect-ratio: 1 / 1; width: 100%; }
+  .product_visual img, .product_visual .image { width: 100%; height: 100%; object-fit: cover; display: block; }
+}
+
+/* --- 12. Cutting Edge SVGs --- */
+.wrapper_general.cutting_edge_wrap { position: relative; }
+.wrapper_general.cutting_edge_wrap .flow-lines-new { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.wrapper_general.cutting_edge_wrap > * { position: relative; z-index: 2; }
+.wrapper_general.cutting_edge_wrap .c8-flow { position: absolute; left: 50%; top: 0; width: 100%; height: auto; display: block; }
+.wrapper_general.cutting_edge_wrap .c8-flow--top { transform: translate(-50%, 220px); }
+.wrapper_general.cutting_edge_wrap .c8-flow--bottom { transform: translate(-50%, 0px); }
+.wrapper_general.cutting_edge_wrap .c8-flow path { vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.wrapper_general.cutting_edge_wrap .c8-flow-pulse { fill: none; stroke: #fff; stroke-opacity: 1; stroke-width: 0.5; mix-blend-mode: screen; pointer-events: none; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+
+/* --- 13. CTA SVG Lines --- */
+.cta_box, .cta-loop { position: relative; overflow: hidden; --cta-line-width: 1; }
+.wrapper_cta { position: relative; }
+.cta-lines { position: absolute; inset: 0; z-index: 1; pointer-events: none; min-width: 0; }
+.cta-lines-svg { display: block; width: calc(100% * var(--cta-line-width, 1)); max-width: 100%; height: auto; position: absolute; left: 0; top: 0; transform: none; flex: 0 0 auto; }
+.cta-lines-svg .cta-cap { font-family: 'Fragment Mono', monospace; font-weight: 400; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; fill: #044ab3; paint-order: stroke fill; }
+
+/* --- 15. HERO LAYOUT (guarantees the live-site positions) --- */
+.hero { position: relative; width: 100%; height: 100vh; overflow: hidden; background: #044ab3; }
+.wrapper_hero { position: relative; z-index: 15; width: 100%; height: 100%; display: flex; flex-direction: column; padding: 8.5rem 1.75rem 2.5em; }
+.flexbox_hero { margin-top: auto; display: flex; flex-direction: row; justify-content: space-between; align-items: flex-end; }
+.heading_hero { display: flex; flex-direction: column; align-items: flex-start; gap: 1.25em; }
+.background_webgl { position: absolute; inset: 0; z-index: 1; pointer-events: none; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+@media (max-width: 767px) {
+  .flexbox_hero { flex-direction: column; align-items: flex-start; }
+  .caption { display: none; }
+}
+
+/* --- 16. SECTION BACKGROUNDS --- */
+.products { background: #151515; position: relative; }
+.cutting_edge { background: #044ab3; position: relative; }
+.transition_cubes { position: relative; z-index: 5; }
+
+/* --- 17. PRODUCTS: visibility + card look (real card CSS lives in globals.css) --- */
+@media (min-width: 992px) {
+  .container { display: none; }
+}
+@media (max-width: 991px) {
+  .cms_products { display: none; }
+}
+
+/* The circuit images are dark; blend them over the blue card like the original */
+.product_visual { background-color: #044ab3; }
+.product_visual .image { mix-blend-mode: screen; }
+
+/* Card arrow hover animation (from the original site) */
+@media (min-width:992px) and (hover:hover) and (pointer:fine) {
+  .products .product_card .product_arrow { position: relative; width: 36px; height: 36px; overflow: hidden; }
+  .products .product_card .product_arrow > .arrow_product_link {
+    position: absolute; left: 50%; top: 50%; width: 14px; height: 14px; display: block;
+    object-fit: contain; transform: translate(-50%,-50%); opacity: 1; z-index: 2;
+    transition: transform 620ms cubic-bezier(0.22,1,0.36,1), opacity 620ms cubic-bezier(0.22,1,0.36,1);
+  }
+  .products .product_card .product_arrow::after {
+    content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 14px;
+    background: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg") center/contain no-repeat;
+    transform: translate(calc(-50% - 24px), calc(-50% + 24px)) scale(.85); opacity: 0; z-index: 1;
+    transition: transform 620ms cubic-bezier(0.22,1,0.36,1), opacity 620ms cubic-bezier(0.22,1,0.36,1);
+  }
+  .products .product_card:hover .product_arrow > .arrow_product_link,
+  .products .product_card:focus-visible .product_arrow > .arrow_product_link {
+    transform: translate(calc(-50% + 24px), calc(-50% - 24px)) scale(.85); opacity: 0;
+  }
+  .products .product_card:hover .product_arrow::after,
+  .products .product_card:focus-visible .product_arrow::after {
+    transform: translate(-50%,-50%) scale(1); opacity: 1;
+  }
+}
+
+/* --- 18. LIGHT THEME + CTA --- */
+#light--theme { background: #ffffff; position: relative; }
+.cta_box, .cta-loop { position: relative; overflow: hidden; --cta-line-width: 1; background: #fff; }
+.wrapper_cta { position: relative; }
+.cta-lines { position: absolute; inset: 0; z-index: 1; pointer-events: none; min-width: 0; }
+.cta-lines-svg { display: block; width: calc(100% * var(--cta-line-width, 1)); max-width: 100%; height: auto; position: absolute; left: 0; top: 0; flex: 0 0 auto; }
+.cta-lines-svg .cta-cap { font-family: 'Fragment Mono', ui-monospace, Menlo, monospace; font-weight: 400; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; fill: #044ab3; paint-order: stroke fill; }
+@media (max-width: 991px) { .cta_box { --cta-line-width: 1.6; } }
+@media (max-width: 767px) {
+  .cta-lines { display: flex; align-items: center; justify-content: center; }
+  .cta-lines .cta-lines-svg { position: relative !important; left: auto !important; top: auto !important; width: 100% !important; max-width: none !important; transform: scale(2) !important; transform-origin: center center !important; }
+}
