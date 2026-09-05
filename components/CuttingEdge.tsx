@@ -4,7 +4,7 @@ import { initCuttingEdgePulses } from '@/lib/effects/cutting-edge-pulses';
 import PixelTransition from '@/components/PixelTransition';
 
 export default function CuttingEdge() {
-  const ref = useEffectBinding<HTMLElement>(initCuttingEdgePulses);
+     const ref = useEffectBinding<HTMLDivElement>(initCuttingEdgePulses);
   return (
     <section id="cutting-edge" className="cutting_edge">
          <PixelTransition from="#151515" to="#044AB3" triggerId="products" targetId="cutting-edge" seed={1} />
