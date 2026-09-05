@@ -40,7 +40,7 @@ export default function ProductsSection() {
   const wrapperRef = useEffectBinding<HTMLElement>(initProductsCarousel);
   const mobileRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
+    useEffect(() => {
     if (!mobileRef.current) return;
     const splide = new Splide(mobileRef.current, {
       type: 'slide',
@@ -51,7 +51,9 @@ export default function ProductsSection() {
       arrows: true,
     });
     splide.mount();
-    return () => splide.destroy();
+    return () => {
+      splide.destroy();
+    };
   }, []);
 
   return (

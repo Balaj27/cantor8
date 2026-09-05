@@ -29,11 +29,13 @@ function ArticleCard({ a, long }: { a: typeof ARTICLES[number]; long?: boolean }
 
 export default function Newsroom() {
   const mobileRef = useRef<HTMLDivElement>(null);
-  useEffect(() => {
+   useEffect(() => {
     if (!mobileRef.current) return;
     const splide = new Splide(mobileRef.current, { type: 'slide', perPage: 1, perMove: 1, gap: '0.6rem', pagination: true, arrows: true });
     splide.mount();
-    return () => splide.destroy();
+    return () => {
+      splide.destroy();
+    };
   }, []);
 
   return (
