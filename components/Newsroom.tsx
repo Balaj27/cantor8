@@ -1,7 +1,6 @@
 'use client';
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef } from 'react';
-import Splide from '@splidejs/splide';
 
 const ARTICLES = [
   { href: '/official-blog/dtcc-repo-on-canton-rationale-current-state', tag: 'Research', date: '5.25.26', dateLong: '5.25.2026', title: 'DTCC & Repo on Canton: Rationale & Current State', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a149dfe863c30159169da62_image-thumb%20(1).avif' },
@@ -12,29 +11,49 @@ const ARTICLES = [
   { href: '/official-blog/a-new-era-for-sovereign-assets-edena-to-bring-100b-onto-canton-network-via-cantor8', tag: 'Partnership', date: '2.18.26', dateLong: '2.18.2026', title: 'A New Era for Sovereign Assets: EDENA To Bring $100B onto Canton Network via Cantor8', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/69ea4d13892e755d545ed909_conny-schneider-pREq0ns_p_E-unsplash.avif' },
 ];
 
-function ArticleCard({ a, long }: { a: typeof ARTICLES[number]; long?: boolean }) {
-  return (
-    <a aria-label="Read Article" href={a.href} className="article_link w-inline-block">
-      <div className="image_article"><img src={a.img} loading="lazy" alt={a.title} className="image" /></div>
-      <div className="content_article">
-        <div className="tags_higlight">
-          <div className="news_tag">{a.tag}</div>
-          <div className="news_tag">{long ? a.dateLong : a.date}</div>
-        </div>
-        <div className="title_articles"><div className="article_title">{a.title}</div></div>
-      </div>
-    </a>
-  );
-}
+const DOT_INACTIVE = 'rgba(4, 74, 179, 0.3)';
+const DOT_ACTIVE = '#044ab3';
 
 export default function Newsroom() {
-  const mobileRef = useRef<HTMLDivElement>(null);
-   useEffect(() => {
-    if (!mobileRef.current) return;
-    const splide = new Splide(mobileRef.current, { type: 'slide', perPage: 1, perMove: 1, gap: '0.6rem', pagination: true, arrows: true });
-    splide.mount();
+  const mobileRootRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const root = mobileRootRef.current;
+    if (!root) return;
+    const track = root.querySelector<HTMLElement>('.newsroom-track');
+    const dots = Array.from(root.querySelectorAll<HTMLElement>('[data-dot]'));
+    const prevBtn = root.querySelector<HTMLButtonElement>('.newsroom-prev');
+    const nextBtn = root.querySelector<HTMLButtonElement>('.newsroom-next');
+    if (!track || !dots.length || !prevBtn || !nextBtn) return;
+
+    const cardStep = () => {
+      const card = track.querySelector<HTMLElement>('.newsroom-card');
+      const gap = parseFloat(getComputedStyle(track).columnGap || '12') || 12;
+      return (card ? card.offsetWidth : track.clientWidth * 0.8) + gap;
+    };
+
+    const setActive = (i: number) => {
+      dots.forEach((d, j) => {
+        d.style.background = j === i ? DOT_ACTIVE : DOT_INACTIVE;
+      });
+    };
+
+    const handleScroll = () => {
+      const i = Math.round(track.scrollLeft / cardStep());
+      setActive(Math.max(0, Math.min(ARTICLES.length - 1, i)));
+    };
+    const handlePrev = () => track.scrollBy({ left: -cardStep(), behavior: 'smooth' });
+    const handleNext = () => track.scrollBy({ left: cardStep(), behavior: 'smooth' });
+
+    track.addEventListener('scroll', handleScroll, { passive: true });
+    prevBtn.addEventListener('click', handlePrev);
+    nextBtn.addEventListener('click', handleNext);
+    setActive(0);
+
     return () => {
-      splide.destroy();
+      track.removeEventListener('scroll', handleScroll);
+      prevBtn.removeEventListener('click', handlePrev);
+      nextBtn.removeEventListener('click', handleNext);
     };
   }, []);
 
@@ -43,25 +62,90 @@ export default function Newsroom() {
       <div className="wrapper_general newsroom_f">
         <div className="hewsroom_heading"><h2 className="h2 blue">Newsroom</h2></div>
 
+        {/* DESKTOP GRID */}
         <div className="cms_newsroom desktop_ver">
           <div className="w-dyn-list">
             <div role="list" className="articles_grid general_home w-dyn-items">
               {ARTICLES.slice(0, 3).map((a) => (
-                <div role="listitem" className="article_item w-dyn-item" key={a.href}><ArticleCard a={a} /></div>
+                <div role="listitem" className="article_item w-dyn-item" key={a.href}>
+                  <a aria-label="Read Article" href={a.href} className="article_link w-inline-block">
+                    <div className="image_article"><img src={a.img} loading="lazy" alt={a.title} className="image" /></div>
+                    <div className="content_article">
+                      <div className="tags_higlight">
+                        <div className="news_tag">{a.tag}</div>
+                        <div className="news_tag">{a.date}</div>
+                      </div>
+                      <div className="title_articles"><div className="article_title">{a.title}</div></div>
+                    </div>
+                  </a>
+                </div>
               ))}
             </div>
           </div>
         </div>
 
+        {/* MOBILE SWIPE */}
         <div className="cms_newsroom mobile_ver">
-          <div className="container newsroom_carousel">
-            <div ref={mobileRef} className="splide slider1">
-              <div className="splide__track w-dyn-list">
-                <ul role="list" className="splide__list w-dyn-items">
-                  {ARTICLES.map((a) => (
-                    <li role="listitem" className="splide__slide newsroom_carousel w-dyn-item" key={a.href}><ArticleCard a={a} long /></li>
-                  ))}
-                </ul>
+          <div className="container newsroom_carousel" ref={mobileRootRef}>
+            <div
+              className="newsroom-track"
+              style={{
+                display: 'flex',
+                gap: '0.75rem',
+                overflowX: 'auto',
+                scrollSnapType: 'x mandatory',
+                WebkitOverflowScrolling: 'touch',
+                padding: '4px 10%',
+                scrollbarWidth: 'none',
+              }}
+            >
+              {ARTICLES.map((a) => (
+                <a
+                  key={a.href}
+                  aria-label="Read Article"
+                  href={a.href}
+                  className="newsroom-card"
+                  style={{
+                    flex: '0 0 80%',
+                    minWidth: 0,
+                    scrollSnapAlign: 'center',
+                    background: '#f7fafd',
+                    borderRadius: 6,
+                    padding: 10,
+                    display: 'block',
+                  }}
+                >
+                  <div className="image_article"><img src={a.img} loading="lazy" alt={a.title} className="image" /></div>
+                  <div className="content_article">
+                    <div className="tags_higlight">
+                      <div className="news_tag">{a.tag}</div>
+                      <div className="news_tag">{a.dateLong}</div>
+                    </div>
+                    <div className="title_articles"><div className="article_title">{a.title}</div></div>
+                  </div>
+                </a>
+              ))}
+            </div>
+
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginTop: '1rem', padding: '0 4%' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                {ARTICLES.map((_, i) => (
+                  <span
+                    key={i}
+                    data-dot={i}
+                    style={{
+                      display: 'block',
+                      width: 5,
+                      height: 5,
+                      borderRadius: '50%',
+                      background: i === 0 ? DOT_ACTIVE : DOT_INACTIVE,
+                    }}
+                  />
+                ))}
+              </div>
+              <div style={{ display: 'flex', gap: 12 }}>
+                <button type="button" className="newsroom-prev" aria-label="Previous article" />
+                <button type="button" className="newsroom-next" aria-label="Next article" />
               </div>
             </div>
           </div>

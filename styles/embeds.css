@@ -195,3 +195,163 @@ body { background: #044ab3; }
   .cta-lines { display: flex; align-items: center; justify-content: center; }
   .cta-lines .cta-lines-svg { position: relative !important; left: auto !important; top: auto !important; width: 100% !important; max-width: none !important; transform: scale(2) !important; transform-origin: center center !important; }
 }
+
+/* --- 19. NEWSROOM CARDS (deterministic layout) --- */
+.article_link { display: block; width: 100%; text-decoration: none; border-radius: 6px; }
+.image_article { position: relative; width: 100%; height: auto; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 4px; }
+.image_article .image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.content_article { margin-top: 14px; }
+.tags_higlight { display: flex; gap: 8px; margin-bottom: 12px; }
+.news_tag { font-size: 11px; line-height: 1; padding: 6px 12px; background: #044ab31a; color: #044ab3; border-radius: 3px; }
+.article_title { font-size: 16px; line-height: 1.35; color: #044ab3; }
+
+@media (max-width: 991px) {
+  .image_article { aspect-ratio: 20 / 17; }
+  .article_link { padding: 10px; background: #f4f8fd; }
+  .article_title { font-size: 14px; }
+  .news_tag { font-size: 10px; padding: 5px 10px; }
+}
+
+/* --- 21. MOBILE SLIDER: exact card + panel look --- */
+@media (max-width: 991px) {
+  .container.newsroom_carousel { background: #edf1f8; border-radius: 8px; padding: 12px 0; }
+  .slider1 .article_link { background: #f7fafd; border-radius: 6px; padding: 10px; display: block; }
+  .image_article { position: relative; width: 100%; height: auto; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 4px; }
+  .image_article .image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .content_article { margin-top: 12px; }
+  .tags_higlight { display: flex; gap: 6px; margin-bottom: 10px; }
+  .news_tag { font-size: 10px; line-height: 1; padding: 5px 10px; background: #044ab31a; color: #044ab3; border-radius: 3px; }
+  .article_title { font-size: 14px; line-height: 1.35; color: #044ab3; }
+
+  .slider1 .splide__pagination {
+    position: static; inset: auto; transform: none; margin: 1rem 0 0; padding: 0;
+    display: flex; align-items: center; justify-content: flex-start; gap: 0.5rem;
+  }
+  .slider1 .splide__pagination li { margin: 0; padding: 0; }
+  .slider1 .splide__pagination__page {
+    width: 0.4rem; height: 0.4rem; border: 0; border-radius: 50%;
+    background: rgba(4, 74, 179, 0.3); opacity: 1; transform: none; margin: 0;
+  }
+  .slider1 .splide__pagination__page.is-active { background: #044ab3; }
+
+  .slider1 .splide__arrows {
+    position: static; display: flex; align-items: center; justify-content: flex-end;
+    gap: 0.75rem; margin-top: -1.6rem;
+  }
+  .slider1 .splide__arrow {
+    position: static; left: auto; right: auto; top: auto; transform: none; opacity: 1;
+    width: 2.6rem; height: 2.6rem; border-radius: 4px;
+    background: #fff url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg") center / 1rem no-repeat;
+    border: 1px solid rgba(4, 74, 179, 0.35);
+  }
+  .slider1 .splide__arrow svg { display: none; }
+  .slider1 .splide__arrow--prev { transform: scaleX(-1); }
+  .slider1 .splide__arrow:disabled { opacity: 0.4; }
+}
+
+/* --- 20. MOBILE SLIDER: swipe + dots below + pixel arrows --- */
+html, body { overflow-x: clip; }
+@media (max-width: 991px) {
+  .slider1 .splide__track { overflow: visible; }
+  .slider1 .splide__pagination {
+    position: static; inset: auto; transform: none; margin: 1rem 0 0; padding: 0;
+    display: flex; align-items: center; justify-content: flex-start; gap: 0.5rem;
+  }
+  .slider1 .splide__pagination li { margin: 0; padding: 0; }
+  .slider1 .splide__pagination__page {
+    width: 0.4rem; height: 0.4rem; border: 0; border-radius: 50%;
+    background: rgba(4, 74, 179, 0.35); opacity: 1; transform: none;
+  }
+  .slider1 .splide__pagination__page.is-active { background: #044ab3; transform: scale(1.4); }
+  .slider1 .splide__arrows {
+    position: static; display: flex; align-items: center; justify-content: flex-end;
+    gap: 0.75rem; margin-top: -1.5rem;
+  }
+  .slider1 .splide__arrow {
+    position: static; left: auto; right: auto; top: auto; transform: none; opacity: 1;
+    width: 2.6rem; height: 2.6rem; border-radius: 4px;
+    background: #fff url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg") center / 1rem no-repeat;
+    border: 1px solid rgba(4, 74, 179, 0.35);
+  }
+  .slider1 .splide__arrow svg { display: none; }
+  .slider1 .splide__arrow--prev { transform: scaleX(-1); }
+  .slider1 .splide__arrow:disabled { opacity: 0.4; }
+}
+
+/* --- 21. MOBILE SLIDER: exact card + panel look --- */
+@media (max-width: 991px) {
+  .container.newsroom_carousel { background: #edf1f8; border-radius: 8px; padding: 12px 0; }
+  .slider1 .article_link { background: #f7fafd; border-radius: 6px; padding: 10px; display: block; }
+  .image_article { position: relative; width: 100%; height: auto; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 4px; }
+  .image_article .image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+  .content_article { margin-top: 12px; }
+  .tags_higlight { display: flex; gap: 6px; margin-bottom: 10px; }
+  .news_tag { font-size: 10px; line-height: 1; padding: 5px 10px; background: #044ab31a; color: #044ab3; border-radius: 3px; }
+  .article_title { font-size: 14px; line-height: 1.35; color: #044ab3; }
+
+  .slider1 .splide__pagination {
+    position: static; inset: auto; transform: none; margin: 1rem 0 0; padding: 0;
+    display: flex; align-items: center; justify-content: flex-start; gap: 0.5rem;
+  }
+  .slider1 .splide__pagination li { margin: 0; padding: 0; }
+  .slider1 .splide__pagination__page {
+    width: 0.4rem; height: 0.4rem; border: 0; border-radius: 50%;
+    background: rgba(4, 74, 179, 0.3); opacity: 1; transform: none; margin: 0;
+  }
+  .slider1 .splide__pagination__page.is-active { background: #044ab3; }
+
+  .slider1 .splide__arrows {
+    position: static; display: flex; align-items: center; justify-content: flex-end;
+    gap: 0.75rem; margin-top: -1.6rem;
+  }
+  .slider1 .splide__arrow {
+    position: static; left: auto; right: auto; top: auto; transform: none; opacity: 1;
+    width: 2.6rem; height: 2.6rem; border-radius: 4px;
+    background: #fff url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg") center / 1rem no-repeat;
+    border: 1px solid rgba(4, 74, 179, 0.35);
+  }
+  .slider1 .splide__arrow svg { display: none; }
+  .slider1 .splide__arrow--prev { transform: scaleX(-1); }
+  .slider1 .splide__arrow:disabled { opacity: 0.4; }
+}
+
+/* --- 22. NEWSROOM SWIPE: each card = its own snap page --- */
+@media (max-width: 991px) {
+  .newsroom-track {
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding: 4px 8%;
+  }
+  .newsroom-track::-webkit-scrollbar { display: none; }
+  .newsroom-card {
+    flex: 0 0 84%;
+    min-width: 0;
+    scroll-snap-align: center;
+    background: #f7fafd;
+    border-radius: 6px;
+    padding: 10px;
+    display: block;
+  }
+  .newsroom-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1rem;
+    padding: 0 8%;
+  }
+  .newsroom-dots { display: flex; gap: 0.5rem; }
+  .newsroom-dot { width: 0.4rem; height: 0.4rem; border-radius: 50%; background: rgba(4, 74, 179, 0.3); }
+  .newsroom-dot.is-active { background: #044ab3; }
+  .newsroom-arrows { display: flex; gap: 0.75rem; }
+  .newsroom-prev,
+  .newsroom-next {
+    width: 2.6rem; height: 2.6rem; border-radius: 4px;
+    border: 1px solid rgba(4, 74, 179, 0.35);
+    background: #fff url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg") center / 1rem no-repeat;
+  }
+  .newsroom-prev { transform: scaleX(-1); }
+}
