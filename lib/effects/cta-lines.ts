@@ -4,7 +4,7 @@ export function initCtaLines(root: HTMLElement) {
   const pathLen = (el: SVGPathElement) => {
     try { return el.getTotalLength(); } catch { return 0; }
   };
-  let tweens: gsap.core.Tween[] = [];
+  let tweens: gsap.core.Animation[] = [];
   let started = false;
 
   const startPulseLoops = () => {
