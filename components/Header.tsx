@@ -52,17 +52,12 @@ export default function Header() {
             <Link href="/products" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Products</div></Link>
             <Link href="/partners" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Partners</div></Link>
             <Link href="/company" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Company</div></Link>
-            <Link href="/career" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Careers</div></Link>
             <Link href="/contact" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Contact</div></Link>
           </div>
           <div className="bottom_side">
             <div className="box_sub">
               <div className="splitter_mobile" />
               <div className="title_side"><div>Media</div></div>
-              <div className="sub_links">
-                <Link href="/official-blog" className="link_sub w-inline-block" onClick={closeMenu}><div>Official Blog</div></Link>
-                <Link href="/newsroom" className="link_sub w-inline-block" onClick={closeMenu}><div>Newsroom</div></Link>
-              </div>
             </div>
             <div className="box_sub">
               <div className="splitter_mobile" />

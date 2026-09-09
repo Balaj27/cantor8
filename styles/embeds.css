@@ -878,3 +878,8 @@ html, body { overflow-x: clip; }
     margin-left: 0 !important;
   }
 }
+
+/* --- 35. PRODUCTS STACK: Remove image overlay fade --- */
+.visual_card .overlay_spec {
+  display: none !important;
+}

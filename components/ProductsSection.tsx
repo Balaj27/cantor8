@@ -8,13 +8,11 @@ import ArrowButton from '@/components/ui/ArrowButton';
 import PixelTransition from '@/components/PixelTransition';
 
 const PRODUCTS = [
-  { cat: 'Custody', title: 'C8 Enterprise Wallet', desc: 'Self-custody wallet designed for institutional operations, enabling multi-asset management, high-throughput transfers and fully configurable workflows.', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/69e8e7c60a6abb7aa2a22804_1.avif', href: '/products/c8-enterprise-wallet' },
-  { cat: 'Issuance', title: 'C8 Registry', desc: 'Compliant token issuance engine enabling institutions to create, manage and control digital assets with embedded smart contract logic.', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/69e8e7e111ff24e3c98f554f_2.avif', href: '/products/c8-registry' },
-  { cat: 'Yield', title: 'C8 Vault', desc: 'Staking and yield infrastructure providing access to compliant returns on digital assets within the Canton Network ecosystem.', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/69e8e7fa4812ec414dd4259a_3.avif', href: '/products/c8-vault' },
-  { cat: 'Settlement', title: 'Private Transfer Infrastructure', desc: 'Infrastructure enabling institutions to move digital assets with configurable privacy, controlled disclosure and reliable settlement across complex workflows.', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/69e8e81fe098f5b0efd912cb_4.avif', href: '/products/private-transfer-infrastructure' },
-  { cat: 'Contracts', title: 'DAML Smart Contract Development', desc: 'Custom DAML development enabling institutions to build applications with secure logic, precise control and fully bespoke implementation.', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/69e8e836bfb42beb22debfda_5.avif', href: '/products/daml-smart-contract-development' },
-  { cat: 'Network', title: 'Validator Nodes', desc: 'Canton Network infrastructure for institutional validation with reliable performance, secure operations and accelerated deployment.', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/69e8e850581a392f2a2ade3b_6.avif', href: '/products/validator-nodes' },
-  { cat: 'Liquidity', title: 'Swap & Exchange Modules', desc: 'DeFi-style swap infrastructure enabling institutions to exchange assets with privacy, auditability and final settlement.', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/69e8e8712b289d1273ca9a19_7.avif', href: '/products/swap-exchange-modules' },
+  { cat: 'AI', title: 'Edge AI', desc: 'Advanced artificial intelligence solutions for edge computing environments.', img: '/edge-ai.png', href: '/products/c8-enterprise-wallet' },
+  { cat: 'Firmware', title: 'Firmware Engineering', desc: 'Custom firmware development for embedded systems and IoT devices.', img: '/firmware-engineering.png', href: '/products/c8-registry' },
+  { cat: 'Software', title: 'Software Engineering', desc: 'Custom software development for a wide range of applications and use cases.', img: '/software-engineering.png', href: '/products/c8-vault' },
+  { cat: 'Robotics', title: 'Robotics Engineering', desc: 'Advanced robotics solutions for industrial and commercial applications.', img: '/robotics-engineering.png', href: '/products/private-transfer-infrastructure' },
+  { cat: 'Industrial', title: 'Industrial System Engineering', desc: 'Comprehensive engineering solutions for industrial systems and processes.', img: '/industrial-system-engineering.png', href: '/products/daml-smart-contract-development' },
 ];
 const ARROW = 'https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg';
 
