@@ -4,10 +4,13 @@
 import { useEffect, useRef } from 'react';
 
 /*
-  3 cursor-driven circuit lines, each rendered as a PAIR (main + offset twin):
+  6 cursor-driven circuit lines, each rendered as a PAIR (main + offset twin):
   0 — LEFT   : vertical circuit, follows cursor Y
   1 — RIGHT↑ : upper-right circuit, darts outward with cursor X (fast)
   2 — RIGHT↓ : lower-right circuit, drifts inward against cursor X (slow)
+  3 — CENTER-TOP: horizontal dart across top, follows X with medium speed
+  4 — CENTER-BOTTOM: diagonal sweep from bottom-left, follows Y inverted
+  5 — LEFT-MID: small zigzag on far left, follows X with fast lerp
   Twins share the same motion but use a slightly different dash travel,
   exactly like the BuiltFor main/sub line pairs.
 */
@@ -33,14 +36,38 @@ const PAIRS = [
     lerp: 0.05,
     twin: [0, -30],
   },
+  // NEW: Center-top horizontal dart
+  {
+    d: 'M600 120 H780 C791.046 120 800 128.954 800 140 V200 C800 211.046 808.954 220 820 220 H1100 C1111.05 220 1120 211.046 1120 200 V160 C1120 148.954 1128.95 140 1140 140 H1320',
+    axis: 'x',
+    invert: false,
+    lerp: 0.12,
+    twin: [0, 20],
+  },
+  // NEW: Center-bottom diagonal sweep
+  {
+    d: 'M400 900 V780 C400 768.954 408.954 760 420 760 H540 C551.046 760 560 751.046 560 740 V660 C560 648.954 568.954 640 580 640 H700',
+    axis: 'y',
+    invert: true,
+    lerp: 0.08,
+    twin: [25, 0],
+  },
+  // NEW: Far-left zigzag
+  {
+    d: 'M60 300 V380 C60 391.046 68.9543 400 80 400 H160 C171.046 400 180 408.954 180 420 V500 C180 511.046 171.046 520 160 520 H100 C88.9543 520 80 528.954 80 540 V600',
+    axis: 'x',
+    invert: false,
+    lerp: 0.18,
+    twin: [15, 15],
+  },
 ];
 
 export default function Hero() {
-  const refs = useRef<(SVGPathElement | null)[]>(Array(6).fill(null));
+  const refs = useRef<(SVGPathElement | null)[]>(Array(PAIRS.length * 2).fill(null));
   const state = useRef({
     tx: 0.5,
     ty: 0.5,
-    c: [0.5, 0.5, 0.5],
+    c: Array(PAIRS.length).fill(0.5),
     active: false,
     raf: 0,
   });
