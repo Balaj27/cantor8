@@ -45,9 +45,9 @@ export function initPixelTransition(wrap: HTMLElement, seed: number) {
   const targetEl = wrap.dataset.targetId ? document.getElementById(wrap.dataset.targetId) : null;
   if (!grid || !triggerEl || !targetEl) return () => {};
 
-  const from = wrap.dataset.from || '#044AB3';
+  const from = wrap.dataset.from || '#047857';
   const to = wrap.dataset.to || '#FFFFFF';
-  const accent = wrap.dataset.accent || '#6FE3FF';
+  const accent = wrap.dataset.accent || '#CACACE';
 
   const parent = wrap.parentElement!;
   if (getComputedStyle(parent).position === 'static') parent.style.position = 'relative';

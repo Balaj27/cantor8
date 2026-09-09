@@ -1,0 +1,46 @@
+import type { Metadata } from 'next';
+import PartnersHero from '@/components/PartnersHero';
+import PartnersMain from '@/components/PartnersMain';
+import SupportPartners from '@/components/SupportPartners';
+import Testimonials from '@/components/Testimonials';
+import PixelTransition from '@/components/PixelTransition';
+import CtaSection from '@/components/CtaSection';
+import Footer from '@/components/Footer';
+
+export const metadata: Metadata = {
+  title: 'Partners • Cantor8',
+  description:
+    'Cantor8 partners with financial institutions and tech providers to build secure, compliant digital asset systems on Canton infrastructure.',
+  openGraph: {
+    title: 'Partners • Cantor8',
+    description:
+      'Cantor8 partners with financial institutions and tech providers to build secure, compliant digital asset systems on Canton infrastructure.',
+    images: ['https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a061a710262c8f9d8d61f0e_Partners.avif'],
+  },
+  other: { 'theme-color': '#047857' },
+};
+
+export default function PartnersPage() {
+  return (
+    <>
+      <PartnersHero />
+      <PartnersMain />
+      <div className="transition_cubes">
+        <PixelTransition
+          from="#047857"
+          to="#FFFFFF"
+          accent="#CACACE"
+          triggerId="partners-main"
+          targetId="support-partners"
+          seed={20}
+        />
+      </div>
+      <div data-section="light" className="light--theme" style={{ background: '#ffffff' }}>
+        <SupportPartners />
+        <Testimonials />
+        <CtaSection />
+        <Footer />
+      </div>
+    </>
+  );
+}

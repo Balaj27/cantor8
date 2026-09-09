@@ -12,7 +12,7 @@ const ARTICLES = [
 ];
 
 const DOT_INACTIVE = 'rgba(4, 74, 179, 0.3)';
-const DOT_ACTIVE = '#044ab3';
+const DOT_ACTIVE = '#047857';
 
 export default function Newsroom() {
   const mobileRootRef = useRef<HTMLDivElement>(null);

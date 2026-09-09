@@ -58,7 +58,7 @@ export default function ProductsSection() {
 
   return (
     <section id="products" className="products" ref={wrapperRef as any}>
-         <PixelTransition from="#044AB3" to="#151515" triggerId="built-for" targetId="products" seed={0} />
+         <PixelTransition from="#047857" to="#000000" triggerId="built-for" targetId="products" seed={0} />
       <div className="products_wrapper">
         <div className="flex_products">
           <div className="products_headline"><h2 className="h2 products_heading">Product<br/>Suite</h2></div>

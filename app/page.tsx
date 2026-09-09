@@ -18,7 +18,7 @@ export default function Home() {
       <CuttingEdge />
 
       <div id="light--theme" data-section="light" className="light--theme">
-        <PixelTransition from="#044AB3" to="#FFFFFF" triggerId="cutting-edge" targetId="light--theme" seed={2} />
+        <PixelTransition from="#047857" to="#FFFFFF" triggerId="cutting-edge" targetId="light--theme" seed={2} />
         <Newsroom />
         <CtaSection />
         <Footer />

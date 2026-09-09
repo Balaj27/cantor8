@@ -1,0 +1,246 @@
+/* =========================================================
+   CANTOR8 THEME — Pure Black / White / Silver Gray / Deep Emerald
+   MUST be imported LAST (after globals.css and embeds.css)
+   ========================================================= */
+
+:root {
+  --blue: #047857;  /* Deep Emerald Green */
+  --white: #ffffff; /* White */
+  --black: #000000; /* Pure Black */
+  --gray: #cacace;  /* Silver Gray */
+}
+
+/* ---------- selection + Webflow defaults ---------- */
+body ::selection, body ::-moz-selection { background-color: #ffffff; color: #047857; }
+.w-button { background-color: #047857; }
+.w-input:focus, .w-select:focus { border-color: #047857; }
+.w-checkbox-input--inputType-custom.w--redirected-checked { background-color: #047857; border-color: #047857; }
+.w-checkbox-input--inputType-custom.w--redirected-focus { box-shadow: 0 0 3px 1px #047857; }
+.w-dropdown-link.w--current, .w-nav-link.w--current { color: #047857; }
+
+/* ---------- blue tints -> emerald tints ---------- */
+.news_link { background-color: #04785714; }
+.news_tag { background-color: #0478571a; color: #047857; }
+.chip_box { background-color: #0478571a; }
+.chip_box:hover { background-color: #04785726; }
+.article_link { background-color: #04785714; }
+.article_link:hover { background-color: #04785726; }
+.next_article_item { background-color: #04785714; }
+.next_article_item:hover { background-color: #04785726; }
+.active_article { background-color: #04785714; }
+.backline { background-color: #04785726; }
+.position_item { background-color: #0478571a; }
+.photo_left, .box_info, .box_photo { background-color: #0478571a; }
+.fixed_modal { background-color: #04785740; }
+.pag_dot.general_state { background-color: #04785759; }
+.arrow_testimonials { background-color: #04785726; }
+.arrow_testimonials.left_arrow:hover, .arrow_testimonials.right_arrow:hover { background-color: #04785740; }
+.newsroom_item { border-color: #04785759; }
+.filters_wrapper { background-color: #0478574d; }
+.overlay_hero { background-color: #04785700; background-image: linear-gradient(#04785700, #047857); }
+.overlay_spec { background-color: #04785700; background-image: linear-gradient(#04785700, #047857); }
+.splitter_mobile { background-image: linear-gradient(90deg, #04785700, var(--blue) 50%, #04785700); }
+.photo_background, .gradient_bg { background-image: linear-gradient(#047857, #022c22); }
+.subscribe_button:hover { background-color: #065f46; }
+.message_sent { background-color: #00000000; }
+
+/* ---------- silver gray accents ---------- */
+.splide__pagination__page { background-color: #cacace; }
+.input_field { border-color: #cacace66; }
+.input_field:hover, .input_field:active, .input_field:focus, .input_field:focus-visible { border-color: #cacace; }
+.list_capabilities { border-top-color: #cacace66; border-bottom-color: #cacace66; }
+.list_capabilities_cms { border-top-color: #cacace66; }
+.card_box, .box_short { background-color: #cacace1a; }
+.profile_item { background-color: #cacace26; }
+.name_desc .desc_box { color: #cacace; }
+.products_scroll .tagline_product { color: #cacace; opacity: 1; }
+.products_scroll .text_desc { color: #cacace; }
+.card_desc .p_gen, .black_cards .desc_point_ab .p_gen, .black_cards .p_specific_about, .p_get_ch .p_gen { color: #cacace; }
+.title_contact { color: #cacace; }
+
+/* ---------- emerald pixel arrow (replaces blue arrow-blue.svg) ---------- */
+.arrow_icon.blue,
+.button_wrap .button.blue .arrow_button .arrow_icon,
+.button_wrap .button.blue .arrow_button::after,
+.products .product_card .product_arrow::after,
+.slider1 .splide__arrow,
+.newsroom-prev, .newsroom-next {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cg fill='%23047857'%3E%3Crect x='9' y='2' width='5' height='5'/%3E%3Crect x='7' y='7' width='2' height='2'/%3E%3Crect x='5' y='9' width='2' height='2'/%3E%3Crect x='3' y='11' width='2' height='2'/%3E%3Crect x='2' y='12' width='2' height='2'/%3E%3C/g%3E%3C/svg%3E");
+}
+.arrow_product_link { filter: hue-rotate(-53deg) brightness(0.85); }
+
+/* ---------- section backgrounds ---------- */
+.hero, .partners_hero, .partners_main, .cutting_edge, .contact, .hero_about { background-color: #047857; }
+.products, .black_cards, .products_page, .product_transition { background-color: #000000; }
+.support_partners, .career_light, .news_page, #light--theme { background-color: #f5f5f7; }
+.container.newsroom_carousel { background: #ececef; }
+.slider1 .article_link, .newsroom-card { background: #f4f4f6; }
+
+/* ---------- embeds hardcoded remaps ---------- */
+.corner-line-pulse { stroke: #047857; filter: drop-shadow(0 0 1px rgba(4,120,87,.25)) drop-shadow(0 0 4px rgba(4,120,87,.25)) drop-shadow(0 0 12px rgba(4,120,87,.25)); }
+.cube_career { background: #047857; }
+.cta-lines-svg .cta-cap { fill: #047857; }
+.slider1 .splide__pagination__page { background: rgba(4,120,87,0.35); }
+.slider1 .splide__pagination__page.is-active { background: #047857; }
+.slider1 .splide__arrow, .newsroom-prev, .newsroom-next { border-color: rgba(4,120,87,0.35); }
+.newsroom-dot { background: rgba(4,120,87,0.3); }
+.newsroom-dot.is-active { background: #047857; }
+.article_title, .news_title_outside, .newsrooms_external, .text_news_link { color: #047857; }
+.card_partner { background-color: #047857; }
+.number_card { color: #047857; }
+.heading_cards .h2.blue, .h_people .people_spec, .heading_means .h2.blue, .heading_open .h2.blue, .h1_middle .h1.bigger { color: #047857; }
+.point_number { background: #047857; }
+.title_point { color: #047857; }
+.desc_point { color: rgba(4,120,87,0.75); }
+.p_double_gap .p_gen.blue { color: #047857; }
+.position_title, .location.no_position, .location.no_position a { color: #047857; }
+.position_item { border-color: rgba(4,120,87,0.2); background: #f4f4f6; }
+.name_desc { color: #047857; }
+.quote_testimonial, .quote_symbol { color: #047857; }
+.hero__button { color: #047857; }
+.pp_submit button.button { color: #047857; }
+.pp_submit button.button:hover { background: #f2f2f4; }
+.black_cards .tag_white { color: #000000; }
+/* --- 32. BASE BACKGROUND REMAPS (missed in first pass) --- */
+body { background-color: #047857; }
+.header.is-light-section .menu,
+.header.is-light-section .right_menu { background: #047857; }
+
+/* --- 34. PRODUCT CARD ARTWORK -> DEEP EMERALD --- */
+.product_visual {
+  background-color: #047857 !important;
+}
+.product_visual .image,
+.slider1 .product_visual .image {
+  filter: hue-rotate(-55deg) saturate(1.08) brightness(0.95);
+}
+/* Products page video cards get the same shift */
+.visual_card video {
+  filter: hue-rotate(-55deg) saturate(1.08) brightness(0.95);
+}
+
+/* --- 36. ARROWS & PAGINATION DOTS -> EMERALD --- */
+
+/* 1. Button & Product Arrows (turns blue SVGs/PNGs into emerald via hue-rotate) */
+.arrow_icon.blue,
+.button_wrap .button.blue .arrow_button .arrow_icon,
+.button_wrap .button.blue .arrow_button::after,
+.products .product_card .product_arrow > .arrow_product_link,
+.products .product_card .product_arrow::after,
+.icon_arrow .arrow_primary,
+.icon_arrow::after,
+.splide__arrow,
+.newsroom-prev,
+.newsroom-next {
+  filter: hue-rotate(-55deg) saturate(1.08) brightness(0.95) !important;
+}
+
+/* Carousel arrow borders & backgrounds */
+.splide__arrow,
+.newsroom-prev,
+.newsroom-next {
+  border-color: rgba(4, 120, 87, 0.35) !important;
+  background-color: rgba(4, 120, 87, 0.08) !important;
+}
+
+/* 2. Splide Carousel Dots */
+.splide__pagination__page {
+  background: rgba(4, 120, 87, 0.3) !important;
+}
+.splide__pagination__page.is-active {
+  background: #047857 !important;
+}
+
+/* 3. Newsroom Custom Dots */
+.newsroom-dot {
+  background: rgba(4, 120, 87, 0.3) !important;
+}
+.newsroom-dot.is-active {
+  background: #047857 !important;
+}
+
+/* 4. Testimonial Dots */
+.pag_dot.general_state {
+  background-color: rgba(4, 120, 87, 0.35) !important;
+}
+.pag_dot.active {
+  background-color: #047857 !important;
+}
+
+/* --- 37. BULLETPROOF ARROW RECOLORING (Mask technique) --- */
+
+/* 1. Blue SVG Arrows (CTA buttons, Product cards) -> Exact Emerald */
+.arrow_icon.blue,
+.button_wrap .button.blue .arrow_button .arrow_icon,
+.button_wrap .button.blue .arrow_button::after,
+.products .product_card .product_arrow > .arrow_product_link,
+.products .product_card .product_arrow::after,
+.arrow_product_link {
+  background-image: none !important;
+  background-color: #047857 !important;
+  -webkit-mask-image: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg");
+  mask-image: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg");
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  filter: none !important;
+}
+
+/* 2. Splide Carousel Arrows (Newsroom, Products mobile) -> Exact Emerald */
+.slider1 .splide__arrow {
+  background: #fff !important;
+  position: relative;
+}
+.slider1 .splide__arrow::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #047857;
+  -webkit-mask-size: 1rem;
+  mask-size: 1rem;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+.slider1 .splide__arrow--prev::before {
+  -webkit-mask-image: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a01f963486bda9dd4d1e27c_arrow-left.png");
+  mask-image: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a01f963486bda9dd4d1e27c_arrow-left.png");
+}
+.slider1 .splide__arrow--next::before {
+  -webkit-mask-image: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a01f909797738dc77a28826_5c90ce918ed3e0b7183d6e8e23012664_arrow-slider.png");
+  mask-image: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a01f909797738dc77a28826_5c90ce918ed3e0b7183d6e8e23012664_arrow-slider.png");
+}
+
+/* 3. Newsroom custom arrows */
+.newsroom-prev,
+.newsroom-next {
+  background: #fff !important;
+  position: relative;
+}
+.newsroom-prev::before,
+.newsroom-next::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #047857;
+  -webkit-mask-image: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg");
+  mask-image: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg");
+  -webkit-mask-size: 1rem;
+  mask-size: 1rem;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+.newsroom-prev::before {
+  transform: scaleX(-1);
+}
+
+/* 4. Testimonial PNG arrows (fallback to filter since they are complex PNGs) */
+.arrow_testimonials .image {
+  filter: hue-rotate(-55deg) saturate(1.1) brightness(0.9) !important;
+}

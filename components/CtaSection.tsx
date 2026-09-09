@@ -32,10 +32,10 @@ export default function CtaSection() {
                 @media (max-width: 767px) { .cta-lines-svg .cta-cap { font-size: 15px; } .cta-lines-svg .cta-cap--1,.cta-lines-svg .cta-cap--2,.cta-lines-svg .cta-cap--3,.cta-lines-svg .cta-cap--4 { display: none; } }
                 @media (max-width: 479px) { .cta-lines-svg .cta-cap { font-size: 11px; } }
               `}</style>
-              <linearGradient id="paint0" x1="3.06343" y1="883" x2="1922" y2="883.001" gradientUnits="userSpaceOnUse"><stop stopColor="#044AB3" stopOpacity="0"/><stop offset="0.5" stopColor="#044AB3"/><stop offset="1" stopColor="#044AB3" stopOpacity="0"/></linearGradient>
-              <linearGradient id="paint1" x1="-16.9366" y1="903" x2="1902" y2="903.001" gradientUnits="userSpaceOnUse"><stop stopColor="#044AB3" stopOpacity="0"/><stop offset="0.5" stopColor="#044AB3"/><stop offset="1" stopColor="#044AB3" stopOpacity="0"/></linearGradient>
-              <linearGradient id="paint2" x1="1917" y1="563.863" x2="4.49983" y2="563.862" gradientUnits="userSpaceOnUse"><stop stopColor="#044AB3" stopOpacity="0"/><stop offset="0.5" stopColor="#044AB3"/><stop offset="1" stopColor="#044AB3" stopOpacity="0"/></linearGradient>
-              <linearGradient id="paint3" x1="1937" y1="583.863" x2="24.4998" y2="583.862" gradientUnits="userSpaceOnUse"><stop stopColor="#044AB3" stopOpacity="0"/><stop offset="0.5" stopColor="#044AB3"/><stop offset="1" stopColor="#044AB3" stopOpacity="0"/></linearGradient>
+              <linearGradient id="paint0" x1="3.06343" y1="883" x2="1922" y2="883.001" gradientUnits="userSpaceOnUse"><stop stopColor="#047857" stopOpacity="0"/><stop offset="0.5" stopColor="#047857"/><stop offset="1" stopColor="#047857" stopOpacity="0"/></linearGradient>
+              <linearGradient id="paint1" x1="-16.9366" y1="903" x2="1902" y2="903.001" gradientUnits="userSpaceOnUse"><stop stopColor="#047857" stopOpacity="0"/><stop offset="0.5" stopColor="#047857"/><stop offset="1" stopColor="#047857" stopOpacity="0"/></linearGradient>
+              <linearGradient id="paint2" x1="1917" y1="563.863" x2="4.49983" y2="563.862" gradientUnits="userSpaceOnUse"><stop stopColor="#047857" stopOpacity="0"/><stop offset="0.5" stopColor="#047857"/><stop offset="1" stopColor="#047857" stopOpacity="0"/></linearGradient>
+              <linearGradient id="paint3" x1="1937" y1="583.863" x2="24.4998" y2="583.862" gradientUnits="userSpaceOnUse"><stop stopColor="#047857" stopOpacity="0"/><stop offset="0.5" stopColor="#047857"/><stop offset="1" stopColor="#047857" stopOpacity="0"/></linearGradient>
               <clipPath id="clip0"><rect width="1920" height="1190"/></clipPath>
             </defs>
             <g className="cta-base-group" clipPath="url(#clip0)">
@@ -45,12 +45,12 @@ export default function CtaSection() {
               <path className="cta-base" d={P4} stroke="url(#paint3)" strokeOpacity="0.35" strokeWidth="1"/>
             </g>
             <g className="cta-pulse-group" clipPath="url(#clip0)">
-              <path className="cta-pulse-path" d={P1} stroke="#044AB3" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" opacity="0"/>
-              <path className="cta-pulse-path" d={P2} stroke="#044AB3" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" opacity="0" strokeOpacity="0.9"/>
-              <path className="cta-pulse-path" d={P3} stroke="#044AB3" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" opacity="0"/>
-              <path className="cta-pulse-path" d={P4} stroke="#044AB3" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" opacity="0" strokeOpacity="0.9"/>
+              <path className="cta-pulse-path" d={P1} stroke="#047857" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" opacity="0"/>
+              <path className="cta-pulse-path" d={P2} stroke="#047857" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" opacity="0" strokeOpacity="0.9"/>
+              <path className="cta-pulse-path" d={P3} stroke="#047857" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" opacity="0"/>
+              <path className="cta-pulse-path" d={P4} stroke="#047857" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" opacity="0" strokeOpacity="0.9"/>
             </g>
-            <g className="cta-captions-svg" pointerEvents="none" fill="#044AB3" fontFamily="Fragment Mono, ui-monospace, Menlo, monospace" fontWeight="400">
+            <g className="cta-captions-svg" pointerEvents="none" fill="#047857" fontFamily="Fragment Mono, ui-monospace, Menlo, monospace" fontWeight="400">
               <text className="cta-cap cta-cap--1" opacity="0" letterSpacing="0.08em" textAnchor="start" x="216" y="578">ASSET ISSUANCE</text>
               <text className="cta-cap cta-cap--2" opacity="0" letterSpacing="0.08em" textAnchor="start" x="465" y="486">CUSTODY</text>
               <text className="cta-cap cta-cap--3" opacity="0" letterSpacing="0.08em" textAnchor="middle" x="1436" y="598">EXECUTION</text>

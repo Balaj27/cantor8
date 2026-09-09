@@ -7,7 +7,7 @@ export default function CuttingEdge() {
      const ref = useEffectBinding<HTMLDivElement>(initCuttingEdgePulses);
   return (
     <section id="cutting-edge" className="cutting_edge">
-         <PixelTransition from="#151515" to="#044AB3" triggerId="products" targetId="cutting-edge" seed={1} />
+         <PixelTransition from="#000000" to="#047857" triggerId="products" targetId="cutting-edge" seed={1} />
       <div ref={ref} className="wrapper_general cutting_edge_wrap">
         <div className="heading_cutting">
           <h2 className="h2">At the cutting-edge <br/>of Institutional Workflows</h2>
