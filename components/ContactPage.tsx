@@ -24,7 +24,7 @@ export default function ContactPage() {
   const handleEmailCopy = async (e: React.MouseEvent) => {
     e.preventDefault();
     try {
-      await navigator.clipboard.writeText('info@cantor8.tech');
+      await navigator.clipboard.writeText('info@ArtifexLabs.tech');
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -66,7 +66,7 @@ export default function ContactPage() {
                   <div className="partnership_info">
                     <div className="title_contact">General & Partnership</div>
                     <a href="#" onClick={handleEmailCopy} className="contact_link w-inline-block">
-                      <div>{copied ? 'Copied to clipboard' : 'info@cantor8.tech'}</div>
+                      <div>{copied ? 'Copied to clipboard' : 'info@Artifex Labs.tech'}</div>
                     </a>
                   </div>
                 </div>

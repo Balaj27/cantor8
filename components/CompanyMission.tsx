@@ -16,7 +16,7 @@ const CARDS = [
   {
     tag: 'Operations',
     title: 'Operational Financial Systems',
-    desc: 'Cantor8 works inside large-scale financial operations, where transaction flows, internal processes and system reliability define day-to-day activity. Our infrastructure supports how organisations move value, reconcile activity and maintain consistency across multiple interconnected systems.',
+    desc: 'Artifex Labs works inside large-scale financial operations, where transaction flows, internal processes and system reliability define day-to-day activity. Our infrastructure supports how organisations move value, reconcile activity and maintain consistency across multiple interconnected systems.',
   },
   {
     tag: 'Infrastructure',

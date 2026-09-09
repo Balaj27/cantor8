@@ -19,12 +19,12 @@ export default function CareerPositions() {
                 <div className="rest_info">
                   <div className="location no_position">
                     <div>
-                      If you believe you could contribute to the future of Cantor8, please send your CV and a short introduction to{' '}
-                      <a href="mailto:reni@cantor8.tech">reni@cantor8.tech</a>.
+                      If you believe you could contribute to the future of Artifex Labs, please send your CV and a short introduction to{' '}
+                      <a href="mailto:reni@Artifex Labs.tech">reni@Artifex Labs.tech</a>.
                     </div>
                   </div>
                   <a
-                    href="mailto:reni@cantor8.tech?subject=Career"
+                    href="mailto:reni@Artifex Labs.tech?subject=Career"
                     className="arrow_link no_positions w-inline-block"
                   >
                     <img

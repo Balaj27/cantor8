@@ -7,7 +7,7 @@ const TESTIMONIALS = [
     name: 'Wook Lee',
     role: 'CEO at EDENA Capital Partners',
     quote:
-      "Canton Network's unique advantages in compliant privacy were clear to us, and Cantor8's positioning as the ecosystem's leading infrastructure provider is unmatched. Working with Philip and the team has been a fantastic experience and we at EDENA look forward to doing more with them in 2026 and beyond",
+      "Canton Network's unique advantages in compliant privacy were clear to us, and Artifex Labs's positioning as the ecosystem's leading infrastructure provider is unmatched. Working with Philip and the team has been a fantastic experience and we at EDENA look forward to doing more with them in 2026 and beyond",
     photo:
       'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a053c7d21c8dd7f8642719a_images.avif',
   },
@@ -15,7 +15,7 @@ const TESTIMONIALS = [
     name: 'Evie Bennett',
     role: 'Cambridge University Blockchain Society',
     quote:
-      'I really enjoyed working with Cantor8. They were proactive, easy to communicate with, and helped turn the idea into a polished experience that felt meaningful!',
+      'I really enjoyed working with Artifex Labs. They were proactive, easy to communicate with, and helped turn the idea into a polished experience that felt meaningful!',
     photo:
       'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a1c2b101f5da43c339e64f6_lance-reis-4rXKVYy-TOk-unsplash.avif',
   },

@@ -3,10 +3,10 @@ import { useState } from 'react';
 import Link from 'next/link';
 
 const MENUS = [
-  { title: 'Company', links: [['Home', '/'], ['Products', '/products'], ['Partners', '/partners'], ['Company', '/company'], ['Career', '/career'], ['Docs', 'https://cantor8.mintlify.app/']] },
+  { title: 'Company', links: [['Home', '/'], ['Products', '/products'], ['Partners', '/partners'], ['Company', '/company'], ['Career', '/career'], ['Docs', 'https://Artifex Labs.mintlify.app/']] },
   { title: 'Products', links: [['C8 Enterprise Wallet', '/products/c8-enterprise-wallet'], ['C8 Registry', '/products/c8-registry'], ['C8 Vault', '/products/c8-vault'], ['Private Transfer Infrastructure', '/products/private-transfer-infrastructure'], ['DAML Smart Contract Development', '/products/daml-smart-contract-development'], ['Validator Nodes', '/products/validator-nodes'], ['Swap & Exchange Modules', '/products/swap-exchange-modules']] },
   { title: 'Media', links: [['Newsroom', '/newsroom'], ['Official Blog', '/official-blog']] },
-  { title: 'Social Media', links: [['LinkedIn, Cantor8', 'https://www.linkedin.com/company/cantor8'], ['X (Twitter), Cantor8', 'https://x.com/cantor8'], ['X (Twitter), C8 Wallet', 'https://x.com/C8Wallet']] },
+  { title: 'Social Media', links: [['LinkedIn, Artifex Labs', 'https://www.linkedin.com/company/Artifex Labs'], ['X (Twitter), Artifex Labs', 'https://x.com/Artifex Labs'], ['X (Twitter), C8 Wallet', 'https://x.com/C8Wallet']] },
 ];
 
 export default function Footer() {
@@ -27,7 +27,7 @@ export default function Footer() {
           <div className="subscribe_newsletter">
             <div className="w-form">
               <form onSubmit={onSubmit} className="form_subscribe" aria-label="Footer Form">
-                <div className="title_subscribe">Talk with<br />an expert at Cantor8</div>
+                <div className="title_subscribe">Talk with<br />an expert at Artifex Labs</div>
                 <div className="subscribe_form">
                   <input className="input_field w-input" name="email" placeholder="E-mail Address" type="email" required />
                   <button type="submit" className="subscribe_button w-button"><div><span className="line-inner" data-text="Subscribe">Subscribe</span></div></button>
@@ -35,12 +35,12 @@ export default function Footer() {
               </form>
               {status === 'done' && (
                 <div className="thanks_footer w-form-done" style={{ display: 'block' }}>
-                  <div>Thanks for subscribing. You’re now connected to the latest Cantor8 updates, product releases, research, and institutional ecosystem developments.</div>
+                  <div>Thanks for subscribing. You're now connected to the latest Artifex Labs updates, product releases, research, and institutional ecosystem developments.</div>
                 </div>
               )}
               {status === 'error' && (
                 <div className="error_form w-form-fail" style={{ display: 'block' }}>
-                  <div>Something doesn’t look right. Please check your email address and try again.</div>
+                  <div>Something doesn't look right. Please check your email address and try again.</div>
                 </div>
               )}
             </div>
@@ -71,10 +71,10 @@ export default function Footer() {
         <div className="last_line">
           <div className="flex_last">
             <div className="logo_footer">
-              <img loading="lazy" src="https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ba0bebf2f21a6d102fc5_7dc3c5babcb84e9e1fccd29199ccd246_Cantor8%20Logo.svg" alt="Cantor8 Logotype, svg, white" className="image" />
+              <img loading="lazy" src="/artifex_labs-nobg.png" alt="Artidex Labs Logotype" className="image" />
             </div>
             <div className="mobile_line">
-              <div className="caption_box"><div>©{year} Cantor8</div></div>
+              <div className="caption_box"><div>©{year} Artifex Labs</div></div>
               <div className="caption_box only_mobile">
                 <div>All Rights Reserved.</div>
                 <div><span className="low_op">Website by</span> <a href="https://artemiilebedev.com" target="_blank" className="last_cap_link">Artemii Lebedev</a></div>

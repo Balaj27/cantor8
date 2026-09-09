@@ -18,7 +18,7 @@ export default function CtaSection() {
             <div className="tag_txt"><div className="cube_tag blue" /><div>let’s work</div></div>
           </div>
           <div className="heading_cta">
-            <h2 className="h2 blue">Start building on  Canton with Cantor8</h2>
+            <h2 className="h2 blue">Start building on  Canton with Artifex Labs</h2>
             <div className="button_wrap"><ArrowButton href="/contact" label="Get in Touch" blue /></div>
           </div>
         </div>

@@ -63,7 +63,7 @@ export default function ProductsSection() {
         <div className="flex_products">
           <div className="products_headline"><h2 className="h2 products_heading">Product<br/>Suite</h2></div>
           <div className="p_right_products">
-            <div className="p_gen">A complete set of customisable infrastructure products, built to allow institutions to access Canton Network and its advantages. Cantor8’s product suite covers the end-to-end process of bringing assets onchain, through compliant issuance, to management, custody, and transfer.</div>
+            <div className="p_gen">A complete set of customisable infrastructure products, built to allow institutions to access Canton Network and its advantages. Artifex Labs’s product suite covers the end-to-end process of bringing assets onchain, through compliant issuance, to management, custody, and transfer.</div>
             <div className="button_wrap">
               <ArrowButton href="/products" label="Discover Products" />
             </div>
@@ -108,7 +108,7 @@ export default function ProductsSection() {
             <div className="heading_side"><h2 className="h2 smallest">Built for real-world financial systems</h2></div>
             <div className="content_bottom">
               <div className="bottom_flex">
-                <div className="p_gen">Cantor8 enables institutions to operate digital assets within structured, compliant environments. From asset issuance to execution, every component is designed to integrate seamlessly with existing financial systems and workflows.</div>
+                <div className="p_gen">Artifex Labs enables institutions to operate digital assets within structured, compliant environments. From asset issuance to execution, every component is designed to integrate seamlessly with existing financial systems and workflows.</div>
                 <div className="button_wrap">
                   <ArrowButton href="/partners" label="Partners" />
                 </div>

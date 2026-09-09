@@ -10,7 +10,7 @@ export default function CompanyHero() {
       <div className="wrapper_gen about_hero">
         <div className="about_flex">
           <div>
-            <h1 className="h1 about_spec">Cantor8</h1>
+            <h1 className="h1 about_spec">Artifex Labs</h1>
           </div>
           <div className="part_right">
             <div className="md_ch">
@@ -26,13 +26,13 @@ export default function CompanyHero() {
             <div className="box_about">
               <div className="ch_about">
                 <h2 className="h2 small_heading">
-                  What Cantor8<br />
+                  What Artifex Labs<br />
                   is built on
                 </h2>
               </div>
               <div className="p_about_ch">
                 <div className="p_gen">
-                  Cantor8 was founded by a team of engineers, founders and researchers with experience across financial systems, blockchain infrastructure and applied cryptography.{' '}
+                  Artifex Labs was founded by a team of engineers, founders and researchers with experience across financial systems, blockchain infrastructure and applied cryptography.{' '}
                 </div>
               </div>
               <div className="p_about_ch">

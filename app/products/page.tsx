@@ -5,11 +5,11 @@ import CtaSection from '@/components/CtaSection';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Products • Cantor8',
+  title: 'Products • Artifex Labs',
   description:
     'Institutional digital asset infrastructure: custody, issuance, yield, settlement, smart contracts, validator nodes & liquidity solutions on Canton Network.',
   openGraph: {
-    title: 'Products • Cantor8',
+    title: 'Products • Artifex Labs',
     description:
       'Institutional digital asset infrastructure: custody, issuance, yield, settlement, smart contracts, validator nodes & liquidity solutions on Canton Network.',
     images: ['https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a061a724caa99a38533b4f2_Products.avif'],

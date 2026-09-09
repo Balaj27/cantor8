@@ -29,7 +29,7 @@ export default function PartnersMain() {
             </div>
             <div className="p_partners_gen">
               <div className="p_gen">
-                Cantor8 collaborates with financial institutions, infrastructure providers and academic organisations to build a unified ecosystem on Canton. This network enables partners to issue, manage and transfer digital assets within a shared framework of privacy, compliance and interoperability.
+                Artifex Labs collaborates with financial institutions, infrastructure providers and academic organisations to build a unified ecosystem on Canton. This network enables partners to issue, manage and transfer digital assets within a shared framework of privacy, compliance and interoperability.
               </div>
             </div>
           </div>

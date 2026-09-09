@@ -11,19 +11,15 @@ export default function Header() {
   const lightHeaderRoutes = ['/newsroom', '/official-blog', '/contact', '/career', '/company'];
   const isLightHeader = lightHeaderRoutes.includes(pathname);
 
-  const defaultLogo =
-    'https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ba0bebf2f21a6d102fc5_7dc3c5babcb84e9e1fccd29199ccd246_Cantor8%20Logo.svg';
-  const blueLogo =
-    'https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69ea732f6cfb9979383b9816_a7b737e5a3dc13e808efd09d2ab824e3_Cantor8%20Logo%20Blue.svg';
+  // Local logo from public folder
+  const logo = '/artifex_labs-nobg.png';
 
-  const currentLogo = isLightHeader ? blueLogo : defaultLogo;
-
-  // 1. Auto-close menu when route changes
+  // Auto-close menu when route changes
   useEffect(() => {
     setIsMenuOpen(false);
   }, [pathname]);
 
-  // 2. Lock body scroll when menu is open
+  // Lock body scroll when menu is open
   useEffect(() => {
     if (isMenuOpen) {
       document.body.style.overflow = 'hidden';
@@ -56,6 +52,7 @@ export default function Header() {
             <Link href="/products" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Products</div></Link>
             <Link href="/partners" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Partners</div></Link>
             <Link href="/company" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Company</div></Link>
+            <Link href="/career" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Careers</div></Link>
             <Link href="/contact" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Contact</div></Link>
           </div>
           <div className="bottom_side">
@@ -71,11 +68,11 @@ export default function Header() {
               <div className="splitter_mobile" />
               <div className="title_side"><div>Stay in touch</div></div>
               <div className="sub_links">
-                <a href="https://www.linkedin.com/company/cantor8" target="_blank" rel="noopener noreferrer" className="link_sub w-inline-block" onClick={closeMenu}>
-                  <div className="sub_caption">LinkedIn, <sup>Cantor8</sup></div>
+                <a href="https://www.linkedin.com/company/Artifex-Labs" target="_blank" rel="noopener noreferrer" className="link_sub w-inline-block" onClick={closeMenu}>
+                  <div className="sub_caption">LinkedIn, <sup>Artifex Labs</sup></div>
                 </a>
-                <a href="https://x.com/cantor8" target="_blank" rel="noopener noreferrer" className="link_sub w-inline-block" onClick={closeMenu}>
-                  <div className="sub_caption">X (Twitter), <sup>Cantor8</sup></div>
+                <a href="https://x.com/Artifex-Labs" target="_blank" rel="noopener noreferrer" className="link_sub w-inline-block" onClick={closeMenu}>
+                  <div className="sub_caption">X (Twitter), <sup>Artifex Labs</sup></div>
                 </a>
                 <a href="https://x.com/C8Wallet" target="_blank" rel="noopener noreferrer" className="link_sub w-inline-block" onClick={closeMenu}>
                   <div className="sub_caption">X (Twitter), <sup>C8 Wallet</sup></div>
@@ -96,7 +93,7 @@ export default function Header() {
                   className="svg_logo"
                   style={{
                     opacity: 1,
-                    backgroundImage: `url("${currentLogo}")`,
+                    backgroundImage: `url("${logo}")`,
                   }}
                 />
               </Link>

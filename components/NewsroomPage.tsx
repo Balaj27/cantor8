@@ -4,10 +4,10 @@ const NEWS = [
   {
     tag: 'Partnership',
     date: '5.13.2026',
-    title: 'Banking Africa: Cantor8 Moves Deeper Into Africa’s Mobile Money Sector via Yiksi Limited',
-    href: 'https://markets.businessinsider.com/news/currencies/banking-africa-cantor8-moves-deeper-into-africa-s-mobile-money-sector-via-yiksi-limited-1036144365',
+    title: 'Banking Africa: Artifex Labs Moves Deeper Into Africa’s Mobile Money Sector via Yiksi Limited',
+    href: 'https://markets.businessinsider.com/news/currencies/banking-africa-Artifex Labs-moves-deeper-into-africa-s-mobile-money-sector-via-yiksi-limited-1036144365',
     img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a05fdea622279e38bf49881_Somalia%203%20(1).avif',
-    alt: 'Banking Africa: Cantor8 Moves Deeper Into Africa’s Mobile Money Sector via Yiksi Limited',
+    alt: 'Banking Africa: Artifex Labs Moves Deeper Into Africa’s Mobile Money Sector via Yiksi Limited',
   },
   {
     tag: 'Product',

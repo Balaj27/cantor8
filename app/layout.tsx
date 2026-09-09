@@ -6,7 +6,7 @@ import '../styles/embeds.css';
 import '../styles/theme-overrides.css';   // <-- add this line
 
 export const metadata: Metadata = {
-  title: 'Cantor8: Enterprise Infrastructure for Canton Network',
+  title: 'Artifex Labs: Enterprise Infrastructure for Canton Network',
   description:
     'Unified infrastructure for institutional digital asset operations on Canton. Issuance, custody, execution & settlement in one configurable system.',
 };

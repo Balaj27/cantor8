@@ -55,7 +55,7 @@ export default function BuiltFor() {
               <div className="md_txt">From issuance to execution within a single configurable system</div>
             </div>
             <div className="p_wrap lines_box">
-              <div className="p_gen">Cantor8 delivers a unified infrastructure layer for institutions operating on Canton, combining asset issuance, custody and execution within a single configurable system. Each component is modular and designed for control, enabling institutions to define workflows, permissions and execution logic while integrating seamlessly with existing financial systems.</div>
+              <div className="p_gen">Artifex Labs delivers a unified infrastructure layer for institutions operating on Canton, combining asset issuance, custody and execution within a single configurable system. Each component is modular and designed for control, enabling institutions to define workflows, permissions and execution logic while integrating seamlessly with existing financial systems.</div>
             </div>
             <div className="button_wrap">
               <ArrowButton href="/company" label="The Company" />

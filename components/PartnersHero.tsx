@@ -8,7 +8,7 @@ export default function PartnersHero() {
       <div className="hero_partners">
         <div>
           <h1 className="h1">
-            Cantor8's<br />
+            Artifex Labs's<br />
             Industry Partners
           </h1>
         </div>
@@ -16,7 +16,7 @@ export default function PartnersHero() {
           <div className="p_partners">
             <div className="p_wrap_partners">
               <div className="p_gen">
-                Cantor8 provides partners with direct access to institutional-grade
+                Artifex Labs provides partners with direct access to institutional-grade
                 infrastructure on Canton, enabling the development, integration and
                 scaling of digital asset workflows within a secure and compliant
                 environment.
