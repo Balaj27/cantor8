@@ -115,9 +115,9 @@ export default function Hero() {
       <div className="hero__content">
         <div className="hero__text-wrapper">
           <h1 className="hero__title">
-            Enterprise-Grade
+            We Help You
             <br />
-            Infrastructure on Canton
+            Engineer the Future.
           </h1>
           <a href="/contact" className="button hero__button">
             Get in Touch

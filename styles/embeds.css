@@ -883,3 +883,77 @@ html, body { overflow-x: clip; }
 .visual_card .overlay_spec {
   display: none !important;
 }
+
+/* --- Partner names styling --- */
+.partner_name {
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.3;
+  opacity: 0.9;
+}
+
+.partner_box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- 36. PRODUCT IMAGES: fit fully inside cards, no cropping --- */
+.product_visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.product_visual img,
+.product_visual .image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain !important;
+  padding: 0.75em;
+  box-sizing: border-box;
+}
+
+/* Products page stack cards (the absolute-positioned media) */
+.visual_card img.video,
+.visual_card .video {
+  object-fit: contain !important;
+  padding: 0.75em;
+  box-sizing: border-box;
+}
+
+/* --- 37. SQUARE PRODUCT ART: 1:1 containers = exact fit, no crop --- */
+.product_visual {
+  width: 100%;
+  height: auto !important;
+  aspect-ratio: 1 / 1;
+  background-color: transparent;
+}
+.product_visual img,
+.product_visual .image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover !important;      /* square art in square box = perfect fit */
+  padding: 0 !important;
+  mix-blend-mode: normal !important; /* stop the screen-blend wash-out */
+  display: block;
+}
+
+/* Products-page stack cards (same square artwork) */
+.visual_card {
+  height: auto !important;
+  aspect-ratio: 1 / 1;
+  background: transparent;
+}
+.visual_card img.video,
+.visual_card .video {
+  object-fit: cover !important;
+  padding: 0 !important;
+}
+
+/* Let mobile cards grow to fit the square art instead of clipping */
+@media (max-width: 991px) {
+  .product_item { height: auto !important; }
+}
