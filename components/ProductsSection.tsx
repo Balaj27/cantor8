@@ -12,7 +12,7 @@ const PRODUCTS = [
   { cat: 'Firmware', title: 'Firmware Engineering', desc: 'Custom firmware development for embedded systems and IoT devices.', img: '/firmware-engineering.png', href: '/products/c8-registry' },
   { cat: 'Software', title: 'Software Engineering', desc: 'Custom software development for a wide range of applications and use cases.', img: '/software-engineering.png', href: '/products/c8-vault' },
   { cat: 'Robotics', title: 'Robotics Engineering', desc: 'Advanced robotics solutions for industrial and commercial applications.', img: '/robotics-engineering.png', href: '/products/private-transfer-infrastructure' },
-  { cat: 'Industrial', title: 'Industrial System Engineering', desc: 'Comprehensive engineering solutions for industrial systems and processes.', img: '/industrial-system-engineering.png', href: '/products/daml-smart-contract-development' },
+  { cat: 'Industrial', title: 'Industrial System Engineering', desc: 'Comprehensive engineering solutions for industrial systems and processes.', img: '/industrialsystemengineering.png', href: '/products/daml-smart-contract-development' },
 ];
 const ARROW = 'https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg';
 
