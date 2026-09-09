@@ -21,10 +21,16 @@ export default function ProductsStack() {
   const rootRef = useEffectBinding<HTMLDivElement>(initProductsStack);
 
   // Hover-to-play videos on desktop (like the original)
+    // Hover-to-play videos on desktop (like the original)
   useEffect(() => {
     const mq = window.matchMedia('(min-width: 992px) and (hover: hover) and (pointer: fine)');
     const slides = Array.from(document.querySelectorAll<HTMLElement>('.tricks-slider_slide'));
-    const pauseAll = () => slides.forEach((s) => s.querySelector('video.video')?.pause());
+    
+    const pauseAll = () => slides.forEach((s) => {
+      const video = s.querySelector<HTMLVideoElement>('video.video');
+      video?.pause();
+    });
+
     const onEnter = (e: Event) => {
       if (!mq.matches) return;
       const v = (e.currentTarget as HTMLElement).querySelector<HTMLVideoElement>('video.video');
@@ -32,14 +38,19 @@ export default function ProductsStack() {
       pauseAll();
       v.play().catch(() => {});
     };
+    
     const onLeave = (e: Event) => {
-      (e.currentTarget as HTMLElement).querySelector<HTMLVideoElement>('video.video')?.pause();
+      const v = (e.currentTarget as HTMLElement).querySelector<HTMLVideoElement>('video.video');
+      v?.pause();
     };
+
     slides.forEach((s) => {
       s.addEventListener('mouseenter', onEnter);
       s.addEventListener('mouseleave', onLeave);
     });
+    
     if (mq.matches) pauseAll();
+    
     return () => {
       slides.forEach((s) => {
         s.removeEventListener('mouseenter', onEnter);
