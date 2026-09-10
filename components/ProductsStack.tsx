@@ -7,11 +7,11 @@ import { initProductsStack } from '@/lib/effects/products-stack';
 const ARROW = 'https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg';
 
 const PRODUCTS = [
-  { cat: 'AI', title: 'Edge AI', desc: 'Advanced artificial intelligence solutions for edge computing environments.', img: '/edge-ai.png', href: '/products/c8-enterprise-wallet' },
-  { cat: 'Firmware', title: 'Firmware Engineering', desc: 'Custom firmware development for embedded systems and IoT devices.', img: '/firmware-engineering.png', href: '/products/c8-registry' },
-  { cat: 'Software', title: 'Software Engineering', desc: 'Custom software development for a wide range of applications and use cases.', img: '/software-engineering.png', href: '/products/c8-vault' },
-  { cat: 'Robotics', title: 'Robotics Engineering', desc: 'Advanced robotics solutions for industrial and commercial applications.', img: '/robotics-engineering.png', href: '/products/private-transfer-infrastructure' },
-  { cat: 'Industrial', title: 'Industrial System Engineering', desc: 'Comprehensive engineering solutions for industrial systems and processes.', img: '/Industrialsystemengineering.png', href: '/products/daml-smart-contract-development' },
+  { cat: 'AI', title: 'Edge AI', desc: 'Advanced artificial intelligence solutions for edge computing environments.', img: '/104.png', href: '/products/c8-enterprise-wallet' },
+  { cat: 'Firmware', title: 'Firmware Engineering', desc: 'Custom firmware development for embedded systems and IoT devices.', img: '/102.png', href: '/products/c8-registry' },
+  { cat: 'Software', title: 'Software Engineering', desc: 'Custom software development for a wide range of applications and use cases.', img: '/105.png', href: '/products/c8-vault' },
+  { cat: 'Robotics', title: 'Robotics Engineering', desc: 'Advanced robotics solutions for industrial and commercial applications.', img: '/103.png', href: '/products/private-transfer-infrastructure' },
+  { cat: 'Industrial', title: 'Industrial System Engineering', desc: 'Comprehensive engineering solutions for industrial systems and processes.', img: '/101.png', href: '/products/daml-smart-contract-development' },
 ];
 
 export default function ProductsStack() {
@@ -29,10 +29,9 @@ export default function ProductsStack() {
                 <div role="listitem" className="tricks-slider_slide w-dyn-item" key={p.href}>
                   <Link aria-label={p.title} href={p.href} className="link_product w-inline-block">
                     <div className="tricks-slider_wrap">
+                      {/* Image now sizes the card (no absolute cover, no crop) */}
                       <div className="visual_card">
-                        {/* Using className="video" so it inherits the exact same absolute positioning and object-fit:cover styles */}
-                        <img src={p.img} alt={p.title} loading="lazy" className="video" />
-                        <div className="overlay_spec" />
+                        <img src={p.img} alt={p.title} loading="lazy" className="stack_visual" />
                       </div>
                       <div className="content_above">
                         <div className="tag_link products_only">

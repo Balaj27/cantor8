@@ -41,8 +41,8 @@ export default function CuttingEdge() {
             <div className="content_box">
               <div className="cube_tag"/>
               <div className="flex_content">
-                <div><div className="txt_title">Tokenised Assets</div></div>
-                <div className="p_ch"><div className="p_gen smaller">Issuance and lifecycle management of digital securities and real-world assets with embedded compliance, permissions and control at the smart contract level. Designed to support complex ownership structures, transfers and regulatory requirements across jurisdictions.</div></div>
+                <div><div className="txt_title">State-Backed IP Protection</div></div>
+                <div className="p_ch"><div className="p_gen smaller">As part of our core mission, protecting proprietary code is the highest priority. To provide absolute peace of mind, Artifex Labs operates under a unique framework backed directly by the Government of Pakistan. This state-level endorsement acts as an official legal safety net for your company—guaranteeing that your IP is completely secure, your contracts are legally binding, and your business relationship is protected by government-certified legal safeguards. We have eliminated cross-border risks so you can focus entirely on building elite technology.</div></div>
               </div>
             </div>
           </div>
@@ -50,8 +50,8 @@ export default function CuttingEdge() {
             <div className="content_box">
               <div className="cube_tag"/>
               <div className="flex_content">
-                <div><div className="txt_title">Treasury Operations</div></div>
-                <div className="p_ch"><div className="p_gen smaller">Secure and private movement of funds across internal systems, counterparties and jurisdictions. Enables institutions to manage liquidity, settlements and treasury flows with full control over visibility, execution and reporting.</div></div>
+                <div><div className="txt_title">Advanced Technical Pedigree</div></div>
+                <div className="p_ch"><div className="p_gen smaller">Through our partnerships and involvement in the collaborative research ecosystem. You gain access to the absolute culmination of Pakistani IT talent. We have an exclusive, direct pipeline to the top .1% of computer science minds, advanced cryptography labs, and mathematical talent. We deploy these elite research-grade minds to solve your most complex, non-trivial engineering challenges.</div></div>
               </div>
             </div>
           </div>
@@ -59,8 +59,8 @@ export default function CuttingEdge() {
             <div className="content_box">
               <div className="cube_tag"/>
               <div className="flex_content">
-                <div><div className="txt_title">Payments & Payroll</div></div>
-                <div className="p_ch"><div className="p_gen smaller">Automated distribution of digital assets across employees, partners and global entities. Supports recurring payments, permissioned access and configurable workflows tailored to institutional operations.</div></div>
+                <div><div className="txt_title">Institutional-Grade Governance</div></div>
+                <div className="p_ch"><div className="p_gen smaller">We specialize in the deeply technical engineering tasks that ordinary development shops cannot handle. From embedding compliance rules directly into the smart contract level to handling highly complex digital asset lifecycles, we build bulletproof, audit-ready software architecture. We design sophisticated frameworks built to withstand rigorous regulatory checks and heavy enterprise scaling.</div></div>
               </div>
             </div>
           </div>

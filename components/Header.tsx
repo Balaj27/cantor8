@@ -1,18 +1,83 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef, useCallback } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 export default function Header() {
   const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isOverLight, setIsOverLight] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
+  const rafRef = useRef(0);
 
-  const lightHeaderRoutes = ['/newsroom', '/official-blog', '/contact', '/career', '/company'];
-  const isLightHeader = lightHeaderRoutes.includes(pathname);
+  // Detect if header is over a light-colored section
+  const checkBackground = useCallback(() => {
+    const header = headerRef.current;
+    if (!header) return;
 
-  // Local logo from public folder
-  const logo = '/artifex_labs-nobg.png';
+    const headerRect = header.getBoundingClientRect();
+    // Sample point: center-x of header, bottom edge of header
+    const sampleX = headerRect.left + headerRect.width / 2;
+    const sampleY = headerRect.top + headerRect.height / 2;
+
+    // Temporarily hide header so elementsFromPoint sees what's behind it
+    header.style.pointerEvents = 'none';
+    header.style.visibility = 'hidden';
+
+    const elements = document.elementsFromPoint(sampleX, sampleY);
+
+    header.style.pointerEvents = '';
+    header.style.visibility = '';
+
+    let light = false;
+
+    for (const el of elements) {
+      // Skip the header itself and its children
+      if (header.contains(el)) continue;
+
+      const bg = getComputedStyle(el).backgroundColor;
+      if (!bg || bg === 'transparent' || bg === 'rgba(0, 0, 0, 0)') continue;
+
+      // Parse the rgb/rgba value
+      const match = bg.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/);
+      if (match) {
+        const r = parseInt(match[1]);
+        const g = parseInt(match[2]);
+        const b = parseInt(match[3]);
+        // Perceived brightness formula
+        const brightness = (r * 299 + g * 587 + b * 114) / 1000;
+        light = brightness > 160;
+      }
+      break; // Use the first non-transparent background
+    }
+
+    setIsOverLight(light);
+  }, []);
+
+  useEffect(() => {
+    // Check on scroll using rAF for smooth performance
+    const onScroll = () => {
+      cancelAnimationFrame(rafRef.current);
+      rafRef.current = requestAnimationFrame(checkBackground);
+    };
+
+    // Initial check
+    checkBackground();
+
+    // Small delay to re-check after page content renders
+    const timeout = setTimeout(checkBackground, 300);
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+
+    return () => {
+      clearTimeout(timeout);
+      cancelAnimationFrame(rafRef.current);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  }, [pathname, checkBackground]);
 
   // Auto-close menu when route changes
   useEffect(() => {
@@ -21,18 +86,15 @@ export default function Header() {
 
   // Lock body scroll when menu is open
   useEffect(() => {
-    if (isMenuOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
-    }
-    return () => {
-      document.body.style.overflow = '';
-    };
+    document.body.style.overflow = isMenuOpen ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
   }, [isMenuOpen]);
 
   const toggleMenu = () => setIsMenuOpen((prev) => !prev);
   const closeMenu = () => setIsMenuOpen(false);
+
+  // Dynamic logo based on what's behind the header
+  const logo = isOverLight ? '/artifex_labs-green-nobg.png' : '/artifex_labs-nobg.png';
 
   return (
     <>
@@ -79,7 +141,7 @@ export default function Header() {
       </div>
 
       {/* --- HEADER --- */}
-      <header className={`header ${isLightHeader ? 'is-light-section' : ''}`}>
+      <header ref={headerRef} className={`header ${isOverLight ? 'is-light-section' : ''}`}>
         <div className="wrapper_header">
           <div className="flexbox_header">
             <div className="logo_box">
@@ -89,6 +151,7 @@ export default function Header() {
                   style={{
                     opacity: 1,
                     backgroundImage: `url("${logo}")`,
+                    transition: 'background-image 0.3s ease',
                   }}
                 />
               </Link>

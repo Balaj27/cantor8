@@ -8,11 +8,11 @@ import ArrowButton from '@/components/ui/ArrowButton';
 import PixelTransition from '@/components/PixelTransition';
 
 const PRODUCTS = [
-  { cat: 'AI', title: 'Edge AI', desc: 'Advanced artificial intelligence solutions for edge computing environments.', img: '/edge-ai.png', href: '/products/c8-enterprise-wallet' },
-  { cat: 'Firmware', title: 'Firmware Engineering', desc: 'Custom firmware development for embedded systems and IoT devices.', img: '/firmware-engineering.png', href: '/products/c8-registry' },
-  { cat: 'Software', title: 'Software Engineering', desc: 'Custom software development for a wide range of applications and use cases.', img: '/software-engineering.png', href: '/products/c8-vault' },
-  { cat: 'Robotics', title: 'Robotics Engineering', desc: 'Advanced robotics solutions for industrial and commercial applications.', img: '/robotics-engineering.png', href: '/products/private-transfer-infrastructure' },
-  { cat: 'Industrial', title: 'Industrial System Engineering', desc: 'Comprehensive engineering solutions for industrial systems and processes.', img: '/Industrialsystemengineering.png', href: '/products/daml-smart-contract-development' },
+  { cat: 'AI', title: 'Edge AI', desc: 'Advanced artificial intelligence solutions for edge computing environments.', img: '/104.png', href: '/products/c8-enterprise-wallet' },
+  { cat: 'Firmware', title: 'Firmware Engineering', desc: 'Custom firmware development for embedded systems and IoT devices.', img: '/102.png', href: '/products/c8-registry' },
+  { cat: 'Software', title: 'Software Engineering', desc: 'Custom software development for a wide range of applications and use cases.', img: '/105.png', href: '/products/c8-vault' },
+  { cat: 'Robotics', title: 'Robotics Engineering', desc: 'Advanced robotics solutions for industrial and commercial applications.', img: '/103.png', href: '/products/private-transfer-infrastructure' },
+  { cat: 'Industrial', title: 'Industrial System Engineering', desc: 'Comprehensive engineering solutions for industrial systems and processes.', img: '/101.png', href: '/products/daml-smart-contract-development' },
 ];
 const ARROW = 'https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg';
 
@@ -59,9 +59,9 @@ export default function ProductsSection() {
          <PixelTransition from="#047857" to="#000000" triggerId="built-for" targetId="products" seed={0} />
       <div className="products_wrapper">
         <div className="flex_products">
-          <div className="products_headline"><h2 className="h2 products_heading">Product<br/>Suite</h2></div>
+          <div className="products_headline"><h2 className="h2 products_heading">Solutions<br/>Suite</h2></div>
           <div className="p_right_products">
-            <div className="p_gen">A complete set of customisable infrastructure products, built to allow institutions to access Canton Network and its advantages. Artifex Labs’s product suite covers the end-to-end process of bringing assets onchain, through compliant issuance, to management, custody, and transfer.</div>
+            <div className="p_gen">A complete set of sophisticated solution sets, designed to allow institutions to access the very best of Pakistan’s IT talent and its advantages. Artifex Labs’s solutions suite covers the end-to-end process of research, staff augmentation and delivery, through compliant issuance, to management.</div>
             <div className="button_wrap">
               <ArrowButton href="/products" label="Discover Products" />
             </div>
@@ -99,14 +99,14 @@ export default function ProductsSection() {
         <div className="sides_company">
           <div className="left_side">
             <div className="image_box">
-              <img src="https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8edffdc325c65777f3715_side_image.avif" loading="lazy" alt="" className="image" />
+              <img src="https://www.visittheusa.com/wp-content/uploads/2025/10/GettyImages-532390052_2000px.jpg" loading="lazy" alt="" className="image" />
             </div>
           </div>
           <div className="right_side">
-            <div className="heading_side"><h2 className="h2 smallest">Built for real-world financial systems</h2></div>
+            <div className="heading_side"><h2 className="h2 smallest">Curated for the founders who are building-tomorrow.</h2></div>
             <div className="content_bottom">
               <div className="bottom_flex">
-                <div className="p_gen">Artifex Labs enables institutions to operate digital assets within structured, compliant environments. From asset issuance to execution, every component is designed to integrate seamlessly with existing financial systems and workflows.</div>
+                <div className="p_gen">Artifex Labs leverages the robust infrastructure built through our partnerships with premier universities to deploy and operate virtual teams under regulatory frameworks. Bridging the gap between frontier tech and talent, our teams integrate flawlessly into the most sophisticated dev workflows.</div>
                 <div className="button_wrap">
                   <ArrowButton href="/partners" label="Partners" />
                 </div>

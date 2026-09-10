@@ -108,7 +108,7 @@ body { background-color: #047857; }
 
 /* --- 34. PRODUCT CARD ARTWORK -> DEEP EMERALD --- */
 .product_visual {
-  background-color: #047857 !important;
+  background-color: #107C61 !important;
 }
 .product_visual .image,
 .slider1 .product_visual .image {
@@ -244,3 +244,22 @@ body { background-color: #047857; }
 .arrow_testimonials .image {
   filter: hue-rotate(-55deg) saturate(1.1) brightness(0.9) !important;
 }
+
+
+/* --- 41. HOME PRODUCT CARDS: true image colour (kill the screen-blend tint) --- */
+.product_visual {
+  background: transparent !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+}
+.product_visual .image,
+.product_visual img {
+  mix-blend-mode: normal !important;   /* <- stops the green re-tint */
+  filter: none !important;
+  width: 100% !important;
+  height: auto !important;
+  object-fit: initial;
+  display: block;
+  padding: 0 !important;
+}
+.product_visual .overlay_spec { display: none !important; }

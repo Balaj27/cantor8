@@ -4,14 +4,14 @@ import { useEffectBinding } from '@/lib/useEffectBinding';
 import { initPartnersGrid } from '@/lib/effects/partners-grid';
 
 const PARTNERS = [
-  { name: 'Wiser Machines' },
-  { name: 'Singularity Polymers' },
-  { name: 'Astranis' },
-  { name: 'RoboGeorgia' },
-  { name: 'XTS Technologies' },
-  { name: 'Ministry of Education Turkiye' },
-  { name: 'Globetronics' },
-  { name: 'SAT Bees' },
+  { href: 'https://www.astranis.com/', alt: 'Astranis', src: '/astranis.png' },
+  { href: 'https://www.globetronics.com.my/', alt: 'Globetronics', src: '/globetronics.png' },
+  { href: 'https://www.meb.gov.tr/en/', alt: 'Ministry Of Education Turkiye', src: '/ministry-of-education-turkiye.png' },
+  { href: 'https://robogeorgia.org/', alt: 'robogeorgia', src: '/robogeorgia.png' },
+  { href: 'https://www.dsatbeesbyaba.com/', alt: 'SAT Bees', src: '/sat-bees-nobg.png' },
+  { href: 'https://singularitytechnologies.com.pk/', alt: 'singularity', src: '/singularity.png' },
+  { href: 'https://www.wisermachines.com/', alt: 'wiser machines', src: '/wiser-machines-nobg.png' },
+  { href: 'https://www.xtstech.com/', alt: 'xts technologies', src: '/xts.png' },
 ];
 
 export default function PartnersGrid() {
@@ -28,12 +28,12 @@ export default function PartnersGrid() {
         <div className="w-dyn-list">
           <div role="list" className="grid_partners w-dyn-items">
             {PARTNERS.map((p) => (
-              <div role="listitem" className="partner_item w-dyn-item" key={p.name}>
-                <div className="partner_link_external w-inline-block">
+              <div role="listitem" className="partner_item w-dyn-item" key={p.alt}>
+                <a aria-label="Explore partner" href={p.href} target="_blank" className="partner_link_external w-inline-block">
                   <div className="partner_box">
-                    <div className="partner_name">{p.name}</div>
+                    <img src={p.src} loading="lazy" alt={p.alt} className="partner_logo partners_home" />
                   </div>
-                </div>
+                </a>
               </div>
             ))}
           </div>
