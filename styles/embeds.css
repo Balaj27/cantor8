@@ -1188,3 +1188,63 @@ html, body { overflow-x: clip; }
   }
 }
 
+/* --- 52. NAVBAR: "Current Page" active link pill --- */
+
+/* Default state (on dark/green backgrounds): White pill, green text */
+.link_header.w--current {
+  background-color: #ffffff !important;
+  color: #047857 !important;
+  border-radius: 999px !important;
+  padding: 0.4em 1.2em !important;
+  margin: 0 0.2em;
+  transition: all 0.3s ease;
+}
+.link_header.w--current .line-inner,
+.link_header.w--current span {
+  color: #047857 !important;
+}
+/* Disable the sliding text hover effect on the active link so it doesn't break the pill */
+.link_header.w--current:hover .line-inner { transform: none !important; }
+.link_header.w--current::before, 
+.link_header.w--current::after { display: none !important; }
+
+/* Inverted state (on light/white backgrounds): Green pill, white text */
+.is-light-section .link_header.w--current {
+  background-color: #047857 !important;
+  color: #ffffff !important;
+}
+.is-light-section .link_header.w--current .line-inner,
+.is-light-section .link_header.w--current span {
+  color: #ffffff !important;
+}
+
+
+/* --- 53. PRODUCTS STACK: fix joined/overlapping cards on bigger phones --- */
+@media (max-width: 991px) {
+  /* Kill the desktop sticky-stack behaviour on every mobile width */
+  .tricks-slider_slide {
+    position: static !important;
+    top: auto !important;
+    bottom: auto !important;
+    transform: none !important;
+    margin: 12px !important;
+    width: 100% !important;
+    flex: 0 0 auto !important;
+  }
+
+  /* One consistent vertical gap between cards on all phone sizes */
+  .tricks-slider.w-dyn-items {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 2rem !important;
+  }
+
+  /* Keep the overlaid title/description fully inside the card (no clipping) */
+  .tricks-slider_wrap .content_above {
+    padding: 1em 1.25em 1.5em !important;
+    box-sizing: border-box;
+  }
+  .tricks-slider_wrap .bottom_product {
+    margin-top: auto;
+  }
+}

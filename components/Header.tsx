@@ -143,20 +143,30 @@ export default function Header() {
               </Link>
             </div>
 
-            <div className="menu">
-              <Link data-line-reveal="" href="/" className="link_header w-inline-block">
-                <div><span className="line-inner" data-text="Home">Home</span></div>
-              </Link>
-              <Link data-line-reveal="" href="/products" className="link_header w-inline-block">
-                <div><span className="line-inner" data-text="Products">Products</span></div>
-              </Link>
-              <Link data-line-reveal="" href="/partners" className="link_header w-inline-block">
-                <div><span className="line-inner" data-text="Partners">Partners</span></div>
-              </Link>
-              <Link data-line-reveal="" href="/company" className="link_header w-inline-block">
-                <div><span className="line-inner" data-text="Company">Company</span></div>
-              </Link>
-            </div>
+                        {/* Helper to check if the link is the current page */}
+            {(() => {
+              const isActive = (href: string) => {
+                if (href === '/') return pathname === '/';
+                return pathname.startsWith(href);
+              };
+
+              return (
+                <div className="menu">
+                  <Link data-line-reveal="" href="/" className={`link_header w-inline-block ${isActive('/') ? 'w--current' : ''}`}>
+                    <div><span className="line-inner" data-text="Home">Home</span></div>
+                  </Link>
+                  <Link data-line-reveal="" href="/products" className={`link_header w-inline-block ${isActive('/products') ? 'w--current' : ''}`}>
+                    <div><span className="line-inner" data-text="Products">Products</span></div>
+                  </Link>
+                  <Link data-line-reveal="" href="/partners" className={`link_header w-inline-block ${isActive('/partners') ? 'w--current' : ''}`}>
+                    <div><span className="line-inner" data-text="Partners">Partners</span></div>
+                  </Link>
+                  <Link data-line-reveal="" href="/company" className={`link_header w-inline-block ${isActive('/company') ? 'w--current' : ''}`}>
+                    <div><span className="line-inner" data-text="Company">Company</span></div>
+                  </Link>
+                </div>
+              );
+            })()}
 
             <div className="right_menu">
               <Link href="/contact" className="button_primary w-inline-block">
