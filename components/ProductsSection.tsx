@@ -8,11 +8,11 @@ import ArrowButton from '@/components/ui/ArrowButton';
 import PixelTransition from '@/components/PixelTransition';
 
 const PRODUCTS = [
-  { cat: 'AI', title: 'Edge AI', desc: 'Advanced artificial intelligence solutions for edge computing environments.', img: '/104.png', href: '/products/c8-enterprise-wallet' },
-  { cat: 'Firmware', title: 'Firmware Engineering', desc: 'Custom firmware development for embedded systems and IoT devices.', img: '/102.png', href: '/products/c8-registry' },
-  { cat: 'Software', title: 'Software Engineering', desc: 'Custom software development for a wide range of applications and use cases.', img: '/105.png', href: '/products/c8-vault' },
-  { cat: 'Robotics', title: 'Robotics Engineering', desc: 'Advanced robotics solutions for industrial and commercial applications.', img: '/103.png', href: '/products/private-transfer-infrastructure' },
-  { cat: 'Industrial', title: 'Industrial System Engineering', desc: 'Comprehensive engineering solutions for industrial systems and processes.', img: '/101.png', href: '/products/daml-smart-contract-development' },
+  { cat: 'AI', title: 'Edge AI', desc: 'Advanced artificial intelligence solutions for edge computing environments.', img: '/104.png', href: '#' },
+  { cat: 'Firmware', title: 'Firmware Engineering', desc: 'Custom firmware development for embedded systems and IoT devices.', img: '/102.png', href: '#' },
+  { cat: 'Software', title: 'Software Engineering', desc: 'Custom software development for a wide range of applications and use cases.', img: '/105.png', href: '#' },
+  { cat: 'Robotics', title: 'Robotics Engineering', desc: 'Advanced robotics solutions for industrial and commercial applications.', img: '/103.png', href: '#' },
+  { cat: 'Industrial', title: 'Industrial System Engineering', desc: 'Comprehensive engineering solutions for industrial systems and processes.', img: '/101.png', href: '#' },
 ];
 const ARROW = 'https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/69e8ea07f220044019b7fd03_arrow-blue.svg';
 

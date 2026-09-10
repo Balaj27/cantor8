@@ -1019,3 +1019,95 @@ html, body { overflow-x: clip; }
 .tricks-slider_wrap { background-color: var(--product-card-bg); }
 .visual_card { background: var(--product-card-bg) !important; }
 
+
+/* --- 44. HOME PARTNERS GRID: Uniform, centered, and responsive logos --- */
+
+/* 1. Force uniform row heights for the grid cells */
+.grid_partners.w-dyn-items {
+  grid-auto-rows: 130px !important; 
+}
+
+/* 2. The link wrapper: fill the cell, remove default padding */
+.grid_partners .partner_link_external {
+  width: 100% !important;
+  height: 100% !important; 
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+}
+
+/* 3. The inner box: flex center */
+.grid_partners .partner_box {
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 1.5rem !important; 
+  box-sizing: border-box;
+}
+
+/* 4. The image: constrain size so they are all visually balanced and smaller */
+.grid_partners .partner_logo, 
+.grid_partners .partner_logo.partners_home {
+  max-width: 100% !important;
+  max-height: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  max-height: 55px !important;  /* Keeps logos small and uniform */
+  max-width: 110px !important;
+  object-fit: contain !important;
+  display: block !important;
+  margin: 0 auto !important;    /* Extra centering guarantee */
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .grid_partners.w-dyn-items {
+    grid-template-columns: repeat(4, 1fr) !important;
+    grid-auto-rows: 110px !important;
+  }
+  .grid_partners .partner_logo, 
+  .grid_partners .partner_logo.partners_home {
+    max-height: 45px !important;
+    max-width: 90px !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .grid_partners.w-dyn-items {
+    grid-template-columns: repeat(3, 1fr) !important;
+    grid-auto-rows: 100px !important;
+    gap: 12px !important;
+  }
+  .grid_partners .partner_box {
+    padding: 1rem !important;
+  }
+  .grid_partners .partner_logo, 
+  .grid_partners .partner_logo.partners_home {
+    max-height: 40px !important;
+    max-width: 80px !important;
+  }
+}
+
+/* Small Mobile (Fixes the "gets out of boxes" bug caused by globals.css 24em height) */
+@media (max-width: 479px) {
+  .grid_partners.w-dyn-items {
+    grid-template-columns: repeat(2, 1fr) !important;
+    grid-auto-rows: 90px !important;
+  }
+  .grid_partners .partner_link_external {
+    height: 100% !important; /* Overrides the broken 24em */
+  }
+  .grid_partners .partner_box {
+    padding: 0.75rem !important;
+  }
+  .grid_partners .partner_logo, 
+  .grid_partners .partner_logo.partners_home {
+    max-height: 36px !important;
+    max-width: 70px !important;
+  }
+}

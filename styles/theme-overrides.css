@@ -263,3 +263,34 @@ body { background-color: #047857; }
   padding: 0 !important;
 }
 .product_visual .overlay_spec { display: none !important; }
+
+/* --- 43. SEAMLESS PRODUCT CARDS (Image area matches text area perfectly) --- */
+
+/* 1. Force the entire card to use one solid background color */
+.product_card {
+  background-color: #107C61 !important; 
+}
+
+/* 2. Make the image wrapper transparent so it inherits the card's background */
+.product_visual {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* 3. Kill the 'screen' blend mode that was washing out the image color */
+.product_visual .image,
+.product_visual img {
+  mix-blend-mode: normal !important;
+  filter: none !important;
+  display: block;
+}
+
+/* 4. Ensure the text area also inherits the exact same background */
+.about_product {
+  background-color: transparent !important;
+}
+
+/* 5. Remove any conflicting backgrounds on the content wrapper */
+.product_content {
+  background-color: transparent !important;
+}

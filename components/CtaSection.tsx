@@ -18,7 +18,7 @@ export default function CtaSection() {
             <div className="tag_txt"><div className="cube_tag blue" /><div>let’s work</div></div>
           </div>
           <div className="heading_cta">
-            <h2 className="h2 blue">Start building on  Canton with Artifex Labs</h2>
+            <h2 className="h2 blue">Start building your tomorrow with Artifex Labs</h2>
             <div className="button_wrap"><ArrowButton href="/contact" label="Get in Touch" blue /></div>
           </div>
         </div>
@@ -51,10 +51,21 @@ export default function CtaSection() {
               <path className="cta-pulse-path" d={P4} stroke="#047857" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" opacity="0" strokeOpacity="0.9"/>
             </g>
             <g className="cta-captions-svg" pointerEvents="none" fill="#047857" fontFamily="Fragment Mono, ui-monospace, Menlo, monospace" fontWeight="400">
-              <text className="cta-cap cta-cap--1" opacity="0" letterSpacing="0.08em" textAnchor="start" x="216" y="578">ASSET ISSUANCE</text>
-              <text className="cta-cap cta-cap--2" opacity="0" letterSpacing="0.08em" textAnchor="start" x="465" y="486">CUSTODY</text>
-              <text className="cta-cap cta-cap--3" opacity="0" letterSpacing="0.08em" textAnchor="middle" x="1436" y="598">EXECUTION</text>
-              <text className="cta-cap cta-cap--4" opacity="0" letterSpacing="0.08em" textAnchor="middle" x="1346" y="948">SETTLEMENT &amp; VALIDATION</text>
+              <text className="cta-cap cta-cap--1" opacity="0" letterSpacing="0.08em" textAnchor="start" x="216" y="578">
+                <tspan x="216" dy="0">SOFTWARE</tspan>
+                <tspan x="216" dy="1.2em">ENGINEERING</tspan>
+              </text>
+
+              <text className="cta-cap cta-cap--2" opacity="0" letterSpacing="0.08em" textAnchor="start" x="465" y="486">
+                <tspan x="465" dy="0">FIRMWARE</tspan>
+                <tspan x="465" dy="1.2em">ENGINEERING</tspan>
+              </text>
+
+              <text className="cta-cap cta-cap--3" opacity="0" letterSpacing="0.08em" textAnchor="middle" x="1436" y="598">
+                <tspan x="1436" dy="0">ROBOTICS</tspan>
+                <tspan x="1436" dy="1.2em">ENGINEERING</tspan>
+              </text>
+              <text className="cta-cap cta-cap--4" opacity="0" letterSpacing="0.08em" textAnchor="middle" x="1346" y="948">EDGE AI</text>
             </g>
           </svg>
         </div>

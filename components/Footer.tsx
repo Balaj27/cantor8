@@ -3,8 +3,8 @@ import { useState } from 'react';
 import Link from 'next/link';
 
 const MENUS = [
-  { title: 'Company', links: [['Home', '/'], ['Products', '/products'], ['Partners', '/partners'], ['Company', '/company'], ['Career', '/career'], ['Docs', 'https://Artifex Labs.mintlify.app/']] },
-  { title: 'Products', links: [['C8 Enterprise Wallet', '/products/c8-enterprise-wallet'], ['C8 Registry', '/products/c8-registry'], ['C8 Vault', '/products/c8-vault'], ['Private Transfer Infrastructure', '/products/private-transfer-infrastructure'], ['DAML Smart Contract Development', '/products/daml-smart-contract-development'], ['Validator Nodes', '/products/validator-nodes'], ['Swap & Exchange Modules', '/products/swap-exchange-modules']] },
+  { title: 'Company', links: [['Home', '/'], ['Products', '/products'], ['Partners', '/partners'], ['Company', '/company']] },
+  { title: 'Products', links: [['Edge AI', '/products'], ['Firmware Engineering', '/products/'], ['Software Engineering', '/products/'], ['Robotics Engineering', '/products/'], ['Industrial System Engineering', '/products/']] },
   { title: 'Media', links: [['Newsroom', '/newsroom'], ['Official Blog', '/official-blog']] },
   { title: 'Social Media', links: [['LinkedIn, Artifex Labs', 'https://www.linkedin.com/company/Artifex Labs'], ['X (Twitter), Artifex Labs', 'https://x.com/Artifex Labs'], ['X (Twitter), C8 Wallet', 'https://x.com/C8Wallet']] },
 ];
@@ -77,7 +77,6 @@ export default function Footer() {
               <div className="caption_box"><div>©{year} Artifex Labs</div></div>
               <div className="caption_box only_mobile">
                 <div>All Rights Reserved.</div>
-                <div><span className="low_op">Website by</span> <a href="https://artemiilebedev.com" target="_blank" className="last_cap_link">Artemii Lebedev</a></div>
               </div>
             </div>
           </div>
@@ -89,7 +88,6 @@ export default function Footer() {
             </div>
             <div className="caption_box only_desktop">
               <div className="all_rights">All Rights Reserved.</div>
-              <div><span className="low_op">Website by</span> <a href="https://artemiilebedev.com" target="_blank" className="last_cap_link">Artemii Lebedev</a></div>
             </div>
           </div>
         </div>
