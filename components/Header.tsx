@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useRef, useCallback } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
@@ -11,62 +11,48 @@ export default function Header() {
   const headerRef = useRef<HTMLElement>(null);
   const rafRef = useRef(0);
 
-  // Detect if header is over a light-colored section
-  const checkBackground = useCallback(() => {
+  useEffect(() => {
     const header = headerRef.current;
     if (!header) return;
 
-    const headerRect = header.getBoundingClientRect();
-    // Sample point: center-x of header, bottom edge of header
-    const sampleX = headerRect.left + headerRect.width / 2;
-    const sampleY = headerRect.top + headerRect.height / 2;
+    // The exact sections that have light backgrounds
+    const lightSelectors = [
+      '#light--theme',    // Wraps Newsroom, CTA, Footer on Home
+      '.testimonials',    // Testimonials section
+      '.newsroom',       // Newsroom section
+      '.cta_box',        // CTA section
+      '.news_page',      // Newsroom page
+      '.articles',       // Blog/Articles
+      '.career_light',   // Career page light sections
+      '.support_partners' // Partners light sections
+    ];
 
-    // Temporarily hide header so elementsFromPoint sees what's behind it
-    header.style.pointerEvents = 'none';
-    header.style.visibility = 'hidden';
+    const updateLightState = () => {
+      const headerHeight = header.getBoundingClientRect().height || 80;
+      let isOverLight = false;
 
-    const elements = document.elementsFromPoint(sampleX, sampleY);
+      const sections = document.querySelectorAll(lightSelectors.join(','));
+      
+      sections.forEach((section) => {
+        const rect = section.getBoundingClientRect();
+        // If the section's top edge has crossed the header's bottom edge,
+        // AND the section's bottom edge is still below the top of the screen
+        if (rect.top <= headerHeight && rect.bottom > 0) {
+          isOverLight = true;
+        }
+      });
 
-    header.style.pointerEvents = '';
-    header.style.visibility = '';
-
-    let light = false;
-
-    for (const el of elements) {
-      // Skip the header itself and its children
-      if (header.contains(el)) continue;
-
-      const bg = getComputedStyle(el).backgroundColor;
-      if (!bg || bg === 'transparent' || bg === 'rgba(0, 0, 0, 0)') continue;
-
-      // Parse the rgb/rgba value
-      const match = bg.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/);
-      if (match) {
-        const r = parseInt(match[1]);
-        const g = parseInt(match[2]);
-        const b = parseInt(match[3]);
-        // Perceived brightness formula
-        const brightness = (r * 299 + g * 587 + b * 114) / 1000;
-        light = brightness > 160;
-      }
-      break; // Use the first non-transparent background
-    }
-
-    setIsOverLight(light);
-  }, []);
-
-  useEffect(() => {
-    // Check on scroll using rAF for smooth performance
-    const onScroll = () => {
-      cancelAnimationFrame(rafRef.current);
-      rafRef.current = requestAnimationFrame(checkBackground);
+      setIsOverLight(isOverLight);
     };
 
-    // Initial check
-    checkBackground();
+    const onScroll = () => {
+      cancelAnimationFrame(rafRef.current);
+      rafRef.current = requestAnimationFrame(updateLightState);
+    };
 
-    // Small delay to re-check after page content renders
-    const timeout = setTimeout(checkBackground, 300);
+    // Initial checks
+    updateLightState();
+    const timeout = setTimeout(updateLightState, 300);
 
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll, { passive: true });
@@ -77,7 +63,7 @@ export default function Header() {
       window.removeEventListener('scroll', onScroll);
       window.removeEventListener('resize', onScroll);
     };
-  }, [pathname, checkBackground]);
+  }, [pathname]);
 
   // Auto-close menu when route changes
   useEffect(() => {
@@ -93,7 +79,7 @@ export default function Header() {
   const toggleMenu = () => setIsMenuOpen((prev) => !prev);
   const closeMenu = () => setIsMenuOpen(false);
 
-  // Dynamic logo based on what's behind the header
+  // Dynamic logo based on what section is behind the header
   const logo = isOverLight ? '/artifex_labs-green-nobg.png' : '/artifex_labs-nobg.png';
 
   return (

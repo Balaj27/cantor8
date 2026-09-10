@@ -1111,3 +1111,80 @@ html, body { overflow-x: clip; }
     max-width: 70px !important;
   }
 }
+
+/* --- 46. PARTNERS: uniform BOX size (images untouched) --- */
+
+/* Desktop: every grid row = exactly the same height */
+@media (min-width: 768px) {
+  .grid_partners.w-dyn-items {
+    grid-auto-rows: 7.5em !important;   /* was minmax(88px, auto) → rows could stretch */
+  }
+}
+
+/* Tablet / small screens */
+@media (max-width: 767px) {
+  .grid_partners.w-dyn-items {
+    grid-auto-rows: 12em !important;
+  }
+}
+
+/* Phones: kill the old 24em fixed-height bug, use uniform rows instead */
+@media (max-width: 479px) {
+  .grid_partners.w-dyn-items {
+    grid-auto-rows: 24em !important;
+  }
+  .grid_partners .partner_link_external {
+    height: 100% !important;   /* overrides globals' height: 24em */
+  }
+}
+
+/* Make every box fill its grid cell exactly — no content-based growth */
+.grid_partners .partner_item {
+  height: 100%;
+  min-width: 0;
+}
+.grid_partners .partner_link_external {
+  height: 100%;
+  box-sizing: border-box;
+}
+.grid_partners .partner_box {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+/* Images simply fit inside the fixed box (no max-height caps, no cropping) */
+.grid_partners .partner_logo,
+.grid_partners .partner_logo.partners_home {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* --- 49. MOBILE PRODUCTS: centered cards, no slider buttons --- */
+@media (max-width: 991px) {
+  /* Remove arrows + pagination dots */
+  .slider1 .splide__arrows,
+  .slider1 .splide__arrow,
+  .slider1 .splide__pagination {
+    display: none !important;
+  }
+
+  /* Stop Splide from sliding; lay the cards out as centered blocks */
+  .slider1 .splide__track {
+    overflow: visible !important;
+  }
+  .slider1 .splide__list {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 1.25rem;
+    transform: none !important;
+  }
+  .slider1 .splide__slide {
+    width: 100% !important;
+    max-width: 30rem;   /* keeps cards from stretching on tablets */
+    margin: 0 !important;
+  }
+}
+
