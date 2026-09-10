@@ -294,3 +294,42 @@ body { background-color: #047857; }
 .product_content {
   background-color: transparent !important;
 }
+
+/* --- 54. NEWSROOM CAROUSEL: fix arrow directions on mobile --- */
+.newsroom-prev,
+.newsroom-next {
+  position: relative;
+  width: 3.6em;
+  height: 3.6em;
+  border: none;
+  border-radius: 0.25rem;
+  background-color: #047857 !important;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Left arrow for prev button */
+.newsroom-prev::before {
+  content: "";
+  position: absolute;
+  inset: 25%;
+  background-color: #ffffff;
+  -webkit-mask: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a01f963486bda9dd4d1e27c_arrow-left.png") center / contain no-repeat;
+  mask: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a01f963486bda9dd4d1e27c_arrow-left.png") center / contain no-repeat;
+}
+
+/* Right arrow for next button */
+.newsroom-next::before {
+  content: "";
+  position: absolute;
+  inset: 25%;
+  background-color: #ffffff;
+  -webkit-mask: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a01f909797738dc77a28826_5c90ce918ed3e0b7183d6e8e23012664_arrow-slider.png") center / contain no-repeat;
+  mask: url("https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a01f909797738dc77a28826_5c90ce918ed3e0b7183d6e8e23012664_arrow-slider.png") center / contain no-repeat;
+}
+
+/* Hover state */
+.newsroom-prev:hover,
+.newsroom-next:hover {
+  background-color: #059669 !important;
+}
