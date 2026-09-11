@@ -19,7 +19,6 @@ export default function Home() {
 
       <div id="light--theme" data-section="light" className="light--theme">
         <PixelTransition from="#047857" to="#FFFFFF" triggerId="cutting-edge" targetId="light--theme" seed={2} />
-        <Newsroom />
         <CtaSection />
         <Footer />
       </div>
