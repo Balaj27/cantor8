@@ -1248,3 +1248,194 @@ html, body { overflow-x: clip; }
     margin-top: auto;
   }
 }
+
+/* --- 60. PRODUCT PAGE: bigger hero visual + number badge inside every card --- */
+
+/* 1. Larger hero image box, portrait like your artwork */
+.product_template_page .right_visual {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+.product_template_page .video_visual {
+  width: 36vw !important;          /* was small — now a large panel */
+  min-width: 340px;
+  max-width: 780px;
+  height: auto !important;
+  aspect-ratio: 4 / 5 !important;  /* same portrait ratio as your PNGs */
+  border-radius: 6px;
+  overflow: hidden;
+  background: transparent !important;
+  margin: 0 !important;
+}
+.product_template_page .video_visual .video {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;  /* ratio matches, so art fills seamlessly */
+  padding: 0 !important;
+  display: block;
+}
+@media (max-width: 991px) {
+  .product_template_page .video_visual { width: 100% !important; min-width: 0; max-width: none; }
+}
+
+/* 2. Number badge (1–6) inside each property card */
+.grid_system .card_box {
+  position: relative;
+  display: flex !important;
+  flex-direction: column !important;
+}
+.grid_system .top_side_card {
+  position: static !important;     /* stops all six stacking at section top-left */
+  inset: auto !important;
+  transform: none !important;
+  margin: 0 0 2em !important;
+  padding: 0 !important;
+}
+.grid_system .number_card {
+  position: static !important;
+  inset: auto !important;
+  transform: none !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 2.75em !important;
+  height: 2.75em !important;
+  border-radius: 4px;
+  background: #ffffff !important;
+  color: #047857 !important;
+  font-family: 'Fragment Mono', monospace;
+  font-size: 1em !important;
+  line-height: 1;
+}
+.grid_system .title_desc_card { margin-top: auto; }  /* keeps title/desc pinned at card bottom */
+
+/* --- 61. PRODUCT HERO VISUAL: never clipped, never cropped --- */
+.hero_section.product_template_page {
+  height: auto !important;
+  min-height: 100vh;
+  overflow: visible !important;   /* section can't slice the box anymore */
+}
+.product_template_page .template_product {
+  align-items: start !important;
+}
+.product_template_page .right_visual {
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: flex-start !important;
+}
+.product_template_page .video_visual {
+  width: auto !important;
+  height: min(76vh, 45vw) !important;  /* height-led: always fully visible above the fold */
+  aspect-ratio: 4 / 5 !important;      /* same portrait ratio as your PNGs */
+  max-width: 92%;
+  margin: 0 !important;
+  border-radius: 6px;
+  overflow: hidden;
+  background: transparent !important;
+  position: relative;
+}
+.product_template_page .video_visual .video {
+  position: static !important;         /* kills globals' absolute+inset */
+  inset: auto !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;      /* kills globals' cover crop */
+  padding: 0 !important;
+  display: block;
+}
+@media (max-width: 991px) {
+  .product_template_page .video_visual {
+    width: 100% !important;
+    height: auto !important;
+    max-width: none;
+    margin-top: 3em !important;
+  }
+}
+
+/* --- 62. PRODUCT PAGE: caption-box gap + mobile visual uncropped --- */
+
+/* 1. Gap between description and the caption table box */
+.product_template_page .box_short {
+  margin-top: 6em !important;
+}
+
+/* 2. Visual box — full rules re-asserted for desktop AND mobile */
+.product_template_page .video_visual {
+  position: relative !important;
+  width: auto !important;
+  height: min(76vh, 45vw) !important;
+  aspect-ratio: 4 / 5 !important;
+  max-width: 92%;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 6px;
+  overflow: hidden;
+  background: transparent !important;
+}
+.product_template_page .video_visual .video {
+  position: static !important;
+  inset: auto !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  display: block !important;
+}
+
+@media (max-width: 991px) {
+  .product_template_page .box_short { margin-top: 3em !important; }
+  .product_template_page .video_visual {
+    width: 100% !important;
+    height: auto !important;          /* kills the fixed mobile height that slices the art */
+    aspect-ratio: 4 / 5 !important;   /* portrait box, art fits whole */
+    max-width: none !important;
+    margin: 3em 0 0 !important;
+  }
+  .product_template_page .video_visual .video {
+    position: static !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+}
+
+/* --- 63. MOBILE product hero: nothing can clip the image --- */
+@media (max-width: 991px) {
+  /* open the whole clipping chain: section → grid → column → box */
+  .hero_section.product_template_page,
+  .product_template_page .template_product,
+  .product_template_page .right_visual,
+  .product_template_page .video_visual {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    aspect-ratio: auto !important;
+  }
+
+  .product_template_page .video_visual {
+    display: block !important;
+    width: 100% !important;
+    margin: 3em 0 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border-radius: 6px;
+  }
+
+  /* photo renders at its natural ratio — the box wraps it exactly */
+  .product_template_page .video_visual .video {
+    position: static !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    object-fit: initial !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: block !important;
+  }
+}

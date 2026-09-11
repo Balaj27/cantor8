@@ -1,0 +1,143 @@
+export interface ProductDetailData {
+  slug: string;
+  tag: string;
+  sectionTag: string;
+  title: string;
+  heroDesc: string;
+  ogDesc: string;
+  highlightLeft: { title: string; text: string };
+  highlightsRight: { title: string; text: string }[];
+  operationalIntro: string;
+  capabilities: string[];
+  properties: { title: string; desc: string }[];
+  img: string;
+  video?: string;
+  poster?: string;
+}
+
+export const PRODUCT_DETAILS: ProductDetailData[] = [
+  {
+    slug: 'edge-ai',
+    tag: 'AI',
+    sectionTag: 'Intelligence',
+    title: 'Edge AI',
+    heroDesc: 'On-device artificial intelligence infrastructure delivering real-time inference, model orchestration and analytics at the edge for industrial and enterprise environments.',
+    ogDesc: 'Advanced artificial intelligence solutions for edge computing environments.',
+    highlightLeft: { title: 'Real-Time Inference', text: 'Built for low-latency decision making directly on devices, without reliance on central cloud round-trips.' },
+    highlightsRight: [
+      { title: 'Model Orchestration', text: 'Deploy, version and monitor models across distributed edge fleets.' },
+      { title: 'Industrial Ready', text: 'Designed for factories, robotics and field equipment in constrained environments.' },
+    ],
+    operationalIntro: 'Built for organisations that need intelligence where data is created — on the factory floor, in the field and inside embedded systems.',
+    capabilities: ['On-device inference', 'Model lifecycle management', 'Fleet orchestration', 'Sensor fusion pipelines', 'Low-latency optimisation', 'Secure model delivery'],
+    properties: [
+      { title: 'Local Intelligence', desc: 'Inference runs on-device, keeping latency low and operations resilient without connectivity.' },
+      { title: 'Scalable Fleets', desc: 'Manage hundreds of edge nodes with centralised deployment and monitoring.' },
+      { title: 'Model Security', desc: 'Signed, encrypted model packages protect intellectual property at the edge.' },
+      { title: 'Performance Tuned', desc: 'Optimised runtimes deliver maximum throughput on constrained hardware.' },
+      { title: 'Data Privacy', desc: 'Sensitive data stays local, with only aggregated insights leaving the device.' },
+      { title: 'Integration Ready', desc: 'Connects with existing SCADA, IoT and enterprise systems through open interfaces.' },
+    ],
+    img: '/104.png',
+  },
+  {
+    slug: 'firmware-engineering',
+    tag: 'Firmware',
+    sectionTag: 'Embedded',
+    title: 'Firmware Engineering',
+    heroDesc: 'End-to-end firmware development for embedded systems and IoT devices — from board support and RTOS integration to secure over-the-air update infrastructure.',
+    ogDesc: 'Custom firmware development for embedded systems and IoT devices.',
+    highlightLeft: { title: 'Board-Level Expertise', text: 'From bring-up to production: BSPs, drivers and RTOS integration across ARM, RISC-V and DSP targets.' },
+    highlightsRight: [
+      { title: 'Secure OTA Updates', text: 'Signed, delta-update pipelines keep deployed fleets current and protected.' },
+      { title: 'Safety & Compliance', text: 'Development workflows aligned with IEC 61508 and ISO 26262 practices.' },
+    ],
+    operationalIntro: 'Built for hardware teams that need reliable, maintainable and secure firmware across long product lifecycles.',
+    capabilities: ['BSP & driver development', 'RTOS integration', 'Secure boot chains', 'OTA update infrastructure', 'Power optimisation', 'Hardware-in-loop testing'],
+    properties: [
+      { title: 'Reliable Foundations', desc: 'Deterministic, well-tested firmware built for years of continuous field operation.' },
+      { title: 'Secure by Design', desc: 'Secure boot, encrypted storage and hardened update channels from day one.' },
+      { title: 'Field Updatable', desc: 'Delta OTA pipelines keep deployed devices current without physical access.' },
+      { title: 'Power Efficient', desc: 'Optimised sleep, scheduling and radio usage extend battery-powered life.' },
+      { title: 'Verified Quality', desc: 'Hardware-in-the-loop and unit test coverage across every supported board.' },
+      { title: 'Long-Term Support', desc: 'Maintained BSPs and dependency chains across the full product lifecycle.' },
+    ],
+    img: '/102.png',
+  },
+  {
+    slug: 'software-engineering',
+    tag: 'Software',
+    sectionTag: 'Delivery',
+    title: 'Software Engineering',
+    heroDesc: 'Custom software engineering for web, cloud and enterprise platforms — delivered by senior teams embedded directly in your workflows and tooling.',
+    ogDesc: 'Custom software development for a wide range of applications and use cases.',
+    highlightLeft: { title: 'Senior Delivery Teams', text: 'Experienced engineers integrate directly with your product organisation and cadence.' },
+    highlightsRight: [
+      { title: 'Cloud-Native Builds', text: 'Scalable architectures on modern cloud and Kubernetes infrastructure.' },
+      { title: 'Quality First', text: 'CI/CD, automated testing and code review baked into every engagement.' },
+    ],
+    operationalIntro: 'Built for organisations that need dependable delivery capacity without sacrificing engineering standards.',
+    capabilities: ['Full-stack development', 'Cloud architecture', 'API & integration design', 'CI/CD pipelines', 'Automated testing', 'Technical audits'],
+    properties: [
+      { title: 'Senior Teams', desc: 'Experienced engineers embed directly into your product organisation.' },
+      { title: 'Cloud-Native', desc: 'Scalable services built on modern cloud and Kubernetes infrastructure.' },
+      { title: 'API-First', desc: 'Clean, documented interfaces designed for integration and growth.' },
+      { title: 'Continuous Delivery', desc: 'CI/CD pipelines ship tested changes safely and frequently.' },
+      { title: 'Quality Gates', desc: 'Automated testing and review standards enforced on every change.' },
+      { title: 'Transparent Process', desc: 'Shared boards, demos and reporting keep delivery visible at all times.' },
+    ],
+    img: '/105.png',
+  },
+  {
+    slug: 'robotics-engineering',
+    tag: 'Robotics',
+    sectionTag: 'Automation',
+    title: 'Robotics Engineering',
+    heroDesc: 'Advanced robotics solutions for industrial and commercial automation — perception, control and fleet software that brings machines into coordinated operation.',
+    ogDesc: 'Advanced robotics solutions for industrial and commercial applications.',
+    highlightLeft: { title: 'Perception & Control', text: 'Vision, sensor fusion and real-time control stacks for precise autonomous operation.' },
+    highlightsRight: [
+      { title: 'Fleet Coordination', text: 'Orchestrate mixed robot fleets with centralised mission management.' },
+      { title: 'Safety Systems', text: 'Functional safety design for human-robot collaboration environments.' },
+    ],
+    operationalIntro: 'Built for operators deploying robots into real facilities where safety, uptime and coordination are critical.',
+    capabilities: ['Motion planning', 'Machine vision', 'ROS 2 development', 'Fleet management', 'Safety system design', 'Digital twin simulation'],
+    properties: [
+      { title: 'Precise Autonomy', desc: 'Real-time perception and control stacks for reliable autonomous operation.' },
+      { title: 'Fleet Awareness', desc: 'Central mission management coordinates mixed robot fleets.' },
+      { title: 'Safety Certified', desc: 'Functional safety workflows for collaborative human-robot environments.' },
+      { title: 'Simulation First', desc: 'Digital twins de-risk deployment before hardware touches the floor.' },
+      { title: 'Interoperable', desc: 'ROS 2 and open standards connect robots with existing systems.' },
+      { title: 'Field Proven', desc: 'Designed for continuous duty in industrial and commercial settings.' },
+    ],
+    img: '/103.png',
+  },
+  {
+    slug: 'industrial-system-engineering',
+    tag: 'Industrial',
+    sectionTag: 'Systems',
+    title: 'Industrial System Engineering',
+    heroDesc: 'Comprehensive engineering for industrial systems — SCADA integration, digital twins and predictive maintenance pipelines that connect OT with modern data platforms.',
+    ogDesc: 'Comprehensive engineering solutions for industrial systems and processes.',
+    highlightLeft: { title: 'OT/IT Convergence', text: 'Bridge operational technology with enterprise systems securely and reliably.' },
+    highlightsRight: [
+      { title: 'Predictive Maintenance', text: 'Sensor-driven analytics that forecast failures before they stop production.' },
+      { title: 'Digital Twins', text: 'Live virtual models of plants, lines and assets for simulation and optimisation.' },
+    ],
+    operationalIntro: 'Built for plants and utilities that need operational technology connected, monitored and optimised without disrupting production.',
+    capabilities: ['SCADA & PLC integration', 'Digital twin modelling', 'Predictive analytics', 'Industrial IoT gateways', 'Energy monitoring', 'Compliance reporting'],
+    properties: [
+      { title: 'OT/IT Bridge', desc: 'Secure connectivity between operational technology and enterprise platforms.' },
+      { title: 'Live Visibility', desc: 'Real-time dashboards across lines, plants and utility systems.' },
+      { title: 'Predictive Insight', desc: 'Sensor analytics forecast failures before they stop production.' },
+      { title: 'Digital Twins', desc: 'Virtual models simulate and optimise assets without touching operation.' },
+      { title: 'Energy Aware', desc: 'Continuous monitoring reveals consumption and savings opportunities.' },
+      { title: 'Compliance Ready', desc: 'Automated reporting aligned with industrial regulation and audit needs.' },
+    ],
+    img: '/101.png',
+  },
+];
+
+export function getProductDetail(slug: string) {
+  return PRODUCT_DETAILS.find((p) => p.slug === slug);
+}
