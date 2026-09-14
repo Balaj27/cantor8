@@ -72,7 +72,8 @@ body ::selection, body ::-moz-selection { background-color: #ffffff; color: #047
 /* ---------- section backgrounds ---------- */
 .hero, .partners_hero, .partners_main, .cutting_edge, .contact, .hero_about { background-color: #047857; }
 .products, .black_cards, .products_page, .product_transition { background-color: #000000; }
-.support_partners, .testimonials { background-color: #ffffff !important; }
+.support_partners { background-color: #ffffff !important; }
+.testimonials { background-color: #f7f9fc !important; }
 .career_light, .news_page, #light--theme { background-color: #f5f5f7; }
 .support_partners { padding: 3rem 2vw 4rem !important; }
 .support_partners > .wrapper_general { padding-top: 0 !important; padding-bottom: 0 !important; }
