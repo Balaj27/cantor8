@@ -3,15 +3,16 @@
 import { useEffectBinding } from '@/lib/useEffectBinding';
 import { initPartnersGrid } from '@/lib/effects/partners-grid';
 
+
 const PARTNERS = [
-  { href: 'https://www.pasha.org.pk/', alt: 'Pasha', src: '/pasha.png' },
-  { href: 'https://nust.edu.pk/', alt: 'Nust', src: '/nust.png' },
-  { href: 'https://www.nu.edu.pk/', alt: 'Fast', src: '/fast.png' },
+  { href: 'https://www.astranis.com/', alt: 'Astranis', src: '/astranis.png' },
+  { href: 'https://www.globetronics.com.my/', alt: 'Globetronics', src: '/globetronics.png' },
+  { href: 'https://www.meb.gov.tr/en/', alt: 'Ministry Of Education Turkiye', src: '/ministry-of-education-turkiye.png' },
   { href: 'https://robogeorgia.org/', alt: 'robogeorgia', src: '/robogeorgia.png' },
-  { href: 'https://www.uschamber.com/', alt: 'AmCham', src: '/amcham.png' },
-  { href: 'https://atdc.org/', alt: 'ATDC', src: '/atdc.png' },
-  { href: 'https://www.cyberview.com.my/', alt: 'CyberView', src: '/cyberview.png' },
-  { href: 'https://www.keycodes.dev/', alt: 'Key Codes', src: '/keycodes.png' },
+  { href: 'https://www.dsatbeesbyaba.com/', alt: 'SAT Bees', src: '/sat-bees-nobg.png' },
+  { href: 'https://singularitytechnologies.com.pk/', alt: 'singularity', src: '/singularity.png' },
+  { href: 'https://www.wisermachines.com/', alt: 'wiser machines', src: '/wiser-machines-nobg.png' },
+  { href: 'https://www.xtstech.com/', alt: 'xts technologies', src: '/xts.png' },
 ];
 
 export default function PartnersGrid() {

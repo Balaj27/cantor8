@@ -182,6 +182,51 @@ body ::selection, body ::-moz-selection { background-color: #ffffff; color: #047
   text-transform: uppercase;
 }
 
+.product_template_page .desc_template .p_gen {
+  font-size: clamp(1.4rem, 2.1vw, 2.35rem);
+  line-height: 1.2;
+}
+
+.product_template_page .template_product {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+}
+
+.product_template_page .left_info {
+  width: 50% !important;
+}
+
+.product_template_page .box_short {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: start;
+  width: 100% !important;
+}
+
+.product_template_page .product_highlights .left_capt {
+  min-width: 0;
+}
+
+@media (max-width: 991px) {
+  .product_template_page .left_info {
+    width: 100% !important;
+  }
+
+  .product_template_page .product_heading {
+    font-size: clamp(3.5rem, 14vw, 5.25rem) !important;
+  }
+
+  .product_template_page .desc_template .p_gen {
+    font-size: 1.35rem;
+  }
+
+  .product_template_page .box_short {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 991px) {
   .product_properties {
     padding: 4rem 1rem;

@@ -10,22 +10,14 @@ export default function ProductDetail({ p }: { p: ProductDetailData }) {
           <div className="left_info">
             <div className="heading_template"><h1 className="h1 product_heading">{p.title}</h1></div>
             <div className="desc_template"><div className="p_gen">{p.heroDesc}</div></div>
-            <div className="box_short">
-              <div className="left_side_template">
-                <div className="left_capt">
-                  <div className="title_cap">{p.highlightLeft.title}</div>
-                  <div className="text_cap">{p.highlightLeft.text}</div>
-                </div>
+          </div>
+          <div className="box_short product_highlights">
+            {[p.highlightLeft, ...p.highlightsRight].map((highlight) => (
+              <div className="left_capt" key={highlight.title}>
+                <div className="title_cap">{highlight.title}</div>
+                <div className="text_cap">{highlight.text}</div>
               </div>
-              <div className="right_capt">
-                {p.highlightsRight.map((h) => (
-                  <div className="left_capt" key={h.title}>
-                    <div className="title_cap">{h.title}</div>
-                    <div className="text_cap">{h.text}</div>
-                  </div>
-                ))}
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </main>
@@ -64,7 +56,7 @@ export default function ProductDetail({ p }: { p: ProductDetailData }) {
 
       <section id="properties-section" className="properties product_properties">
         <div className="wrapper_gen template">
-          <div className="middle_properties"><h2 className="h2 properties_heading">System<br />Properties</h2></div>
+          <div className="middle_properties"><h2 className="h2 properties_heading">Available<br /> Expertise</h2></div>
           <div className="grid_properties">
             <div className="w-dyn-list">
               <div role="list" className="w-dyn-items">
