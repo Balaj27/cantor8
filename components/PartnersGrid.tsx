@@ -4,13 +4,13 @@ import { useEffectBinding } from '@/lib/useEffectBinding';
 import { initPartnersGrid } from '@/lib/effects/partners-grid';
 
 const PARTNERS = [
-  { href: 'https://www.astranis.com/', alt: 'Pasha', src: '/pasha.png' },
-  { href: 'https://www.globetronics.com.my/', alt: 'Nust', src: '/nust.png' },
-  { href: 'https://www.meb.gov.tr/en/', alt: 'Fast', src: '/fast.png' },
+  { href: 'https://www.pasha.org.pk/', alt: 'Pasha', src: '/pasha.png' },
+  { href: 'https://nust.edu.pk/', alt: 'Nust', src: '/nust.png' },
+  { href: 'https://www.nu.edu.pk/', alt: 'Fast', src: '/fast.png' },
   { href: 'https://robogeorgia.org/', alt: 'robogeorgia', src: '/robogeorgia.png' },
-  { href: 'https://www.dsatbeesbyaba.com/', alt: 'AmCham', src: '/amcham.png' },
-  { href: 'https://singularitytechnologies.com.pk/', alt: 'ATDC', src: '/atdc.png' },
-  { href: 'https://www.wisermachines.com/', alt: 'CyberView', src: '/cyberview.png' },
+  { href: 'https://www.uschamber.com/', alt: 'AmCham', src: '/amcham.png' },
+  { href: 'https://atdc.org/', alt: 'ATDC', src: '/atdc.png' },
+  { href: 'https://www.cyberview.com.my/', alt: 'CyberView', src: '/cyberview.png' },
   { href: 'https://www.xtstech.com/', alt: 'xts technologies', src: '/xts.png' },
 ];
 
