@@ -8,7 +8,7 @@ export default function ProductDetail({ p }: { p: ProductDetailData }) {
       <main className="hero_section product_template_page">
         <div className="template_product">
           <div className="left_info">
-            <div className="heading_template"><h1 className="h1">{p.title}</h1></div>
+            <div className="heading_template"><h1 className="h1 product_heading">{p.title}</h1></div>
             <div className="desc_template"><div className="p_gen">{p.heroDesc}</div></div>
             <div className="box_short">
               <div className="left_side_template">
@@ -25,15 +25,6 @@ export default function ProductDetail({ p }: { p: ProductDetailData }) {
                   </div>
                 ))}
               </div>
-            </div>
-          </div>
-          <div className="right_visual">
-            <div className="video_visual">
-              {p.video ? (
-                <video autoPlay loop muted playsInline poster={p.poster} className="video" src={p.video} />
-              ) : (
-                <img src={p.img} alt={p.title} className="video" />
-              )}
             </div>
           </div>
         </div>
@@ -71,8 +62,7 @@ export default function ProductDetail({ p }: { p: ProductDetailData }) {
         </div>
       </section>
 
-      {/* --- SYSTEM PROPERTIES (emerald, staggered grid) --- */}
-      <section id="properties-section" className="properties">
+      <section id="properties-section" className="properties product_properties">
         <div className="wrapper_gen template">
           <div className="middle_properties"><h2 className="h2 properties_heading">System<br />Properties</h2></div>
           <div className="grid_properties">

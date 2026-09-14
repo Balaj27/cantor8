@@ -155,7 +155,7 @@ export default function Header() {
                   <Link data-line-reveal="" href="/" className={`link_header w-inline-block ${isActive('/') ? 'w--current' : ''}`}>
                     <div><span className="line-inner" data-text="Home">Home</span></div>
                   </Link>
-                  <Link data-line-reveal="" href="/products" className={`link_header w-inline-block ${isActive('/products') ? 'w--current' : ''}`}>
+                  <Link data-line-reveal="" href="/products" className={`link_header w-inline-block ${isActive('/products') || pathname.startsWith('/product/') ? 'w--current' : ''}`}>
                     <div><span className="line-inner" data-text="Products">Products</span></div>
                   </Link>
                   <Link data-line-reveal="" href="/partners" className={`link_header w-inline-block ${isActive('/partners') ? 'w--current' : ''}`}>

@@ -1194,7 +1194,7 @@ html, body { overflow-x: clip; }
 .link_header.w--current {
   background-color: #ffffff !important;
   color: #047857 !important;
-  border-radius: 999px !important;
+  border-radius: 3px !important;
   padding: 0.4em 1.2em !important;
   margin: 0 0.2em;
   transition: all 0.3s ease;
@@ -1208,14 +1208,14 @@ html, body { overflow-x: clip; }
 .link_header.w--current::before, 
 .link_header.w--current::after { display: none !important; }
 
-/* Inverted state (on light/white backgrounds): Green pill, white text */
+/* Keep the active page highlight consistent when the header crosses a light section. */
 .is-light-section .link_header.w--current {
-  background-color: #047857 !important;
-  color: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #047857 !important;
 }
 .is-light-section .link_header.w--current .line-inner,
 .is-light-section .link_header.w--current span {
-  color: #ffffff !important;
+  color: #047857 !important;
 }
 
 

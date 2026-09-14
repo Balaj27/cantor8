@@ -101,6 +101,98 @@ body ::selection, body ::-moz-selection { background-color: #ffffff; color: #047
 .pp_submit button.button { color: #047857; }
 .pp_submit button.button:hover { background: #f2f2f4; }
 .black_cards .tag_white { color: #000000; }
+
+.product_properties {
+  background: #047857 !important;
+  color: #ffffff;
+  padding: 2rem 1.65vw 5rem;
+}
+
+.product_properties .wrapper_gen.template {
+  padding: 0;
+}
+
+.product_properties .properties_heading {
+  color: #ffffff;
+  font-size: clamp(4.5rem, 6vw, 7rem);
+  line-height: .9;
+}
+
+.product_properties .grid_properties {
+  margin-top: 5rem;
+}
+
+.product_properties .grid_system {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(2, 12.55rem);
+  gap: .875rem;
+}
+
+.product_properties .card_box {
+  min-width: 0;
+  padding: .875rem;
+  background: rgba(255, 255, 255, .14);
+  border-radius: 3px;
+  color: #ffffff;
+}
+
+.product_properties .card_box:nth-child(3) { grid-column: 4; }
+.product_properties .card_box:nth-child(4) { grid-column: 1; }
+.product_properties .card_box:nth-child(5) { grid-column: 3; }
+.product_properties .card_box:nth-child(6) { grid-column: 4; }
+
+.product_properties .top_side_card {
+  margin: 0 0 1rem;
+}
+
+.product_properties .number_card {
+  width: 1.5rem;
+  height: 1.5rem;
+  background: #ffffff !important;
+  color: #047857 !important;
+  border-radius: 3px;
+  font-family: Fragment Mono, monospace;
+  font-size: .7rem;
+}
+
+.product_properties .title_desc_card {
+  margin-top: auto;
+}
+
+.product_properties .title_card_temp {
+  color: #ffffff;
+  font-family: Fragment Mono, monospace;
+  font-size: .72rem;
+  line-height: 1.1;
+}
+
+.product_properties .desc_card_temp {
+  max-width: 36ch;
+  margin-top: .45rem;
+  color: rgba(255, 255, 255, .72);
+  font-family: Fragment Mono, monospace;
+  font-size: .5rem;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+@media (max-width: 991px) {
+  .product_properties {
+    padding: 4rem 1rem;
+  }
+
+  .product_properties .grid_system {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: none;
+  }
+
+  .product_properties .card_box:nth-child(n) {
+    grid-column: auto;
+    min-height: 12rem;
+  }
+}
+
 /* --- 32. BASE BACKGROUND REMAPS (missed in first pass) --- */
 body { background-color: #047857; }
 .header.is-light-section .menu,

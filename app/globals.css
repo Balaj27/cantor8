@@ -117,3 +117,7 @@ html{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;font-family:sans-se
   stroke-linejoin: round;
   filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.35));
 }
+
+.product_template_page .product_heading {
+  font-size: clamp(5rem, 8vw, 9rem);
+}
