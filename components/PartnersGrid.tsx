@@ -11,7 +11,7 @@ const PARTNERS = [
   { href: 'https://www.uschamber.com/', alt: 'AmCham', src: '/amcham.png' },
   { href: 'https://atdc.org/', alt: 'ATDC', src: '/atdc.png' },
   { href: 'https://www.cyberview.com.my/', alt: 'CyberView', src: '/cyberview.png' },
-  { href: 'https://www.xtstech.com/', alt: 'xts technologies', src: '/xts.png' },
+  { href: 'https://www.keycodes.dev/', alt: 'Key Codes', src: '/keycodes.png' },
 ];
 
 export default function PartnersGrid() {
