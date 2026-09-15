@@ -7,7 +7,7 @@ const TESTIMONIALS = [
     name: 'Wook Lee',
     role: 'CEO at EDENA Capital Partners',
     quote:
-      "Canton Network's unique advantages in compliant privacy were clear to us, and Artifex Labs's positioning as the ecosystem's leading infrastructure provider is unmatched. Working with Philip and the team has been a fantastic experience and we at EDENA look forward to doing more with them in 2026 and beyond",
+      "Artifex Network's unique advantages in compliant privacy were clear to us, and Artifex Labs's positioning as the ecosystem's leading infrastructure provider is unmatched. Working with Philip and the team has been a fantastic experience and we at EDENA look forward to doing more with them in 2026 and beyond",
     photo:
       'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a053c7d21c8dd7f8642719a_images.avif',
   },
