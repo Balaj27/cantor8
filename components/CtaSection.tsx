@@ -71,7 +71,7 @@ export default function CtaSection() {
         </div>
 
         <div className="paragraph_last">
-          <div className="p_gen blue">A unified infrastructure layer designed for institutions operating at scale. Our team works closely with partners to deliver tailored solutions built for real-world financial systems.</div>
+          <div className="p_gen blue">Our talent layer is designed for fast-scaling startups and software providers. Our teams integrate directly into your stack to architect, build, and deploy high-reliability systems.</div>
         </div>
       </div>
     </section>

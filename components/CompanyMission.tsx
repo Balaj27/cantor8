@@ -4,24 +4,19 @@ import PixelTransition from '@/components/PixelTransition';
 
 const CARDS = [
   {
-    tag: 'Asset Management',
-    title: 'Institutional Asset Platforms',
-    desc: 'Our work sits within environments where institutions manage and structure assets across complex regulatory frameworks. We design systems that integrate with existing reporting, custody and governance processes, supporting how assets are issued, transferred and maintained without disrupting operational continuity.',
+    tag: 'IP Security',
+    title: 'State-Backed IP Protection',
+    desc: 'Artifex Labs operates under a unique framework backed directly by the Government of Pakistan. This state-level legal endorsement acts as an official safety net—guaranteeing your intellectual property is protected by certified safeguards, eliminating cross-border risk so you can build with total confidence.',
   },
   {
-    tag: 'Markets',
-    title: 'Trading & Market Infrastructure',
-    desc: 'We operate within trading environments where execution speed, control and system behaviour are critical. The systems we build align with existing market infrastructure, supporting workflows that require precise handling of transactions, strict latency constraints and controlled data visibility.',
+    tag: 'Talent Pipeline',
+    title: 'Advanced Technical Pedigree',
+    desc: 'We provide exclusive access to the top 0.1% of computer science minds, advanced research labs, and mathematical talent. Our partners leverage these research-grade engineers to solve their most complex, non-trivial technical challenges and accelerate product development without standard agency friction.',
   },
   {
-    tag: 'Operations',
-    title: 'Operational Financial Systems',
-    desc: 'Artifex Labs works inside large-scale financial operations, where transaction flows, internal processes and system reliability define day-to-day activity. Our infrastructure supports how organisations move value, reconcile activity and maintain consistency across multiple interconnected systems.',
-  },
-  {
-    tag: 'Infrastructure',
-    title: 'Custom Institutional Environments',
-    desc: 'Every implementation is shaped by the structure of the organisation we work with. Rather than introducing standalone solutions, we design systems that integrate directly into existing workflows, adapting to operational requirements, compliance frameworks and internal architecture.',
+    tag: 'Governance',
+    title: ' Institutional-Grade Systems',
+    desc: 'We specialize in high-stakes engineering tasks standard agencies cannot execute. From low-level system compliance to complex architecture lifecycles, we engineer bulletproof, audit-ready codebases. Our frameworks are built from the ground up to withstand rigorous technical audits and aggressive enterprise scaling.',
   },
 ];
 
@@ -33,12 +28,12 @@ export default function CompanyMission() {
           <div className="cards_about_heading">
             <div className="ch_heading">
               <h2 className="h2 about_spec">
-                We work directly with institutions to build systems on Canton
+               We work directly with institutions to build the systems of tomorrow
               </h2>
             </div>
             <div className="p_specific_about">
               <div>
-                Our work is shaped by direct collaboration with institutions, focusing on systems that integrate into existing workflows rather than replacing them.
+                Our work is shaped by direct collaboration with forward-thinking enterprises, and the best fitted talent positioned to solve only the most complex real world problems.
               </div>
             </div>
           </div>
@@ -69,11 +64,9 @@ export default function CompanyMission() {
         <div className="mission_part">
           <div className="image_left_side">
             <img
-              src="https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a01cd23146b09ca18e6ba52_about_img.avif"
+              src="/DSC07953.jpg"
               loading="lazy"
-              sizes="(max-width: 1800px) 100vw, 1800px"
-              srcSet="https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a01cd23146b09ca18e6ba52_about_img-p-500.avif 500w, https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a01cd23146b09ca18e6ba52_about_img-p-800.avif 800w, https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a01cd23146b09ca18e6ba52_about_img.avif 1800w"
-              alt="Close-up of modern office building windows reflecting nearby structures with some interior lights visible."
+              alt="Artifex Labs mission"
               className="image"
             />
           </div>
@@ -84,18 +77,20 @@ export default function CompanyMission() {
             </div>
             <div className="mission_txt">
               <div>
-                Our focus is on connecting blockchain technology with the realities of traditional financial systems, building infrastructure that is practical, scalable and designed for real-world use.
+                Our focus is to empower ambitious technology leaders by deploying engineering talent, architecting enterprise-grade systems, and establishing government backed IP security.
+
               </div>
             </div>
             <div className="two_sides">
               <div>
                 <div className="p_gen">
-                  We design systems that integrate into existing financial environments, supporting how institutions operate rather than replacing established workflows.
+                  We help category-defining companies build, scale, and own software architectures, firmware, and physical AI systems.
+
                 </div>
               </div>
               <div>
                 <div className="p_gen">
-                  Our work prioritises control, privacy and long-term reliability, ensuring systems behave predictably within complex operational and regulatory contexts.
+                  We connect global innovators directly to Pakistan’s highest-caliber computer science minds, research labs, and mathematical talent to solve complex engineering challenges.
                 </div>
               </div>
             </div>

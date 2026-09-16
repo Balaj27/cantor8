@@ -16,10 +16,10 @@ export default function PartnersHero() {
           <div className="p_partners">
             <div className="p_wrap_partners">
               <div className="p_gen">
-                Artifex Labs provides partners with direct access to institutional-grade
-                infrastructure on Canton, enabling the development, integration and
-                scaling of digital asset workflows within a secure and compliant
-                environment.
+                Artifex Labs provides partners with direct access to senior engineering teams, enabling the
+development, integration, and scaling of software systems, firmware and physical AI
+infrastructure within a secure and compliant environment.
+
               </div>
             </div>
             <div className="button_wrap">

@@ -15,7 +15,7 @@ export default function CompanyHero() {
           <div className="part_right">
             <div className="md_ch">
               <div className="md_txt_about">
-                Working at the intersection of financial systems and blockchain infrastructure.
+                Working at the intersection of physical AI and software solutions.
               </div>
             </div>
           </div>
@@ -32,12 +32,12 @@ export default function CompanyHero() {
               </div>
               <div className="p_about_ch">
                 <div className="p_gen">
-                  Artifex Labs was founded by a team of engineers, founders and researchers with experience across financial systems, blockchain infrastructure and applied cryptography.{' '}
+                 Artifex Labs was founded by a team of senior engineers, founders, and researchers with deep experience across enterprise software systems, embedded firmware, and physical AI infrastructure.{' '}
                 </div>
               </div>
               <div className="p_about_ch">
                 <div className="p_gen">
-                  The team combines technical depth with a practical understanding of how institutions operate, focusing on building systems that are structured, compliant and designed for real-world use.
+                  We aim to bring domain expertise to every partnership, architecting scalable, secure infrastructure that integrates directly into complex operational environments.
                 </div>
               </div>
             </div>

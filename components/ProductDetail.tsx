@@ -11,14 +11,6 @@ export default function ProductDetail({ p }: { p: ProductDetailData }) {
             <div className="heading_template"><h1 className="h1 product_heading">{p.title}</h1></div>
             <div className="desc_template"><div className="p_gen">{p.heroDesc}</div></div>
           </div>
-          <div className="box_short product_highlights">
-            {[p.highlightLeft, ...p.highlightsRight].map((highlight) => (
-              <div className="left_capt" key={highlight.title}>
-                <div className="title_cap">{highlight.title}</div>
-                <div className="text_cap">{highlight.text}</div>
-              </div>
-            ))}
-          </div>
         </div>
       </main>
 
@@ -28,7 +20,7 @@ export default function ProductDetail({ p }: { p: ProductDetailData }) {
           <div className="flex_opertional">
             <div className="flex_second">
               <div className="tag_txt"><div className="cube_tag" /><div>{p.sectionTag}</div></div>
-              <div className="heading_opertional"><h2 className="h2">Operational<br />Capabilities</h2></div>
+              <div className="heading_opertional"><h2 className="h2">{p.operationalTitle}</h2></div>
             </div>
             <div className="list_opertional">
               <div className="op_p"><div>{p.operationalIntro}</div></div>
@@ -63,7 +55,6 @@ export default function ProductDetail({ p }: { p: ProductDetailData }) {
                 <div role="listitem" className="grid_system w-dyn-item">
                   {p.properties.map((prop, i) => (
                     <div className="card_box" key={prop.title}>
-                      <div className="top_side_card"><div className="number_card">{i + 1}</div></div>
                       <div className="title_desc_card">
                         <div className="title_card_temp">{prop.title}</div>
                         <div className="desc_card_temp">{prop.desc}</div>

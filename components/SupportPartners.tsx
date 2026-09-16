@@ -4,26 +4,26 @@
 const CARDS = [
   {
     num: 1,
-    title: 'Institutional-Grade Infrastructure',
-    desc: 'Built on Canton, enabling secure, private and compliant digital asset operations across complex financial environments.',
+    title: 'Vetted Domain Expertise',
+    desc: 'Our talent pool comes with a proven history of shipping award-winning platforms hardware development, MES data stacks, and production AI.',
     img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a00a8576e1f02f7d1f540af_graphs-1.avif',
   },
   {
     num: 2,
-    title: 'Modular Product Architecture',
-    desc: 'A composable stack of wallets, token issuance and transfer infrastructure, allowing partners to build tailored solutions without rigid constraints.',
+    title: 'Flexibility in Scaling',
+    desc: 'Adaptable senior team structures designed to drive critical sprint cycles, architect core systems, or own entire technical verticals',
     img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a00a85eddd943da81dc22c4_graphs-2.avif',
   },
   {
     num: 3,
-    title: 'Privacy & Control by Design',
-    desc: 'Granular control over data visibility, execution logic and settlement flows, ensuring compliance without compromising operational flexibility.',
+    title: 'Complete Vertical Ownership',
+    desc: 'Our augmented engineering units are capable of taking full ownership of complex modules from initial system architecture to production deployment.',
     img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a00a8625e92acff71fb0b32_graphs-3.avif',
   },
   {
     num: 4,
-    title: 'Seamless Integration Layer',
-    desc: 'Designed to integrate with existing systems and workflows, enabling adoption of on-chain infrastructure without disruption to core operations.',
+    title: 'Government-Backed IP Security',
+    desc: ' Complete IP protection backed by government arbitration frameworks, guaranteeing security and code ownership.',
     img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a00a86639fdaf7c92b4573a_graphs-4.avif',
   },
 ];
@@ -34,7 +34,7 @@ export default function SupportPartners() {
       <div className="wrapper_general">
         <div className="support_cards">
           <div className="heading_cards">
-            <h2 className="h2 blue">Built to Support Partners at Scale</h2>
+            <h2 className="h2 blue">Built to Scale Engineering Teams</h2>
           </div>
           <div className="partners_async_cards">
             <div className="w-dyn-list">

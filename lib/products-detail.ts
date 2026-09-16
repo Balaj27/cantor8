@@ -3,6 +3,7 @@ export interface ProductDetailData {
   tag: string;
   sectionTag: string;
   title: string;
+  operationalTitle: string;
   heroDesc: string;
   ogDesc: string;
   highlightLeft: { title: string; text: string };
@@ -19,8 +20,9 @@ export const PRODUCT_DETAILS: ProductDetailData[] = [
   {
     slug: 'edge-ai',
     tag: 'AI',
-    sectionTag: 'Intelligence',
+    sectionTag: 'INTELLIGENCE SYSTEMS',
     title: 'Edge AI',
+    operationalTitle: 'Machine Learning Engineering',
     heroDesc: 'On-device artificial intelligence infrastructure delivering real-time inference, model orchestration and analytics at the edge for industrial and enterprise environments.',
     ogDesc: 'Advanced artificial intelligence solutions for edge computing environments.',
     highlightLeft: { title: 'Real-Time Inference', text: 'Built for low-latency decision making directly on devices, without reliance on central cloud round-trips.' },
@@ -28,8 +30,8 @@ export const PRODUCT_DETAILS: ProductDetailData[] = [
       { title: 'Model Orchestration', text: 'Deploy, version and monitor models across distributed edge fleets.' },
       { title: 'Industrial Ready', text: 'Designed for factories, robotics and field equipment in constrained environments.' },
     ],
-    operationalIntro: 'Built for organisations that need intelligence where data is created — on the factory floor, in the field and inside embedded systems.',
-    capabilities: ['On-device inference', 'Model lifecycle management', 'Fleet orchestration', 'Sensor fusion pipelines', 'Low-latency optimisation', 'Secure model delivery'],
+    operationalIntro: 'Helping organizations in scaling specialized AI teams, our senior engineers assist in executing custom neural topologies, multi-agent frameworks, and production inference.',
+    capabilities: ['Model Training', 'Inference Acceleration', 'Predictive Modeling', 'Foundational Model Tuning', 'Mutli-Agent Workflow Orchestration', 'Autonomous Agent Orchestration'],
     properties: [
       { title: 'Senior Machine Learning Engineer', desc: 'Expertise in architecting distributed training clusters, optimizing parameter throughput, and scaling low-latency inference.' },
       { title: 'Machine Learning Engineer', desc: 'Proven engineers skilled in building feature pipelines, containerizing models, and ensuring reliable operational deployment.' },
@@ -45,6 +47,7 @@ export const PRODUCT_DETAILS: ProductDetailData[] = [
     tag: 'Firmware',
     sectionTag: 'Embedded',
     title: 'Firmware Engineering',
+    operationalTitle: 'Firmware Engineering',
     heroDesc: 'End-to-end firmware development for embedded systems and IoT devices — from board support and RTOS integration to secure over-the-air update infrastructure.',
     ogDesc: 'Custom firmware development for embedded systems and IoT devices.',
     highlightLeft: { title: 'Board-Level Expertise', text: 'From bring-up to production: BSPs, drivers and RTOS integration across ARM, RISC-V and DSP targets.' },
@@ -67,8 +70,9 @@ export const PRODUCT_DETAILS: ProductDetailData[] = [
   {
     slug: 'software-engineering',
     tag: 'Software',
-    sectionTag: 'Delivery',
+    sectionTag: ' Systems & Infrastructure',
     title: 'Software Engineering',
+    operationalTitle: 'Software Engineering',
     heroDesc: 'Custom software engineering for web, cloud and enterprise platforms — delivered by senior teams embedded directly in your workflows and tooling.',
     ogDesc: 'Custom software development for a wide range of applications and use cases.',
     highlightLeft: { title: 'Senior Delivery Teams', text: 'Experienced engineers integrate directly with your product organisation and cadence.' },
@@ -76,8 +80,8 @@ export const PRODUCT_DETAILS: ProductDetailData[] = [
       { title: 'Cloud-Native Builds', text: 'Scalable architectures on modern cloud and Kubernetes infrastructure.' },
       { title: 'Quality First', text: 'CI/CD, automated testing and code review baked into every engagement.' },
     ],
-    operationalIntro: 'Built for organisations that need dependable delivery capacity without sacrificing engineering standards.',
-    capabilities: ['Full-stack development', 'Cloud architecture', 'API & integration design', 'CI/CD pipelines', 'Automated testing', 'Technical audits'],
+    operationalIntro: 'Helping organizations scale with our elite engineers skilled in low-latency backends,modern design systems, and resilient cloud architectures.',
+    capabilities: ['SYSTEMS ARCHITECTS', 'FRONTEND SPECIALISTS', 'BACKEND ENGINEERS', 'DEVOPS EXPERTS', 'DATABASE LEADS', 'SOFTWARE DIRECTORS'],
     properties: [
       { title: 'Senior Software Engineer', desc: 'Infrastructure architects capable of designing distributed systems, optimizing dev bottlenecks, and maintaining execution latency.' },
       { title: 'Software Engineer', desc: 'Dependable builders skilled in writing maintainable code, implementing robust API endpoints, and executing reliable unit tests.' },
@@ -91,8 +95,9 @@ export const PRODUCT_DETAILS: ProductDetailData[] = [
   {
     slug: 'robotics-engineering',
     tag: 'Robotics',
-    sectionTag: 'Automation',
+    sectionTag: 'INTELLIGENCE SYSTEMS',
     title: 'Robotics Engineering',
+    operationalTitle: 'Machine Learning Engineering',
     heroDesc: 'Advanced robotics solutions for industrial and commercial automation — perception, control and fleet software that brings machines into coordinated operation.',
     ogDesc: 'Advanced robotics solutions for industrial and commercial applications.',
     highlightLeft: { title: 'Perception & Control', text: 'Vision, sensor fusion and real-time control stacks for precise autonomous operation.' },
@@ -100,15 +105,15 @@ export const PRODUCT_DETAILS: ProductDetailData[] = [
       { title: 'Fleet Coordination', text: 'Orchestrate mixed robot fleets with centralised mission management.' },
       { title: 'Safety Systems', text: 'Functional safety design for human-robot collaboration environments.' },
     ],
-    operationalIntro: 'Built for operators deploying robots into real facilities where safety, uptime and coordination are critical.',
-    capabilities: ['Motion planning', 'Machine vision', 'ROS 2 development', 'Fleet management', 'Safety system design', 'Digital twin simulation'],
+    operationalIntro: 'Helping organizations via delivering elite engineers skilled in low-latency backends,modern design systems, and resilient cloud architectures.',
+    capabilities: ['SYSTEMS ARCHITECTS', ' FRONTEND SPECIALISTS', 'BACKEND ENGINEERS', 'DEVOPS EXPERTS', 'DATABASE LEADS', 'SOFTWARE DIRECTORS'],
     properties: [
-      { title: 'Precise Autonomy', desc: 'Real-time perception and control stacks for reliable autonomous operation.' },
-      { title: 'Fleet Awareness', desc: 'Central mission management coordinates mixed robot fleets.' },
-      { title: 'Safety Certified', desc: 'Functional safety workflows for collaborative human-robot environments.' },
-      { title: 'Simulation First', desc: 'Digital twins de-risk deployment before hardware touches the floor.' },
-      { title: 'Interoperable', desc: 'ROS 2 and open standards connect robots with existing systems.' },
-      { title: 'Field Proven', desc: 'Designed for continuous duty in industrial and commercial settings.' },
+      { title: 'MES INTEGRATION ENGINEERS', desc: 'Industrial strategists adept at bridging SCADA telemetry, optimizingshop-floor execution, and streamlining enterprise data flows' },
+      { title: 'ROBOTICS CONTROL ENGINEERS', desc: 'Specialists skilled in modeling non-linear plants, tuning servo loops, and real-time stability boundaries.' },
+      { title: 'COMPUTER VISION ENGINEERS', desc: 'Computer vision experts building real-time environment mapping, spatial awareness, and autonomous tracking systems.' },
+      { title: 'FIRMWARE ENGINEERS', desc: 'Embedded systems specialists engineering low-level hardware interfaces, device drivers, and real-time execution environments.' },
+      { title: 'SOFTWARE ENGINEERS', desc: 'Dependable builders skilled in writing maintainable code, implementing robust API endpoints, and executing reliable unit tests.' },
+      { title: 'HEADS OF ROBOTICS & AUTOMATION', desc: 'Executive directors governing hardware safety, industrial compliance, and cross-disciplinary deployment teams.' },
     ],
     img: '/103.png',
   },
@@ -117,6 +122,7 @@ export const PRODUCT_DETAILS: ProductDetailData[] = [
     tag: 'Industrial',
     sectionTag: 'Systems',
     title: 'Industrial System Engineering',
+    operationalTitle: 'Industrial System Engineering',
     heroDesc: 'Comprehensive engineering for industrial systems — SCADA integration, digital twins and predictive maintenance pipelines that connect OT with modern data platforms.',
     ogDesc: 'Comprehensive engineering solutions for industrial systems and processes.',
     highlightLeft: { title: 'OT/IT Convergence', text: 'Bridge operational technology with enterprise systems securely and reliably.' },

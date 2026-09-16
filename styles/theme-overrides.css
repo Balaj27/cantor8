@@ -162,22 +162,24 @@ body ::selection, body ::-moz-selection { background-color: #ffffff; color: #047
 }
 
 .product_properties .title_desc_card {
+  width: 100%;
   margin-top: auto;
 }
 
 .product_properties .title_card_temp {
   color: #ffffff;
   font-family: Fragment Mono, monospace;
-  font-size: .72rem;
+  font-size: 1rem;
   line-height: 1.1;
 }
 
 .product_properties .desc_card_temp {
-  max-width: 36ch;
+  width: 100%;
+  max-width: none;
   margin-top: .45rem;
   color: rgba(255, 255, 255, .72);
   font-family: Fragment Mono, monospace;
-  font-size: .5rem;
+  font-size: .7rem;
   line-height: 1.35;
   text-transform: uppercase;
 }
@@ -185,32 +187,35 @@ body ::selection, body ::-moz-selection { background-color: #ffffff; color: #047
 .product_template_page .desc_template .p_gen {
   font-size: clamp(1.4rem, 2.1vw, 2.35rem);
   line-height: 1.2;
+  width: 100%;
+  max-width: none;
 }
 
 .product_template_page .template_product {
   display: flex !important;
   flex-direction: column !important;
   align-items: stretch !important;
+  padding-top: calc(10em + 150px) !important;
 }
 
 .product_template_page .left_info {
-  width: 50% !important;
-}
-
-.product_template_page .box_short {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.25rem;
-  align-items: start;
   width: 100% !important;
 }
 
-.product_template_page .product_highlights .left_capt {
-  min-width: 0;
+.product_template_page .desc_template {
+  width: 50vw !important;
+}
+
+.product_template_page .desc_template .p_gen {
+  width: 100%;
 }
 
 @media (max-width: 991px) {
   .product_template_page .left_info {
+    width: 100% !important;
+  }
+
+  .product_template_page .desc_template {
     width: 100% !important;
   }
 
@@ -220,10 +225,6 @@ body ::selection, body ::-moz-selection { background-color: #ffffff; color: #047
 
   .product_template_page .desc_template .p_gen {
     font-size: 1.35rem;
-  }
-
-  .product_template_page .box_short {
-    grid-template-columns: 1fr;
   }
 }
 
