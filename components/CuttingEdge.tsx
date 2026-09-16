@@ -68,8 +68,8 @@ export default function CuttingEdge() {
             <div className="content_box">
               <div className="cube_tag"/>
               <div className="flex_content">
-                <div><div className="txt_title">Trading & Settlement</div></div>
-                <div className="p_ch"><div className="p_gen smaller">High-performance infrastructure for asset exchange, execution and final settlement. Designed to handle high-volume workflows with deterministic execution, auditability and integration into existing trading environments.</div></div>
+                <div><div className="txt_title">Advanced Research Environment</div></div>
+                <div className="p_ch"><div className="p_gen smaller">Backed by institutional laboratory access, our environment pairs the best talent with dedicated research facilities to solve non-trivial engineering challenges across firmware and complex software.</div></div>
               </div>
             </div>
           </div>
