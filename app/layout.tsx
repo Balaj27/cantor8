@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: 'Artifex Labs | Deeptech Talent',
     description:
       'Pakistan’s top deeptech talent. Backed by the Government and top academiaL we build frontier software, firmware & physical AI.',
-    images: ['/artifex_labs-nobg.png'],
+    images: ['/artifex_labs-green-nobg.png'],
   },
   twitter: {
     card: 'summary_large_image',
