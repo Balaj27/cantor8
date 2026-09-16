@@ -6,9 +6,9 @@ import '../styles/embeds.css';
 import '../styles/theme-overrides.css';   // <-- add this line
 
 export const metadata: Metadata = {
-  title: 'Artifex Labs: Enterprise Infrastructure for Canton Network',
+  title: 'Artifex Labs | Deeptech Talent',
   description:
-    'Unified infrastructure for institutional digital asset operations on Canton. Issuance, custody, execution & settlement in one configurable system.',
+    'Pakistan’s top deeptech talent. Backed by the Government and top academiaL we build frontier software, firmware & physical AI.',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
