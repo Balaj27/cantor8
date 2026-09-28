@@ -28,6 +28,11 @@ export default function Header() {
     ];
 
     const updateLightState = () => {
+      if (window.innerWidth <= 991) {
+        setIsOverLight(false);
+        return;
+      }
+
       const headerHeight = header.getBoundingClientRect().height || 80;
       let isOverLight = false;
 
