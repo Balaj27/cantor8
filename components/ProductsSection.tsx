@@ -99,7 +99,7 @@ export default function ProductsSection() {
         <div className="sides_company">
           <div className="left_side">
             <div className="image_box">
-              <img src="https://www.visittheusa.com/wp-content/uploads/2025/10/GettyImages-532390052_2000px.jpg" loading="lazy" alt="" className="image" />
+              <img src="/home-page-photo.png" loading="lazy" alt="" className="image" />
             </div>
           </div>
           <div className="right_side">

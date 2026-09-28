@@ -100,6 +100,7 @@ export default function Header() {
             <Link href="/products" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Products</div></Link>
             <Link href="/partners" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Partners</div></Link>
             <Link href="/company" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Company</div></Link>
+              <Link href="/newsroom" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>News</div></Link>
             <Link href="/contact" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Contact</div></Link>
           </div>
           <div className="bottom_side">
@@ -163,6 +164,9 @@ export default function Header() {
                   </Link>
                   <Link data-line-reveal="" href="/company" className={`link_header w-inline-block ${isActive('/company') ? 'w--current' : ''}`}>
                     <div><span className="line-inner" data-text="Company">Company</span></div>
+                  </Link>
+                  <Link data-line-reveal="" href="/newsroom" className={`link_header w-inline-block ${isActive('/newsroom') ? 'w--current' : ''}`}>
+                    <div><span className="line-inner" data-text="Newsroom">News</span></div>
                   </Link>
                 </div>
               );
