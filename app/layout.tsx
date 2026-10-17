@@ -5,14 +5,23 @@ import './globals.css';
 import '../styles/embeds.css';
 import '../styles/theme-overrides.css';   // <-- add this line
 
+const siteUrl = 'https://artifexlabs.co';
+
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: 'Artifex Labs | Deeptech Talent',
   description:
     'Pakistan’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
+  alternates: {
+    canonical: '/',
+  },
   openGraph: {
     title: 'Artifex Labs | Deeptech Talent',
     description:
       'Pakistan’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
+    url: siteUrl,
+    siteName: 'Artifex Labs',
+    type: 'website',
     images: ['/artifex-meta.png'],
   },
   twitter: {
@@ -24,10 +33,34 @@ export const metadata: Metadata = {
   },
 };
 
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': `${siteUrl}/#organization`,
+      name: 'Artifex Labs',
+      url: siteUrl,
+      logo: `${siteUrl}/artifex-meta.png`,
+      description: metadata.description,
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${siteUrl}/#website`,
+      name: 'Artifex Labs',
+      url: siteUrl,
+      publisher: {
+        '@id': `${siteUrl}/#organization`,
+      },
+    },
+  ],
+};
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" dir="ltr" suppressHydrationWarning>
       <head>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
         <meta name="theme-color" content="#047857" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
