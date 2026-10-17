@@ -8,11 +8,11 @@ import '../styles/theme-overrides.css';   // <-- add this line
 export const metadata: Metadata = {
   title: 'Artifex Labs | Deeptech Talent',
   description:
-    'Pakistan’s top deeptech talent. Backed by the Government and top academiaL we build frontier software, firmware & physical AI.',
+    'Pakistan’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
   openGraph: {
     title: 'Artifex Labs | Deeptech Talent',
     description:
-      'Pakistan’s top deeptech talent. Backed by the Government and top academiaL we build frontier software, firmware & physical AI.',
+      'Pakistan’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
     images: ['/artifex-meta.png'],
   },
   twitter: {
