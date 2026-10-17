@@ -4,7 +4,7 @@ import CtaSection from '@/components/CtaSection';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Newsroom • Cantor8',
+  title: 'Newsroom • Artifex Labs',
   description:
     'Latest news, press releases, and announcements from Cantor8. Stay updated on partnerships, product launches, and developments in Canton Network infrastructure.',
   openGraph: {
