@@ -61,7 +61,7 @@ export default function ProductsSection() {
         <div className="flex_products">
           <div className="products_headline"><h2 className="h2 products_heading">Solutions<br/>Suite</h2></div>
           <div className="p_right_products">
-            <div className="p_gen">A complete set of sophisticated solution sets, designed to allow institutions to access the very best of Pakistan’s IT talent and its advantages. Artifex Labs’s solutions suite covers the end-to-end process of research, staff augmentation and delivery, through compliant issuance, to management.</div>
+            <div className="p_gen">A complete set of sophisticated solution sets, designed to allow institutions to access the very best of South Asia’s IT talent and its advantages. Artifex Labs’s solutions suite covers the end-to-end process of research, staff augmentation and delivery, through compliant issuance, to management.</div>
             <div className="button_wrap">
               <ArrowButton href="/products" label="Discover Products" />
             </div>

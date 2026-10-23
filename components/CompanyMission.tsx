@@ -6,7 +6,7 @@ const CARDS = [
   {
     tag: 'IP Security',
     title: 'State-Backed IP Protection',
-    desc: 'Artifex Labs operates under a unique framework backed directly by the Government of Pakistan. This state-level legal endorsement acts as an official safety net—guaranteeing your intellectual property is protected by certified safeguards, eliminating cross-border risk so you can build with total confidence.',
+    desc: 'Artifex Labs operates under a unique framework backed directly by the Government of South Asia. This state-level legal endorsement acts as an official safety net—guaranteeing your intellectual property is protected by certified safeguards, eliminating cross-border risk so you can build with total confidence.',
   },
   {
     tag: 'Talent Pipeline',
@@ -90,7 +90,7 @@ export default function CompanyMission() {
               </div>
               <div>
                 <div className="p_gen">
-                  We connect global innovators directly to Pakistan’s highest-caliber computer science minds, research labs, and mathematical talent to solve complex engineering challenges.
+                  We connect global innovators directly to South Asia’s highest-caliber computer science minds, research labs, and mathematical talent to solve complex engineering challenges.
                 </div>
               </div>
             </div>

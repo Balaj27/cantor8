@@ -11,14 +11,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: 'Artifex Labs | Deeptech Talent',
   description:
-    'Pakistan’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
+    'South Asia’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
     title: 'Artifex Labs | Deeptech Talent',
     description:
-      'Pakistan’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
+      'South Asia’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
     url: siteUrl,
     siteName: 'Artifex Labs',
     type: 'website',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Artifex Labs | Deeptech Talent',
     description:
-      'Pakistan’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
+      'South Asia’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
     images: ['/artifex_labs-nobg.png'],
   },
 };

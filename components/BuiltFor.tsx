@@ -20,7 +20,7 @@ export default function BuiltFor() {
             </div>
           </div>
           <div className="heading">
-            <h2 className="h2">Built by the best in Pakistan</h2>
+            <h2 className="h2">Built by the best in South Asia</h2>
           </div>
         </div>
 
@@ -52,10 +52,10 @@ export default function BuiltFor() {
         <div className="execution_box">
           <div className="content_inside">
             <div className="heading_wrap">
-              <div className="md_txt">Get help from the best tech talent in Pakistan</div>
+              <div className="md_txt">Get help from the best tech talent in South Asia</div>
             </div>
             <div className="p_wrap lines_box">
-              <div className="p_gen">Artifex Labs is an initiative with a core focus to provide organisations working on frontier technology with access to the highest achieving talent from Pakistan, our initiative is backed by the ministry of special initiatives and further supported with laboratory and workspace access by the National University of Sciences & Technology. Our mission is to bring Pakistani talent at the forefront by bridging the gaps in deeptech hiring globally.</div>
+              <div className="p_gen">Artifex Labs is an initiative with a core focus to provide organisations working on frontier technology with access to the highest achieving talent from South Asia, our initiative is backed by the ministry of special initiatives and further supported with laboratory and workspace access by the National University of Sciences & Technology. Our mission is to bring South Asiai talent at the forefront by bridging the gaps in deeptech hiring globally.</div>
             </div>
             <div className="button_wrap">
               <ArrowButton href="/company" label="The Company" />

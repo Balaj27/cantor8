@@ -42,7 +42,7 @@ export default function CuttingEdge() {
               <div className="cube_tag"/>
               <div className="flex_content">
                 <div><div className="txt_title">State-Backed IP Protection</div></div>
-                <div className="p_ch"><div className="p_gen smaller">As part of our core mission, protecting proprietary code is the highest priority. To provide absolute peace of mind, Artifex Labs operates under a unique framework backed directly by the Government of Pakistan. This state-level endorsement acts as an official legal safety net for your company—guaranteeing that your IP is completely secure, your contracts are legally binding, and your business relationship is protected by government-certified legal safeguards. We have eliminated cross-border risks so you can focus entirely on building elite technology.</div></div>
+                <div className="p_ch"><div className="p_gen smaller">As part of our core mission, protecting proprietary code is the highest priority. To provide absolute peace of mind, Artifex Labs operates under a unique framework backed directly by the Government of South Asia. This state-level endorsement acts as an official legal safety net for your company—guaranteeing that your IP is completely secure, your contracts are legally binding, and your business relationship is protected by government-certified legal safeguards. We have eliminated cross-border risks so you can focus entirely on building elite technology.</div></div>
               </div>
             </div>
           </div>
@@ -51,7 +51,7 @@ export default function CuttingEdge() {
               <div className="cube_tag"/>
               <div className="flex_content">
                 <div><div className="txt_title">Advanced Technical Pedigree</div></div>
-                <div className="p_ch"><div className="p_gen smaller">Through our partnerships and involvement in the collaborative research ecosystem. You gain access to the absolute culmination of Pakistani IT talent. We have an exclusive, direct pipeline to the top .1% of computer science minds, advanced cryptography labs, and mathematical talent. We deploy these elite research-grade minds to solve your most complex, non-trivial engineering challenges.</div></div>
+                <div className="p_ch"><div className="p_gen smaller">Through our partnerships and involvement in the collaborative research ecosystem. You gain access to the absolute culmination of South Asiai IT talent. We have an exclusive, direct pipeline to the top .1% of computer science minds, advanced cryptography labs, and mathematical talent. We deploy these elite research-grade minds to solve your most complex, non-trivial engineering challenges.</div></div>
               </div>
             </div>
           </div>
