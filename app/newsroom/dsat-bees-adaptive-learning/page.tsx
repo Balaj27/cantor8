@@ -64,9 +64,13 @@ export default function DsatBeesCaseStudy() {
             <aside className={styles.sidebar}>
               <p className={styles.label}>In this case study</p>
               <nav aria-label="Case study contents">
-                {content.filter((block) => block.startsWith('## ')).map((block) => (
-                  <a key={block} href={`#${sectionId(block.slice(3))}`}>{block.slice(3)}</a>
-                ))}
+                <ol className={styles.contents}>
+                  {content.filter((block) => block.startsWith('## ')).map((block) => (
+                    <li key={block}>
+                      <a href={`#${sectionId(block.slice(3))}`}>{block.slice(3)}</a>
+                    </li>
+                  ))}
+                </ol>
               </nav>
               <dl>
                 <dt>Client</dt><dd>DSAT Bees</dd>
