@@ -136,6 +136,7 @@
 .sidebar dd { margin: 4px 0 0; font-size: 14px; line-height: 1.5; }
 
 .body {
+  min-width: 0;
   max-width: 800px;
   font-size: clamp(17px, 1.3vw, 19px);
   line-height: 1.8;
@@ -170,8 +171,19 @@
   margin: 36px 0 20px;
 }
 
-.body ul { padding-left: 24px; margin: 0 0 28px; }
-.body li { padding-left: 6px; margin-bottom: 16px; }
+.body ul {
+  display: block;
+  padding-left: 24px;
+  margin: 0 0 28px;
+  font-size: inherit;
+  line-height: inherit;
+}
+.body li {
+  padding-left: 6px;
+  margin-bottom: 16px;
+  font-size: inherit;
+  line-height: inherit;
+}
 .body li::marker { color: var(--blue); }
 .body .note {
   font-size: 15px;
@@ -198,5 +210,7 @@
   .client img { max-width: 220px; }
   .sidebar { position: static; }
   .sidebar dl { display: none; }
+  .body { font-size: 16px; line-height: 1.7; }
+  .body p { margin-bottom: 20px; }
   .body h2 { margin-top: 40px; }
 }
