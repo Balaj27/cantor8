@@ -141,8 +141,18 @@
   line-height: 1.8;
 }
 
-.body p { margin: 0 0 24px; line-height: inherit; }
+.body p {
+  margin: 0 0 24px;
+  font-size: inherit;
+  line-height: inherit;
+}
 .body strong { font-weight: 600; }
+.body em {
+  font-size: inherit;
+  line-height: inherit;
+  opacity: 1;
+  position: static;
+}
 .body h2 {
   font-size: clamp(27px, 2.5vw, 38px);
   font-weight: 500;
