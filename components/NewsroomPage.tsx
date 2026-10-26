@@ -1,14 +1,8 @@
 /* eslint-disable @next/next/no-img-element */
+import { DSAT_BEES_CASE_STUDY } from '@/lib/dsat-bees';
 
 const NEWS = [
-  {
-    tag: 'Partnership',
-    date: '5.13.2026',
-    title: 'Banking Africa: Artifex Labs Moves Deeper Into Africa’s Mobile Money Sector via Yiksi Limited',
-    href: 'https://markets.businessinsider.com/news/currencies/banking-africa-Artifex Labs-moves-deeper-into-africa-s-mobile-money-sector-via-yiksi-limited-1036144365',
-    img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a05fdea622279e38bf49881_Somalia%203%20(1).avif',
-    alt: 'Banking Africa: Artifex Labs Moves Deeper Into Africa’s Mobile Money Sector via Yiksi Limited',
-  },
+  DSAT_BEES_CASE_STUDY,
   {
     tag: 'Product',
     date: '4.23.2026',
@@ -45,14 +39,17 @@ export default function NewsroomPage() {
                     <div className="news_tag">{n.date}</div>
                   </div>
                   <div className="news_title_outside">
-                    <div>{n.title}</div>
+                    <a href={n.href} style={{ color: 'inherit', textDecoration: 'none' }}
+                      target={n.href.startsWith('https://') ? '_blank' : undefined}
+                      rel={n.href.startsWith('https://') ? 'noopener noreferrer' : undefined}
+                    >{n.title}</a>
                   </div>
                   <div className="wrap_link">
                     <a
-                      aria-label="Read Article"
+                      aria-label={`Read ${n.title}`}
                       href={n.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      target={n.href.startsWith('https://') ? '_blank' : undefined}
+                      rel={n.href.startsWith('https://') ? 'noopener noreferrer' : undefined}
                       className="text_news_link"
                     >
                       Read more

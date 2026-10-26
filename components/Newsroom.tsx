@@ -1,9 +1,10 @@
 'use client';
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useRef } from 'react';
+import { DSAT_BEES_CASE_STUDY } from '@/lib/dsat-bees';
 
 const ARTICLES = [
-  { href: '/official-blog/dtcc-repo-on-canton-rationale-current-state', tag: 'Research', date: '5.25.26', dateLong: '5.25.2026', title: 'DTCC & Repo on Canton: Rationale & Current State', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a149dfe863c30159169da62_image-thumb%20(1).avif' },
+  DSAT_BEES_CASE_STUDY,
   { href: '/official-blog/banking-africa-Artifex Labs-moves-deeper-into-africas-mobile-money-sector-via-yiksi-limited', tag: 'Partnership', date: '5.10.26', dateLong: '5.10.2026', title: 'Banking Africa: Artifex Labs Moves Deeper Into Africa’s Mobile Money Sector via Yiksi Limited', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a05fdea622279e38bf49881_Somalia%203%20(1).avif' },
   { href: '/official-blog/worlds-first-private-ai-agent-payment-settles-on-canton-network', tag: 'Research', date: '4.25.26', dateLong: '4.25.2026', title: 'World’s First Private AI Agent Payment Settles on Canton Network', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/6a06131319a018a779a4dc34_cover-article.avif' },
   { href: '/official-blog/canton-network-the-definitive-blockchain-for-institutional-tokenisation', tag: 'Research', date: '4.21.26', dateLong: '4.21.2026', title: 'Canton Network: The Definitive Blockchain for Institutional Tokenisation', img: 'https://cdn.prod.website-files.com/69e8d4ff1e2b0b76c046017e/69ea4d3dad23b76a8c33bd7b_nik-shuliahin-L4JWn8HHJ30-unsplash%20(1).avif' },

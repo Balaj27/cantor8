@@ -10,6 +10,14 @@
   --gray: #cacace;  /* Silver Gray */
 }
 
+/* Keep the transparent DSAT Bees logo readable on newsroom cards. */
+.image_article img[src='/sat-bees-nobg.png'],
+.cover_square img[src='/sat-bees-nobg.png'] {
+  background: #047857;
+  object-fit: contain;
+  padding: 12%;
+}
+
 /* ---------- selection + Webflow defaults ---------- */
 body ::selection, body ::-moz-selection { background-color: #ffffff; color: #047857; }
 .w-button { background-color: #047857; }

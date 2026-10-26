@@ -1,11 +1,12 @@
 import type { MetadataRoute } from 'next';
 import { PRODUCT_DETAILS } from '@/lib/products-detail';
+import { DSAT_BEES_CASE_STUDY } from '@/lib/dsat-bees';
 
 const siteUrl = 'https://artifexlabs.co';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
-  const pages = ['', '/company', '/products', '/career', '/contact', '/newsroom', '/partners'];
+  const pages = ['', '/company', '/products', '/career', '/contact', '/newsroom', '/partners', DSAT_BEES_CASE_STUDY.href];
 
   return [
     ...pages.map((path) => ({
