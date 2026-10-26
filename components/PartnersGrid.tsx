@@ -5,10 +5,10 @@ import { initPartnersGrid } from '@/lib/effects/partners-grid';
 
 
 const PARTNERS = [
-  { href: 'https://www.astranis.com/', alt: 'Astranis', src: '/astranis.png' },
+  { href: 'https://roco.global/', alt: 'Roco Global', src: '/roco.png' },
   { href: 'https://www.globetronics.com.my/', alt: 'Globetronics', src: '/globetronics.png' },
   { href: 'https://www.meb.gov.tr/en/', alt: 'Ministry Of Education Turkiye', src: '/ministry-of-education-turkiye.png' },
-  { href: 'https://robogeorgia.org/', alt: 'robogeorgia', src: '/robogeorgia.png' },
+  { href: 'https://www.astrategiesgroup.com/', alt: 'Astrategies Group', src: '/agile.png' },
   { href: 'https://www.dsatbeesbyaba.com/', alt: 'SAT Bees', src: '/sat-bees-nobg.png' },
   { href: 'https://singularitytechnologies.com.pk/', alt: 'singularity', src: '/singularity.png' },
   { href: 'https://www.wisermachines.com/', alt: 'wiser machines', src: '/wiser-machines-nobg.png' },
