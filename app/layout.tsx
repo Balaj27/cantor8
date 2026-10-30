@@ -9,16 +9,16 @@ const siteUrl = 'https://artifexlabs.co';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'Artifex Labs | Deeptech Talent',
+  title: 'Artifex Labs | Software Engineering & AI Development',
   description:
-    'South Asia’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
+    'Artifex Labs provides custom software development, AI engineering, embedded systems and dedicated engineering talent for businesses worldwide.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: 'Artifex Labs | Deeptech Talent',
+    title: 'Artifex Labs | Software Engineering & AI Development',
     description:
-      'South Asia’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
+      'Artifex Labs provides custom software development, AI engineering, embedded systems and dedicated engineering talent for businesses worldwide.',
     url: siteUrl,
     siteName: 'Artifex Labs',
     type: 'website',
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Artifex Labs | Deeptech Talent',
+    title: 'Artifex Labs | Software Engineering & AI Development',
     description:
-      'South Asia’s top deeptech talent. Backed by the Government, we build frontier software, firmware & physical AI.',
+      'Artifex Labs provides custom software development, AI engineering, embedded systems and dedicated engineering talent for businesses worldwide.',
     images: ['/artifex_labs-nobg.png'],
   },
 };
