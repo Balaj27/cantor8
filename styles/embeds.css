@@ -1439,3 +1439,28 @@ html, body { overflow-x: clip; }
     display: block !important;
   }
 }
+/* --- PRODUCTS STACK: keep the original card size, but fit the artwork above the title/description --- */
+.tricks-slider_wrap .visual_card {
+  position: relative;
+  aspect-ratio: 4 / 5 !important; /* same box the 2560x3200 art used to give */
+}
+.tricks-slider_wrap .visual_card .stack_visual {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 5.5em !important;
+  width: 100% !important;
+  height: calc(100% - 5.5em) !important;
+  object-fit: contain !important;
+  object-position: center top;
+}
+@media (max-width: 991px) {
+  .tricks-slider_wrap .visual_card .stack_visual {
+    bottom: 6.5em !important;
+    height: calc(100% - 6.5em) !important;
+  }
+}
+/* Match the card's text strip to the artwork's own background (#107C61) */
+.tricks-slider_wrap,
+.tricks-slider_wrap .visual_card { background-color: #107c61 !important; }
