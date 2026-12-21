@@ -14,6 +14,10 @@ export interface ProductDetailData {
   img: string;
   video?: string;
   poster?: string;
+  /** Heading of the card grid; defaults to "Available Expertise". */
+  propertiesHeading?: [string, string];
+  /** Button under the hero text, e.g. "Request a Demo". */
+  primaryCta?: { label: string; href: string };
 }
 
 export const PRODUCT_DETAILS: ProductDetailData[] = [
@@ -141,6 +145,33 @@ export const PRODUCT_DETAILS: ProductDetailData[] = [
       { title: 'Compliance Ready', desc: 'Automated reporting aligned with industrial regulation and audit needs.' },
     ],
     img: '/101.png',
+  },
+  {
+    slug: 'artifex-research',
+    tag: 'Research',
+    sectionTag: 'RESEARCH INTELLIGENCE',
+    title: 'Artifex Research',
+    operationalTitle: 'Intelligence for Research & Development',
+    heroDesc: 'An enterprise AI platform that connects research teams with internal knowledge and external intelligence to accelerate research, discovery and innovation.',
+    ogDesc: 'AI-powered research intelligence connecting enterprise knowledge, external intelligence and R&D workflows.',
+    highlightLeft: { title: 'Enterprise Research Intelligence', text: 'AI for Research & Development.' },
+    highlightsRight: [
+      { title: 'Internal & External Intelligence', text: 'Connects enterprise knowledge with external sources in one research view.' },
+      { title: 'Multi-Agent Research', text: 'Specialised AI agents investigate, analyse and validate findings together.' },
+    ],
+    operationalIntro: 'A network of specialised AI agents that continuously monitors, connects and analyses information across enterprise systems and external sources, supporting researchers throughout the R&D lifecycle.',
+    capabilities: ['Internal & External Intelligence', 'Continuous Research Monitoring', 'Multi-Agent Research', 'Opportunity Discovery', 'Technical Feasibility Analysis', 'Research Collaboration'],
+    properties: [
+      { title: 'Enterprise Knowledge', desc: 'Connect internal documents, databases, communications and historical research.' },
+      { title: 'External Intelligence', desc: 'Monitor scientific literature, patents, competitors, regulatory developments and emerging technologies.' },
+      { title: 'Research Agent Swarm', desc: 'Coordinate specialised AI agents to investigate, analyse and validate research findings.' },
+      { title: 'Opportunity Discovery', desc: 'Identify emerging opportunities, research gaps and connections across disciplines.' },
+      { title: 'Research Workflows', desc: 'Manage research projects, evidence, collaboration and decision-making across the R&D lifecycle.' },
+      { title: 'Enterprise Governance', desc: 'Support controlled data access, research traceability and organisational data protection.' },
+    ],
+    img: '/artifex-research.png',
+    propertiesHeading: ['Platform', 'Capabilities'],
+    primaryCta: { label: 'Request a Demo', href: '/contact' },
   },
 ];
 

@@ -12,6 +12,7 @@ const PRODUCTS = [
   { cat: 'Software', title: 'Software Engineering', desc: 'Custom software development for a wide range of applications and use cases.', img: '/105.png', href: '/product/software-engineering' },
   { cat: 'Robotics', title: 'Robotics Engineering', desc: 'Advanced robotics solutions for industrial and commercial applications.', img: '/103.png', href: '/product/robotics-engineering' },
   { cat: 'Industrial', title: 'Industrial System Engineering', desc: 'Comprehensive engineering solutions for industrial systems and processes.', img: '/101.png', href: '/product/industrial-system-engineering' },
+  { cat: 'Research', title: 'Artifex Research', desc: 'AI-powered research intelligence connecting enterprise knowledge, external intelligence and R&D workflows.', img: '/artifex-research.png', href: '/product/artifex-research' },
 ];
 
 export default function ProductsStack() {

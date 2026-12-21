@@ -1,4 +1,5 @@
 import PixelTransition from '@/components/PixelTransition';
+import ArrowButton from '@/components/ui/ArrowButton';
 import type { ProductDetailData } from '@/lib/products-detail';
 
 export default function ProductDetail({ p }: { p: ProductDetailData }) {
@@ -10,6 +11,9 @@ export default function ProductDetail({ p }: { p: ProductDetailData }) {
           <div className="left_info">
             <div className="heading_template"><h1 className="h1 product_heading">{p.title}</h1></div>
             <div className="desc_template"><div className="p_gen">{p.heroDesc}</div></div>
+            {p.primaryCta && (
+              <div className="button_wrap product_hero_cta"><ArrowButton href={p.primaryCta.href} label={p.primaryCta.label} /></div>
+            )}
           </div>
         </div>
       </main>
@@ -48,7 +52,7 @@ export default function ProductDetail({ p }: { p: ProductDetailData }) {
 
       <section id="properties-section" className="properties product_properties">
         <div className="wrapper_gen template">
-          <div className="middle_properties"><h2 className="h2 properties_heading">Available<br /> Expertise</h2></div>
+          <div className="middle_properties"><h2 className="h2 properties_heading">{(p.propertiesHeading ?? ['Available', 'Expertise'])[0]}<br /> {(p.propertiesHeading ?? ['Available', 'Expertise'])[1]}</h2></div>
           <div className="grid_properties">
             <div className="w-dyn-list">
               <div role="list" className="w-dyn-items">

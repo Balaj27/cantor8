@@ -484,3 +484,15 @@ body { background-color: #047857; }
 .newsroom-next:hover {
   background-color: #059669 !important;
 }
+
+/* Hero call-to-action on product pages that have one (e.g. Artifex Research) */
+.product_template_page .product_hero_cta {
+  margin-top: 2.5em;
+}
+
+/* Long grid headings ("Capabilities") must fit narrow phones */
+@media (max-width: 479px) {
+  .product_properties .properties_heading {
+    font-size: min(4.5rem, 17.5vw);
+  }
+}

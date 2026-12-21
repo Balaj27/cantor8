@@ -1,0 +1,8 @@
+{
+  "run_id": "53854b8f-0543-40f1-b90a-a4bc8a8fad59-17-242755bdca9f45c99f6b74a5fe758fc4",
+  "spawn_error": {
+    "argv0": "claude",
+    "returncode": null,
+    "stderr_tail": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+  }
+}
