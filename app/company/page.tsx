@@ -12,6 +12,17 @@ export const metadata: Metadata = {
     title: 'Company • Artifex Labs',
     description:
       'Artifex Labs builds blockchain infrastructure for financial institutions. Founded by engineers with expertise in financial systems and applied cryptography.',
+    url: '/company',
+    siteName: 'Artifex Labs',
+    type: 'website',
+    images: [{ url: '/artifex-meta.png', alt: 'Company • Artifex Labs' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Company • Artifex Labs',
+    description:
+      'Artifex Labs builds blockchain infrastructure for financial institutions. Founded by engineers with expertise in financial systems and applied cryptography.',
+    images: ['/artifex-meta.png'],
   },
   other: { 'theme-color': '#047857' },
 };

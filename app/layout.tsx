@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: 'Artifex Labs | Software Engineering & AI Development',
     description:
       'Artifex Labs provides custom software development, AI engineering, embedded systems and dedicated engineering talent for businesses worldwide.',
-    images: ['/artifex_labs-nobg.png'],
+    images: ['/artifex-meta.png'],
   },
 };
 

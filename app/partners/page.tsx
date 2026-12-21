@@ -15,6 +15,17 @@ export const metadata: Metadata = {
     title: 'Partners • Artifex Labs',
     description:
       'Artifex Labs partners with financial institutions and tech providers to build secure, compliant digital asset systems on Canton infrastructure.',
+    url: '/partners',
+    siteName: 'Artifex Labs',
+    type: 'website',
+    images: [{ url: '/artifex-meta.png', alt: 'Partners • Artifex Labs' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Partners • Artifex Labs',
+    description:
+      'Artifex Labs partners with financial institutions and tech providers to build secure, compliant digital asset systems on Canton infrastructure.',
+    images: ['/artifex-meta.png'],
   },
   other: { 'theme-color': '#047857' },
 };

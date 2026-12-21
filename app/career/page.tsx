@@ -5,14 +5,24 @@ import CareerPositions from '@/components/CareerPositions';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Careers • Cantor8',
+  title: 'Careers • Artifex Labs',
   description:
-    'Join Cantor8 to build Canton-based financial infrastructure. We value clarity, ownership, and thoughtful execution. View open roles.',
+    'Join Artifex Labs to build Canton-based financial infrastructure. We value clarity, ownership, and thoughtful execution. View open roles.',
   openGraph: {
-    title: 'Careers • Cantor8',
+    title: 'Careers • Artifex Labs',
     description:
-      'Join Cantor8 to build Canton-based financial infrastructure. We value clarity, ownership, and thoughtful execution. View open roles.',
-    images: ['https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a061a7023aa692684ac20c0_Career.avif'],
+      'Join Artifex Labs to build Canton-based financial infrastructure. We value clarity, ownership, and thoughtful execution. View open roles.',
+    url: '/career',
+    siteName: 'Artifex Labs',
+    type: 'website',
+    images: [{ url: '/artifex-meta.png', alt: 'Careers • Artifex Labs' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Careers • Artifex Labs',
+    description:
+      'Join Artifex Labs to build Canton-based financial infrastructure. We value clarity, ownership, and thoughtful execution. View open roles.',
+    images: ['/artifex-meta.png'],
   },
   other: { 'theme-color': '#FFFFFF' },
 };

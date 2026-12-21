@@ -107,27 +107,6 @@ export default function Header() {
             <Link href="/company" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Company</div></Link>
             <Link href="/contact" className="mobile_link w-inline-block" onClick={closeMenu}><div className="cube_active" /><div>Contact</div></Link>
           </div>
-          <div className="bottom_side">
-            <div className="box_sub">
-              <div className="splitter_mobile" />
-              <div className="title_side"><div>Media</div></div>
-            </div>
-            <div className="box_sub">
-              <div className="splitter_mobile" />
-              <div className="title_side"><div>Stay in touch</div></div>
-              <div className="sub_links">
-                <a href="https://www.linkedin.com/company/Artifex-Labs" target="_blank" rel="noopener noreferrer" className="link_sub w-inline-block" onClick={closeMenu}>
-                  <div className="sub_caption">LinkedIn, <sup>Artifex Labs</sup></div>
-                </a>
-                <a href="https://x.com/Artifex-Labs" target="_blank" rel="noopener noreferrer" className="link_sub w-inline-block" onClick={closeMenu}>
-                  <div className="sub_caption">X (Twitter), <sup>Artifex Labs</sup></div>
-                </a>
-                <a href="https://x.com/C8Wallet" target="_blank" rel="noopener noreferrer" className="link_sub w-inline-block" onClick={closeMenu}>
-                  <div className="sub_caption">X (Twitter), <sup>C8 Wallet</sup></div>
-                </a>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
 

@@ -19,7 +19,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${p.title} • Artifex Labs`,
     description: p.ogDesc,
-    openGraph: { title: `${p.title} • Artifex Labs`, description: p.ogDesc },
+    openGraph: {
+      title: `${p.title} • Artifex Labs`,
+      description: p.ogDesc,
+      url: `/product/${p.slug}`,
+      siteName: 'Artifex Labs',
+      type: 'website',
+      images: [{ url: '/artifex-meta.png', alt: `${p.title} • Artifex Labs` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${p.title} • Artifex Labs`,
+      description: p.ogDesc,
+      images: ['/artifex-meta.png'],
+    },
   };
 }
 

@@ -12,6 +12,17 @@ export const metadata: Metadata = {
     title: 'Products • Artifex Labs',
     description:
       'Institutional digital asset infrastructure: custody, issuance, yield, settlement, smart contracts, validator nodes & liquidity solutions on Canton Network.',
+    url: '/products',
+    siteName: 'Artifex Labs',
+    type: 'website',
+    images: [{ url: '/artifex-meta.png', alt: 'Products • Artifex Labs' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Products • Artifex Labs',
+    description:
+      'Institutional digital asset infrastructure: custody, issuance, yield, settlement, smart contracts, validator nodes & liquidity solutions on Canton Network.',
+    images: ['/artifex-meta.png'],
   },
   other: { 'theme-color': '#000000' },
 };

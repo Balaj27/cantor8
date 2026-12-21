@@ -11,7 +11,7 @@ const PARTNERS = [
   { href: 'https://www.uschamber.com/', alt: 'AmCham', src: '/amcham.png' },
   { href: 'https://atdc.org/', alt: 'ATDC', src: '/atdc.png' },
   { href: 'https://www.cyberview.com.my/', alt: 'CyberView', src: '/cyberview.png' },
-  { href: 'https://www.keycodes.dev/', alt: 'Key Codes', src: '/keycodes.png' },
+  { href: 'https://www.carepvtltd.com/', alt: 'CARE Pvt Ltd', src: '/care.png' },
 ];
 
 export default function PartnersMain() {

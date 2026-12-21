@@ -12,7 +12,17 @@ export const metadata: Metadata = {
     title: 'Newsroom • Artifex Labs',
     description:
       'Latest news, press releases, and announcements from Artifex Labs. Stay updated on partnerships, product launches, and developments in Artifex Labs infrastructure.',
-    images: ['https://cdn.prod.website-files.com/697b3b78220c15e1a8ecaeb2/6a061a70e0c8f45ba24d9442_Newsroom.avif'],
+    url: '/newsroom',
+    siteName: 'Artifex Labs',
+    type: 'website',
+    images: [{ url: '/artifex-meta.png', alt: 'Newsroom • Artifex Labs' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Newsroom • Artifex Labs',
+    description:
+      'Latest news, press releases, and announcements from Artifex Labs. Stay updated on partnerships, product launches, and developments in Artifex Labs infrastructure.',
+    images: ['/artifex-meta.png'],
   },
   robots: { index: false, follow: false },
   other: { 'theme-color': '#FFFFFF' },
