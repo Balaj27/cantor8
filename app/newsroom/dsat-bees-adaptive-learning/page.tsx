@@ -44,7 +44,7 @@ export default function DsatBeesCaseStudy() {
       <main>
         <header className={styles.hero}>
           <div className={styles.container}>
-            <Link href="/newsroom" className={styles.back}>← Back to newsroom</Link>
+            <Link href="/" className={styles.back}>← Back to home</Link>
             <div className={styles.tags}><span>Case Study</span><span>Education / Applied AI</span></div>
             <div className={styles.heroGrid}>
               <div>
@@ -98,7 +98,7 @@ export default function DsatBeesCaseStudy() {
                 }
                 return <p key={index}>{inline(block)}</p>;
               })}
-              <Link href="/newsroom" className={styles.bottomLink}>← Explore the newsroom</Link>
+              <Link href="/" className={styles.bottomLink}>← Back to home</Link>
             </article>
           </div>
         </section>

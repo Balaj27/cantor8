@@ -5,7 +5,7 @@ import Link from 'next/link';
 const MENUS = [
   { title: 'Company', links: [['Home', '/'], ['Products', '/products'], ['Partners', '/partners'], ['Company', '/company']] },
   { title: 'Specialties', links: [['Edge AI', '/products'], ['Firmware Engineering', '/products/'], ['Software Engineering', '/products/'], ['Robotics Engineering', '/products/'], ['Industrial System Engineering', '/products/']] },
-  { title: 'Media', links: [['Newsroom', '/newsroom'], ['Official Blog', '/official-blog']] },
+  { title: 'Media', links: [['Official Blog', '/official-blog']] },
   { title: 'Socials', links: [['LinkedIn, Artifex Labs', 'https://www.linkedin.com/company/Artifex Labs'], ['X (Twitter), Artifex Labs', 'https://x.com/Artifex Labs']] },
 ];
 
