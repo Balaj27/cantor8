@@ -1457,8 +1457,8 @@ html, body { overflow-x: clip; }
 }
 @media (max-width: 991px) {
   .tricks-slider_wrap .visual_card .stack_visual {
-    bottom: 6.5em !important;
-    height: calc(100% - 6.5em) !important;
+    bottom: 100px !important;
+    height: calc(100% - 100px) !important;
   }
 }
 /* Match the card's text strip to the artwork's own background (#107C61) */
